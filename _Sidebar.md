@@ -1,6 +1,6 @@
 ![MarkDoc logo](https://github.com/haghish/MarkDoc/blob/master/MD.png)
 
-Data-Driven Documents
+MarkDoc Documents
 ===============
 
 - [[Home]]
@@ -10,6 +10,5 @@ Data-Driven Documents
 - [[Plugins]]
 
 ###Help
-- [D3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
-- [D3.js Google Group](http://groups.google.com/group/d3-js)
-- [D3.js on Gitter](https://gitter.im/d3/d3)
+- [Homepage](http://stackoverflow.com/questions/tagged/d3.js)
+- [Vignette](http://groups.google.com/group/d3-js)
