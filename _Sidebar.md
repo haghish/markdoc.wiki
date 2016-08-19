@@ -1,4 +1,4 @@
-![](../../MD.png)
+![MarkDoc logo](https://github.com/haghish/MarkDoc/MD.png)
 
 Data-Driven Documents
 ===============
