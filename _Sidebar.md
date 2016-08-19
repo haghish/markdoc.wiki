@@ -1,4 +1,4 @@
-[[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
+[[[MD.png|alt="D3js Logo"|height=210px|width=210px]]](http://haghish.com/markdoc)
 
 Data-Driven Documents
 ===============
