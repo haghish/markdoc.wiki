@@ -1,4 +1,4 @@
-[[[MD.png|alt="D3js Logo"|height=210px|width=210px]]](http://haghish.com/markdoc)
+![](./MD.png)
 
 Data-Driven Documents
 ===============
