@@ -1,4 +1,4 @@
-![MarkDoc logo](https://github.com/haghish/MarkDoc/MD.png)
+![MarkDoc logo](https://github.com/haghish/MarkDoc/blob/master/MD.png)
 
 Data-Driven Documents
 ===============
