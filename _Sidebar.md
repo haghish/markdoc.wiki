@@ -1,4 +1,4 @@
-![](./MD.png)
+![](../MD.png)
 
 Data-Driven Documents
 ===============
