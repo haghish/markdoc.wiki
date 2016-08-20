@@ -1,6 +1,3 @@
-Install
-----------
-
 __MarkDoc__ receives constant updates on GitHub and users are recommended to follow the updates from GitHub. To install __MarkDoc__ from GitHub on Stata, type:
 
 ```js
