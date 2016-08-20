@@ -5,10 +5,8 @@
 - [[Home]]
 - [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
 - [[Install]]
-- [Examples](http://bl.ocks.org/mbostock)
-    - [Dynamic Document](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
-    - [Dynamic Slides](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
-    - [Package Documentation](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
+- [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
+research/dynamic_documents/markdown.php)
 - [[Tutorials]]
     - [[Mathematical Notations]]
     - [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
