@@ -4,7 +4,7 @@ Not only students, but also lecturers can get benefit from __MarkDoc__ for creat
 
 
 
-<a href="http://haghish.com/markdoc"><img src="./Resources/images/MD150.png" align="left" width="140" hspace="10" vspace="6"></a>
+<a href="http://haghish.com/markdoc"><img src="../Resources/images/MD150.png" align="left" width="140" hspace="10" vspace="6"></a>
 
 
 **MarkDoc** is a general-purpose literate programming package for Stata. **MarkDoc** is very simple and intuitive to use, yet a powerful software for creating dynamic documents interactively in a variety of formats such as *sthlp* (Stata help file), *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*.
