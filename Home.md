@@ -28,7 +28,7 @@ __MarkDoc__ has several unique features which makes it an ideal package for prac
 - Write dynamic text for interpreting the results
 - Specify what commands or results should be included in the dynamic document 
 - Include external text files (markdown, LateX, html, smcl, etc.) in the dynamic document
-
+- Provide a "standard" template with descriptions for creating template help files 
 
 
 Formats
@@ -53,11 +53,8 @@ In this case, __MarkDoc__ processes the smcl file, which has a **.smcl** suffix 
 
 <a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png" align="left" width="200" hspace="10" vspace="6"></a>
 
-In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. In this case, the documentation is extracted from the source code and is used to typeset the document in any of the supported documents. Similarly, the documentations can be written in Markdown, html, or latex. 
+In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. Similarly, the documentations can be written in Markdown, html, or latex. However, for exporting Stata help files, only Markdown, smcl, or a combination of these two markup languages can be used to create **.sthlp** files. While html and latex can be used for creating package vignettes, it seems more plausible to write the documentation by combining smcl and Markdown, which on the one hand can greatly simplifies writing Stata help files and on the other, ensures that the help file can have the flexibility of the smcl language when it is needed. 
 
-However, for exporting Stata help files, only Markdown can be used to create **.sthlp** files. However, for creating package vignettes, latex and html is also supported. Nevertheless, it seems more plausible to write the documentation in a markup language that can be exported to several formats. **More excitingly, for writing Stata help files, the documentation can also be written in smcl markup language or a combination of Markdown and smcl**, which on the one hand can greatly simplifies writing Stata help files and on the other, ensures that the help file can get benefit from the flexibility of the smcl language when it is needed. 
-
-In order to make **MarkDoc** an ideal software for Stata package documentation, a "standard" template was created with descriptions to help beginner programmers write attractive help files using literate programming paradigm.  
 
 To make the dynamic document reproducible, it was required to begin the _do-file_ with opening a smcl log and optionally, closing the log file at the end of the do-file. Although, if the smcl log-file is open, __MarkDoc__ can also convert it to any format interactively, without requiring it to be closed. 
 
