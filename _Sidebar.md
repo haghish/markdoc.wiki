@@ -3,6 +3,7 @@
 ---
 
 - [[Home]]
+- [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
 - [[Install]]
 - [Examples](http://bl.ocks.org/mbostock)
     - [Dynamic Document](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
