@@ -57,7 +57,7 @@ In addition, __MarkDoc__ can also create a dynamic document, presentation slides
 
 <br>
 
-<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/rundoc.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/rundoc.png" align="left" width="200" hspace="10" vspace="6"></a>
+<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_do.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_do.png" align="left" width="200" hspace="10" vspace="6"></a>
 
 To make the dynamic document reproducible, it was required to begin the _do-file_ with opening a smcl log and optionally, closing the log file at the end of the do-file. Although, if the smcl log-file is open, __MarkDoc__ can also convert it to any format interactively, without requiring it to be closed or re-executed. This procedure was very convenient because `markdoc` command could be included in the _do-file_. However, the package also provides an alternative method for creating dynamic documents, which requires compiling the dynamic document in a way **to ensure that the script file defines all of the objects (dataset, variables, scalars, macros) that are used in the analysis**.  
 
