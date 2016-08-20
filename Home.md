@@ -2,15 +2,8 @@
 
 Not only students, but also lecturers can get benefit from __MarkDoc__ for creating dynamic presentation slides, directly from Stata, which makes their slides to be easily updatable, reusable, and easy to create. Finally, advanced Stata programmers, can get benefit from __MarkDoc__ for creating Stata help files in (_sthlp_) or pdf package vignette from their source code. 
 
-
-
-<a href="http://haghish.com/markdoc"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png" align="left" width="250" hspace="10" vspace="6"></a>
-
-
-**MarkDoc** is a general-purpose literate programming package for Stata. **MarkDoc** is very simple and intuitive to use, yet a powerful software for creating dynamic documents interactively in a variety of formats such as *sthlp* (Stata help file), *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*.
-The software has a considerable focus on making literate programming easy-to-learn and practice for newbies. Therefore, it can be taught to undergraduate students in introductory courses to document code and practice statistical reporting.
-
-## Resources
+Resources
+---------
 
 * [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
 * [Wiki](https://github.com/haghish/MarkDoc/wiki)
@@ -18,9 +11,8 @@ The software has a considerable focus on making literate programming easy-to-lea
 * [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 * [Torture tests](https://github.com/haghish/MarkDoc/tree/master/Torture_test)
 
-
 Features
------------------
+--------
 
 __MarkDoc__ recognizes 4 markup languages for documentation which are Markdown, LaTeX, HTML, and SMCL. **MarkDoc** applies the same format for documentation and can produce a variety of output formats which are:
 
@@ -29,9 +21,23 @@ __MarkDoc__ recognizes 4 markup languages for documentation which are Markdown, 
 3. dynamic presentation slides (*pdf*, *slidy*, *dzslide*)
 4. Stata help files(*sthlp*, *smcl*). 
 
-__MarkDoc__ is very simple and intuitive to use and **can be simply applied even in introductory 
-statistics courses and workshops to teach statistics using Stata and making students to actively take notes in class, document their code, and produce analysis documents**. This is a useful tool for teaching statistics, practicing statistics, 
-data analysis, practicing transparent codeing, and also developing new packages. 
+
+
+<a href="http://haghish.com/markdoc"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png" align="left" width="250" hspace="10" vspace="6"></a>
+
+
+**MarkDoc** is a general-purpose literate programming package for Stata. **MarkDoc** is very simple and intuitive to use, yet a powerful software for creating dynamic documents interactively in a variety of formats such as *sthlp* (Stata help file), *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*.
+The software has a considerable focus on making literate programming easy-to-learn and practice for newbies. Therefore, it can be taught to undergraduate students in introductory courses to document code and practice statistical reporting.
+
+
+
+
+
+
+
+
+
+
 
         
 Author
