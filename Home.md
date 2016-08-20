@@ -24,12 +24,13 @@ __MarkDoc__ can:
     - actively reproducing a dynamic document from a _do-file_ 
 - Produce presentation slides in PDF or HTML 
 - Produce Stata package help files (sthlp) or package vignette (pdf, html, latex, docx, ...) from the source code
-- Render LaTeX mathematical notations in Microsoft Word docx, Open Office odt, html, and pdf
+- Render LaTeX mathematical notations in Microsoft Word docx, OpenOffice odt, html, and pdf
 - Capture a graph automatically from Stata and include it in the dynamic document or slides
 - Include a stored image in the dynamic document
 - Create dynamic tables
 - Write dynamic text for interpreting the results
-
+- Specify what commands or results should be included in the dynamic document 
+- Include external text files (markdown, LateX, html, smcl, etc.) in the dynamic document
 
 
 Formats
