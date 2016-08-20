@@ -4,10 +4,7 @@ MarkDoc Documents
 ===============
 
 - [[Home]]
-- [[MarkDoc]]
-    - [[Install]]
-    - [[Features]]
-    - [[Applications]]
+- [[Install]]
 - [Examples](http://bl.ocks.org/mbostock)
     - [Dynamic Document](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
     - [Dynamic Slides](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
