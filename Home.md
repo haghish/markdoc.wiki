@@ -16,7 +16,7 @@ Features
 
 __MarkDoc__ has several unique features which makes it an ideal package for practicing literate programming at any level, from a complete newbie to an advanced programmer. 
 
-In general, __MarkDoc__ can:
+__MarkDoc__ can:
 
 - highlight the syntax of Stata commands in HTML and PDF
 - Produce dynamic documents in several formats by:
