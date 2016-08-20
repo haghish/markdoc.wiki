@@ -13,7 +13,9 @@ MarkDoc Documents
     - [Dynamic Slides](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
     - [Package Documentation](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
 - [[Tutorials]]
-    - [Writing with Markdown in Stata](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
+    - [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
+    - [Writing with LaTeX](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php)
+    - [Writing with HTML](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
 - [[Plugins]]
 
 ###Help
