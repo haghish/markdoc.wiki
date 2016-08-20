@@ -1,0 +1,2 @@
+Please ask your questions on [statalist.org](http://www.statalist.org/forums/forum/general-stata-discussion/general). There are many users who can answer your questions. Moreover, many other users might have the same issues and thus it is much better to ask and respond to them publicly instead of private emails. You will also find the 
+[Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf) ver useful. 
