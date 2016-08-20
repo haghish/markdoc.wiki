@@ -13,4 +13,3 @@ MarkDoc Documents
 - [statalist.org](http://www.statalist.org/forums/forum/general-stata-discussion/general)
 - [Homepage](http://www.haghish.com/markdoc)
 - [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
-- [Vignette](http://haghish.com/resources/pdf/Haghish_MarkDoc_Vignette.pdf)
