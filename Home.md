@@ -56,6 +56,8 @@ In this case, __MarkDoc__ processes the smcl file, which has a **.smcl** suffix 
 In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. Similarly, the documentations can be written in Markdown, html, or latex. However, for exporting Stata help files, only Markdown, smcl, or a combination of these two markup languages can be used to create **.sthlp** files. While html and latex can be used for creating package vignettes, it seems more plausible to write the documentation by combining smcl and Markdown, which on the one hand can greatly simplifies writing Stata help files and on the other, ensures that the help file can have the flexibility of the smcl language when it is needed. 
 
 
+<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/rundoc.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/rundoc.png" align="left" width="200" hspace="10" vspace="6"></a>
+
 To make the dynamic document reproducible, it was required to begin the _do-file_ with opening a smcl log and optionally, closing the log file at the end of the do-file. Although, if the smcl log-file is open, __MarkDoc__ can also convert it to any format interactively, without requiring it to be closed. 
 
 
