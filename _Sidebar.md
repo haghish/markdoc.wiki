@@ -4,14 +4,13 @@ MarkDoc Documents
 ===============
 
 - [[Home]]
-- [[Applications]]
-    - [[Learning statistics]]
-    - [[Teaching statistics]]
-    - [[Data analysis]]
-    - [[Package documentation]]
-- [[Gallery]]
+- [[MarkDoc]]
+    - [[Install]]
+    - [[Features]]
+    - [[Applications]]
 - [Examples](http://bl.ocks.org/mbostock)
 - [[Tutorials]]
+    - [Writing with Markdown in Stata](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
 - [[Plugins]]
 
 ###Help
