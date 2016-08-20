@@ -4,6 +4,8 @@ MarkDoc Documents
 ===============
 
 - [[Home]]
+- [[Applications]]
+    - [[Teaching]]
 - [[Gallery]]
 - [Examples](http://bl.ocks.org/mbostock)
 - [[Tutorials]]
