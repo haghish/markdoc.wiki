@@ -5,7 +5,10 @@ MarkDoc Documents
 
 - [[Home]]
 - [[Applications]]
-    - [[Teaching]]
+    - [[Learning statistics]]
+    - [[Teaching statistics]]
+    - [[Data analysis]]
+    - [[Stata package documentation]]
 - [[Gallery]]
 - [Examples](http://bl.ocks.org/mbostock)
 - [[Tutorials]]
