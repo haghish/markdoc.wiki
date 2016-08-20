@@ -1,1 +1,3 @@
-Welcome to the MarkDoc wiki!
+**MarkDoc** is a general-purpose literate programming package for Stata. **MarkDoc** is very simple and intuitive to use and it supports creating dynamic documents interactively. The software has a considerable focus on making literate programming easy and intuitive for newbies. Therefore, it can be taught to undergraduate students to document code and practice statistical reporting. Based on my personal experiences in teaching statistics, students really enjoy writing a document directly from Stata. 
+
+Not only students, but also lecturers can get benefit from __MarkDoc__ for creating dynamic presentation slides, directly from Stata, which makes their slides to be easily updatable, reusable, and easy to create. Finally, advanced Stata programmers, can get benefit from __MarkDoc__ for creating Stata help files in (_sthlp_) or pdf package vignette from their source code. 
