@@ -1,4 +1,4 @@
-![MarkDoc logo](https://github.com/haghish/MarkDoc/blob/master/Documentation/MD2.png)
+![MarkDoc logo](https://github.com/haghish/MarkDoc/blob/master/Resources/images/MD2.png)
 
 ---
 
