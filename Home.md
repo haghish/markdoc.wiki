@@ -6,10 +6,9 @@ Resources
 ---------
 
 * [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
-* [Wiki](https://github.com/haghish/MarkDoc/wiki)
+* [Homepage](http://haghish.com/markdoc)
 * [Release Notes](https://github.com/haghish/MarkDoc/releases)
 * [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
-* [Torture tests](https://github.com/haghish/MarkDoc/tree/master/Torture_test)
 
 Features
 --------
@@ -48,13 +47,17 @@ __MarkDoc__ produces these document formats in several ways. Classically, __Mark
 
 <a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png" align="left" width="200" hspace="10" vspace="6"></a>
 
-In this case, __MarkDoc__ processes the _smcl_ file and produces the document. The _smcl_ file can be written in any of the supported markup languages which are Markdown ()default), html, latex. A smcl log file that is written with Markdown can be converted to *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*. If the smcl log file is written in html or latex, only a pdf and html or latex document can be exported respectively. Therefore, to get the maximum format compatibility from __MarkDoc__, [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php) is recommended compared to [LaTeX](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php) or html.   
+In this case, __MarkDoc__ processes the smcl file, which has a **.smcl** suffix and produces the document. The smcl file can be written in any of the supported markup languages which are Markdown ()default), html, latex. A smcl log file that is written with Markdown can be converted to *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*. If the smcl log file is written in html or latex, only a pdf and html or latex document can be exported respectively. Therefore, to get the maximum format compatibility from __MarkDoc__, [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php) is recommended compared to [LaTeX](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php) or html.
 
 <br>
 
 <a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png" align="left" width="200" hspace="10" vspace="6"></a>
 
-In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. 
+In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. In this case, the documentation is extracted from the source code and is used to typeset the document in any of the supported documents. Similarly, the documentations can be written in Markdown, html, or latex. 
+
+However, for exporting Stata help files, only Markdown can be used to create **.sthlp** files. However, for creating package vignettes, latex and html is also supported. Nevertheless, it seems more plausible to write the documentation in a markup language that can be exported to several formats. **More excitingly, for writing Stata help files, the documentation can also be written in smcl markup language or a combination of Markdown and smcl**, which on the one hand can greatly simplifies writing Stata help files and on the other, ensures that the help file can get benefit from the flexibility of the smcl language when it is needed. 
+
+In order to make **MarkDoc** an ideal software for Stata package documentation, a "standard" template was created with descriptions to help beginner programmers write attractive help files using literate programming paradigm.  
 
 To make the dynamic document reproducible, it was required to begin the _do-file_ with opening a smcl log and optionally, closing the log file at the end of the do-file. Although, if the smcl log-file is open, __MarkDoc__ can also convert it to any format interactively, without requiring it to be closed. 
 
