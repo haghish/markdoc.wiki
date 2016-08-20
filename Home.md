@@ -14,17 +14,20 @@ Resources
 Features
 --------
 
-__MarkDoc__ recognizes 4 markup languages for documentation which are Markdown, LaTeX, HTML, and SMCL. **MarkDoc** applies the same format for documentation and can produce a variety of output formats which are:
 
-1. dynamic analysis document (*pdf*, *docx*, *tex*, *html*, *odt*, *epub*, *markdown*)
-2. Stata package vignette (*pdf*, *docx*, *tex*, *html*, *odt*, *epub*, *markdown*)
-3. dynamic presentation slides (*pdf*, *slidy*, *dzslide*)
-4. Stata help files(*sthlp*, *smcl*). 
 
 
 Formats
 --------
 
+The main idea of __MarkDoc__ is that a single documentation format and a markup language should be able to produce a variety of document formats from the same source. For example, a graduate student should be able to produce an HTML output from a source code written with [Markdown](https://daringfireball.net/projects/markdown/syntax) and also, use the same source to create a PDF analysis report, presentation slides, a LaTeX document, or a Microsoft Word document. This range of supported document formats makes "reusing" the documentation easy because a single format can be used for creating a variety of formats. 
+
+However, in addition to Markdown, __MarkDoc__ recognizes 3 other markup languages for documentation which are LaTeX, HTML, and SMCL. **MarkDoc** applies the same format for documentation and can produce:
+
+1. dynamic analysis document (*pdf*, *docx*, *tex*, *html*, *odt*, *epub*, *markdown*)
+2. Stata package vignette (*pdf*, *docx*, *tex*, *html*, *odt*, *epub*, *markdown*)
+3. dynamic presentation slides (*pdf*, *slidy*, *dzslide*)
+4. Stata help files(*sthlp*, *smcl*). 
 
 <a href="http://haghish.com/markdoc"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png" align="left" width="250" hspace="10" vspace="6"></a>
 
