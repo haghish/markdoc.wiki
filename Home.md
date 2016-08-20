@@ -50,6 +50,8 @@ __MarkDoc__ produces these document formats in several ways. Classically, __Mark
 
 In this case, __MarkDoc__ processes the _smcl_ file and produces the document. The _smcl_ file can be written in any of the supported markup languages which are Markdown ()default), html, latex. A smcl log file that is written with Markdown can be converted to *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*. If the smcl log file is written in html or latex, only a pdf and html or latex document can be exported respectively. Therefore, to get the maximum format compatibility from __MarkDoc__, [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php) is recommended compared to [LaTeX](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php) or html.   
 
+<br>
+
 <a href="http://haghish.com/markdoc"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png" align="left" width="200" hspace="10" vspace="6"></a>
 
 In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. 
