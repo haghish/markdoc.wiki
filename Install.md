@@ -9,8 +9,7 @@ net install markdoc, replace from("https://raw.githubusercontent.com/haghish/mar
 
 The major releases of __MarkDoc__ are also hosted on SSC server. However, installing from SSC is not recommended because the SSC package is only updated occasionally on SSC. 
 
-### Required Stata packages
-
+#### Required Stata packages
 __MarkDoc__ requires two other packages for highlighting the syntax of Stata commands in the documents and providing additional functionalities to the package for creating dynamic tables and writing dynamic text. These packages can be installed from GitHub:
 
 ```js
