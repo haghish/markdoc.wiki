@@ -8,7 +8,7 @@ MarkDoc Documents
     - [[Learning statistics]]
     - [[Teaching statistics]]
     - [[Data analysis]]
-    - [[Stata package documentation]]
+    - [[Package documentation]]
 - [[Gallery]]
 - [Examples](http://bl.ocks.org/mbostock)
 - [[Tutorials]]
