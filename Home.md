@@ -48,10 +48,7 @@ __MarkDoc__ produces these document formats in several ways. Classically, __Mark
 
 <a href="http://haghish.com/markdoc"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png" align="left" width="200" hspace="10" vspace="6"></a>
 
-
-**MarkDoc** is a general-purpose literate programming package for Stata. **MarkDoc** is very simple and intuitive to use, yet a powerful software for creating dynamic documents interactively in a variety of formats such as *sthlp* (Stata help file), *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*.
-The software has a considerable focus on making literate programming easy-to-learn and practice for newbies. Therefore, it can be taught to undergraduate students in introductory courses to document code and practice statistical reporting.
-
+In this case, __MarkDoc__ processes the _smcl_ file and produces the document. The _smcl_ file can be written in any of the supported markup languages which are Markdown ()default), html, latex. A smcl log file that is written with Markdown can be converted to *pdf*, *docx*, *tex*, *html*, *odt*, *epub*, and *markdown*. If the smcl log file is written in html or latex, only a pdf and html or latex document can be exported respectively. Therefore, to get the maximum format compatibility from __MarkDoc__, [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php) is recommended compared to [LaTeX](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php) or html. 
 
 
 
