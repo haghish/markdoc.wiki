@@ -55,7 +55,6 @@ In this case, __MarkDoc__ processes the smcl file, which has a **.smcl** suffix 
 
 To ensure the analysis is **really reproducible**, converting a smcl file to a document is not enough. Instead a very restricted procedure is required to ensure the do-file loads all the variables that it uses for the analysis. In other words, the literate programming package should imagine there is no dataset loaded in Stata and then executes the do-file. 
 
-
 <br>
 
 <a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png" align="left" width="200" hspace="10" vspace="6"></a>
