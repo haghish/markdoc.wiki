@@ -9,6 +9,9 @@ MarkDoc Documents
     - [[Features]]
     - [[Applications]]
 - [Examples](http://bl.ocks.org/mbostock)
+    - [Dynamic Document](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
+    - [Dynamic Slides](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
+    - [Package Documentation](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
 - [[Tutorials]]
     - [Writing with Markdown in Stata](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
 - [[Plugins]]
