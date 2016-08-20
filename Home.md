@@ -53,11 +53,8 @@ In this case, __MarkDoc__ processes the smcl file, which has a **.smcl** suffix 
 
 <a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_do.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_do.png" align="left" width="200" hspace="10" vspace="6"></a>
 
-To ensure the analysis is **really reproducible**, converting a smcl file to a document is not enough. Instead a very restricted procedure is required to ensure the do-file loads all the variables that it uses for the analysis. In other words, the literate programming package should imagine **there is no dataset loaded in Stata** and then executes the do-file. 
+To ensure the analysis is **really reproducible**, converting a smcl file to a document is not enough. Instead a very restricted procedure is required to ensure the do-file loads all the variables that it uses for the analysis. In other words, the literate programming package should imagine there is no dataset loaded in Stata and then executes the do-file. 
 
-<!--
-it was required to begin the _do-file_ with opening a smcl log and optionally, closing the log file at the end of the do-file. Although, if the smcl log-file is open, __MarkDoc__ can also convert it to any format interactively, without requiring it to be closed or re-executed. This procedure was very convenient because `markdoc` command could be included in the _do-file_. However, the package also provides an alternative method for creating dynamic documents, which requires compiling the dynamic document in a way **to ensure that the script file defines all of the objects (dataset, variables, scalars, macros) that are used in the analysis**.
--->
 
 <br>
 
@@ -68,7 +65,7 @@ In addition, __MarkDoc__ can also create a dynamic document, presentation slides
   
 
 
-
+`markdoc` command for rendering smcl log files is very convenient and interactive. For example, it was required to begin the _do-file_ with opening a smcl log and optionally, closing the log file at the end of the do-file. Although, if the smcl log-file is open, __MarkDoc__ can also convert it to any format interactively, without requiring it to be closed or re-executed. This procedure was very convenient because `markdoc` command could be included in the _do-file_.
 
 
 
