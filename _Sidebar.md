@@ -10,5 +10,7 @@ MarkDoc Documents
 - [[Plugins]]
 
 ###Help
-- [Homepage](http://stackoverflow.com/questions/tagged/d3.js)
-- [Vignette](http://groups.google.com/group/d3-js)
+- [statalist.org](http://www.statalist.org/forums/forum/general-stata-discussion/general)
+- [Homepage](http://www.haghish.com/markdoc)
+- [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
+- [Vignette](http://haghish.com/resources/pdf/Haghish_MarkDoc_Vignette.pdf)
