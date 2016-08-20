@@ -14,6 +14,21 @@ Resources
 Features
 --------
 
+__MarkDoc__ has several unique features which makes it an ideal package for practicing literate programming at any level, from a complete newbie to an advanced programmer. 
+
+In general, __MarkDoc__ can:
+
+- highlight the syntax of Stata commands in HTML and PDF
+- Produce dynamic documents in several formats by:
+    - converting _smcl_ log file to any format
+    - actively reproducing a dynamic document from a _do-file_ 
+- Produce presentation slides in PDF or HTML 
+- Produce Stata package help files (sthlp) or package vignette (pdf, html, latex, docx, ...) from the source code
+- Render LaTeX mathematical notations in Microsoft Word docx, Open Office odt, html, and pdf
+- Capture a graph automatically from Stata and include it in the dynamic document or slides
+- Include a stored image in the dynamic document
+- Create dynamic tables
+- Write dynamic text for interpreting the results
 
 
 
