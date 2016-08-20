@@ -1,6 +1,6 @@
 ![MarkDoc logo](https://github.com/haghish/MarkDoc/blob/master/Documentation/MD2.png)
 
-##
+---
 
 - [[Home]]
 - [[Install]]
