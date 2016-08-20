@@ -22,6 +22,9 @@ __MarkDoc__ recognizes 4 markup languages for documentation which are Markdown, 
 4. Stata help files(*sthlp*, *smcl*). 
 
 
+Formats
+--------
+
 
 <a href="http://haghish.com/markdoc"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png" align="left" width="250" hspace="10" vspace="6"></a>
 
