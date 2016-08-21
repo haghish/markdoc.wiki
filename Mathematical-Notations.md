@@ -1,13 +1,13 @@
-__MarkDoc__ supports writing __LaTeX__ mathematical notations in various formats such as _docx_, _odt_, _pdf_, _slide_, _html_, and _latex_. 
+__MarkDoc__ supports writing __LaTeX__ mathematical notations in various formats such as _docx_, _odt_, _pdf_, _slide_, _html_, and _latex_. Although you might be writing your document with Markdown or HTML, you can always integrate LaTeX mathematical notations in your document. 
 
-<script type="text/javascript" async
-  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML">
-</script>
+Since Stata uses the `$` sign for global macros, avoid using this for writing inline notations. Instead, use `\(` and  `\)` signs for writing inline mathematical notions. For example:
 
-<p>
-When $a \ne 0$, there are two solutions to \(ax^2 + bx + c = 0\) and they are
-$$x = {-b \pm \sqrt{b^2-4ac} \over 2a}.$$
-</p>
+```js
+/***
+The population regression line is $ Y_i = \beta_0 + \beta_1 X_i + \epsilon_i $
+***/ 
+```
+
 
 ```js
 /***
