@@ -7,6 +7,11 @@
 - [[Install]]
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 - [[Additional Commands]]
+    - [[img]]
+    - [[tbl]]
+    - [[`txt`]]
+    - [[pandoc]]
+    - [[wkhtmltopdf]]
 - [[Tutorials]]
     - [[Mathematical Notations]]
     - [Writing with Markdown](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php)
