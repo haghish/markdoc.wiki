@@ -9,6 +9,7 @@ Resources
 * [Homepage](http://haghish.com/markdoc)
 * [Release Notes](https://github.com/haghish/MarkDoc/releases)
 * [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
+* [[Package Structure]]
 
 Features
 --------
