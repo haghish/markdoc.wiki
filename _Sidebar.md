@@ -9,7 +9,7 @@
 - [[Additional Commands]]
     - [[img]]
     - [[tbl]]
-    - [[`txt`]]
+    - `[[txt]]`
     - [[pandoc]]
     - [[wkhtmltopdf]]
 - [[Tutorials]]
