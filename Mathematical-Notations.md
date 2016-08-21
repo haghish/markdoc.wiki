@@ -2,7 +2,7 @@ __MarkDoc__ supports writing __LaTeX__ mathematical notations in various formats
 
 Since Stata uses the `$` sign for global macros, avoid using this for writing inline notations. Instead, use `\(` and  `\)` signs for writing inline mathematical notions. For example:
 
-```js
+```latex
 /***
 The population regression line is $ Y_i = \beta_0 + \beta_1 X_i + \epsilon_i $
 ***/ 
