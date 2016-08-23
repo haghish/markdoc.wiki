@@ -63,6 +63,12 @@ To ensure the analysis is **really reproducible**, converting a smcl file to a d
 In addition, __MarkDoc__ can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the **.do**, **.ado**, and **.mata** suffix. Similarly, the documentations can be written in Markdown, html, or latex. However, for exporting Stata help files, only Markdown, smcl, or a combination of these two markup languages can be used to create **.sthlp** files. While html and latex can be used for creating package vignettes, it seems more plausible to write the documentation by combining smcl and Markdown, which on the one hand can greatly simplifies writing Stata help files and on the other, ensures that the help file can have the flexibility of the smcl language when it is needed. 
 
 
+Dialog box
+----------
+
+To further facilitate using __MarkDoc__ in classrooms, a dialog box was written for Stata, which also shows the options and features of Stata. The dialog box is currently only supporting the _dynamic document_ engine of __MarkDoc__. 
+
+<img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_dialog_box.png" width="300" align="middle">
 
 
         
