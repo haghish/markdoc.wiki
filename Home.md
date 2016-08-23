@@ -68,7 +68,7 @@ Dialog box
 
 To further facilitate using __MarkDoc__ in classrooms, a dialog box was written for Stata, which also shows the options and features of Stata. The dialog box is currently only supporting the _dynamic document_ engine of __MarkDoc__. 
 
-<img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_dialog_box.png" width="300" align="middle">
+<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_dialog_box.png"><img src="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_dialog_box.png" width="200" align="middle"></a>
 
 
         
