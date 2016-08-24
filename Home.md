@@ -82,11 +82,10 @@ To further facilitate using __MarkDoc__ in classrooms, a dialog box was written 
 To use the dialog box, type:
 
 <pre class="sh_stata">
-	db markdoc
+db markdoc
 </pre>
 
-    db markdoc
-        
+     
 <br>
 
 Author
