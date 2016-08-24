@@ -87,7 +87,7 @@ Author
 
   _haghish@imbi.uni-freiburg.de_  
   _http://www.haghish.com/markdoc_  
-  _[@Haghish](https://twitter.com/Haghish)_   
+ [@Haghish](https://twitter.com/Haghish)  
   
 
 
