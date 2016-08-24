@@ -74,6 +74,7 @@ To use the dialog box, type:
 
     db markdoc
         
+<br>
 
 Author
 ------
