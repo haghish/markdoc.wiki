@@ -70,7 +70,11 @@ Dialog box
 
 To further facilitate using __MarkDoc__ in classrooms, a dialog box was written for Stata, which also shows the options and features of Stata. The dialog box is currently only supporting the _dynamic document_ engine of __MarkDoc__. 
 
+To use the dialog box, type:
+
+    db markdoc
         
+
 Author
 ------
   **E. F. Haghish**    
