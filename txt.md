@@ -60,12 +60,18 @@ The `code` argument changes the behavior of the __`txt`__ command to display the
 The supported `display_directives` are used in do-files and programs to produce formatted output. The directives are:
 
 
-| __Display directive__  | __Description__                        |
-|------------------------|----------------------------------------|
-| "double-quoted string" | displays the string without the quotes |
-|                        |                                        |
-|                        |                                        |
-
+| __Display directive__             | __Description__                                                     |
+|-----------------------------------|---------------------------------------------------------------------|
+| "double-quoted string"            | displays the string without the quotes                              |
+| `"compound double-quoted string"' | display the string without the outer quotes; allows embedded quotes |
+| [%fmt] [=] exp                    | allows results to be formatted                                      |
+| _skip(#)                          | skips # columns                                                     |
+| _column(#)                        | skips to the #th column                                             |
+| _newline                          | goes to a new line                                                  |
+| _newline(#)                       | skips # lines                                                       |
+| _dup(#)                           | repeats the next directive # times                                  |
+| ,                                 | displays one blank between two directives                           |
+| ,,                                | places no blanks between two directives                             |
 
 
 
