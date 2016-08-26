@@ -1,0 +1,11 @@
+The __`txt`__ command belongs to [Weaver package](https://github.com/haghish/Weaver), but it was updated to support __MarkDoc__, when Weaver is not in use, i.e. your "Weaver log" is off. The reason was to have a single command for writing dynamic text in both packages, instead of introducing another command... 
+
+### Features
+The __`txt`__ command can:
+
+- Write dynamic text, i.e. text that can interpret `scalar` and `macros` 
+- It can be used to use the values returned from Stata commands in the interpretation to minimize human errors and make them traceable
+- It can also be used to write `mono-space font` in the document
+- It can style text using the same markup language that the document is written with (Markdown, LaTeX, HTML)
+- It supports several display directives, similar to the __`display`__ command in Stata
+
