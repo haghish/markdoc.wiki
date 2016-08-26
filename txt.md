@@ -50,9 +50,8 @@ where the `display_directive` can be:
 The __`txt`__ command is to some extent similar to [`display`](http://www.stata.com/manuals14/pdisplay.pdf) command 
 in Stata. For example, it can be used to carry out a mathematical calculation by typing:
 
-<pre class="sh_stata">
-. txt 1+1
-</pre>
+
+    . txt 1+1
     > 2
 
 . It also 
