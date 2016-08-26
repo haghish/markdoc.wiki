@@ -15,6 +15,14 @@ status of the Weaver log by typing:
 . weave query
 </pre>
 
+The __`txt`__ command is to some extent similar to [`display`](http://www.stata.com/manuals14/pdisplay.pdf) command 
+in Stata. For example, it can be used to carry out a mathematical calculation by typing:
+
+    . txt 1+1
+    > 2
+
+
+
 #### Features
 The __`txt`__ command can:
 
@@ -45,15 +53,10 @@ where the `display_directive` can be:
         ,
         ,,
 
+The `code` argument changes the behavior of the __`txt`__ command to display the text as code, using a mono-space font. 
+
 ##### Display directives
 
-The __`txt`__ command is to some extent similar to [`display`](http://www.stata.com/manuals14/pdisplay.pdf) command 
-in Stata. For example, it can be used to carry out a mathematical calculation by typing:
 
 
-    . txt 1+1
-    > 2
-
-. It also 
-supports many of the display directives as well
 
