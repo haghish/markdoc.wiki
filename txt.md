@@ -1,6 +1,6 @@
 The __`txt`__ command belongs to [Weaver package](https://github.com/haghish/Weaver), but it was updated to support __MarkDoc__, when Weaver is not in use, i.e. your "Weaver log" is off. The reason was to have a single command for writing dynamic text in both packages, instead of introducing another command. This document only describes the use of the __`txt`__ command in __MarkDoc__ package.  
 
-### Features
+#### Features
 The __`txt`__ command can:
 
 - Write dynamic text, i.e. text that can interpret `scalar` and `macros` 
