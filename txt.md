@@ -139,6 +139,11 @@ I can also add indents to the text using the `_column()` directive:
     txt _column(10) "Hello World"
     >        Hello World
 
+Or skip a number of characters:
+
+    . txt _skip(10) "Hello World"
+    >           Hello World
+
 #### Remarks
 
 In contrast to the [`display`](http://www.stata.com/manuals14/pdisplay.pdf) command that prints 
