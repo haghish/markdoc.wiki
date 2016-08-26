@@ -57,6 +57,15 @@ The `code` argument changes the behavior of the __`txt`__ command to display the
 
 ##### Display directives
 
+The supported `display_directives` are used in do-files and programs to produce formatted output. The directives are:
+
+
+| __Display directive__  | __Description__                        |
+|------------------------|----------------------------------------|
+| "double-quoted string" | displays the string without the quotes |
+|                        |                                        |
+|                        |                                        |
+
 
 
 
