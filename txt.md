@@ -64,7 +64,7 @@ The supported `display_directives` are used in do-files and programs to produce 
 |-----------------------------------|---------------------------------------------------------------------|
 | "double-quoted string"            | displays the string without the quotes                              |
 | `"compound double-quoted string"' | display the string without the outer quotes; allows embedded quotes |
-| [%fmt] [=] exp                    | allows results to be formatted                                      |
+| [_%fmt_] [=] _exp_                | allows results to be formatted                                      |
 | _skip(#)                          | skips # columns                                                     |
 | _column(#)                        | skips to the #th column                                             |
 | _newline                          | goes to a new line                                                  |
@@ -72,6 +72,28 @@ The supported `display_directives` are used in do-files and programs to produce 
 | _dup(#)                           | repeats the next directive # times                                  |
 | ,                                 | displays one blank between two directives                           |
 | ,,                                | places no blanks between two directives                             |
+
+
+
+#### Remarks
+
+In contrast to the [`display`](http://www.stata.com/manuals14/pdisplay.pdf) command that prints 
+the scalar unformatted, the txt command uses the default `%10.2f` format for displaying the scalar. 
+This feature helps the users avoid specifying the format for every scalar, due to popularity of this 
+format. 
+
+    . scalar num = 10.123
+    . txt "The value of the scalar is " num
+    > The value of the scalar is 10.12
+
+However, specifying the format expression can overrule the default format. For example, to 
+display the value of the scalar with only 1 decimal place I can change the default format of the __`txt`__ command:
+
+    . txt "The value of the scalar is " %5.1f num
+    > The value of the scalar is 10.1
+        
+The example above will print the scalar with only 1 decimal number.  This feature only supports scalar 
+interpretation and does not affect the macro contents.
 
 
 
