@@ -22,7 +22,8 @@ Using a markup language for importing the an image requires two steps:
 2. including the graph to the dynamic document
 
 This procedure can be further simplified, using the __`img`__ command which can automatically capture the current 
-graph from Stata and include it in the dynamic document. The __`img`__ command adds the required markup syntax for importing a graph to the log that
+graph from Stata and include it in the dynamic document. This command is borrowed from the 
+[Weaver package](http://www.haghish.com/statistics/stata-blog/reproducible-research/weaver.php). 
 
 #### Features
 
@@ -61,11 +62,45 @@ Automatically include the current graph from Stata in the dynamic document
 
 #### Examples
 
+The __`img`__ command prints the required markup language in the smcl log to import a figure in the 
+dynamic document. If the `filename` is not specified, __`img`__ automatically captures the current graph 
+from Stata and includes it in the dynamic document. For example:
+
+    . sysuse auto
+    . histogram price
+    . img
+    >![](Weaver-figure/figure_2.png)
+
+In this example, __`img`__ has stored the current graph in a directory called __Weaver-figure__ and then 
+prints a markup syntax for importing the image in the dynamic document. If you are writing the documentation 
+using LaTeX, you have to change the markup language using the `markup()` option:
+
+    . img, markup(latex)
+    >\begin{figure}[h]
+    >\centering
+    >\includegraphics[width=350px, height=250px]{Weaver-figure/f
+    > igure_3.png}
+    >\end{figure}
+
+So instead of writing this LaTeX code for including the image, you just have used a simple command. As you 
+see by default, the image is imported with `width=350` and `height=250` pixels. You can also resize the 
+figure using the `width` and `height` options. This time, I use the HTML markup as example:
+
+    . img, markup(html) width(400) height(300)
+    ><img src="Weaver-figure/figure_4.png" class="center" width="400" height="300" >
+
+Unfortunately, markdown is a vey simplified markup language and it does not allow you to resize the image. Therefore, 
+if you want an image with a particular size you should use the second approach, namely, saving exporting 
+your figure with a particular size and then importing it in the dynamic document. However, 
+__this is only necessary in the html__ format. So if you are intending to produce __pdf__. __slide__, 
+__tex__, __docx__, or __odt__ from a markdown file, you don't have to worry about an oversized file. 
+__MarkDoc__ takes care of that. 
+
+Finally, if you want to add a _description_ to the graph or `center` the graph in the document, you can use the 
+`title()` and `center` options respectively. These options will add the required markup to style your figure 
+respectively. See the [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples) for further demonstrations.
+
 #### Remarks
 
-`img` is a command that __MarkDoc__ borrows from the [Weaver package](http://www.haghish.com/statistics/stata-blog/reproducible-research/weaver.php). The command can be used to:
+The __`img`__ command adds the required markup syntax for importing a graph to the log. The default markup language is [Markdown](http://daringfireball.net/). Therefore, if you are using a different markup language such as HTML or LaTeX, you should specify that using the `markup()` option. 
 
-- capture a graph from Stata and include it in the dynamic document automatically
-- load an image from the disk and include it in the dynamic document
-
-See the [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples) for further demonstrations.
