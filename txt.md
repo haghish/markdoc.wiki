@@ -6,7 +6,12 @@ __MarkDoc__ has a very convenient way for writing text in the dynamic document, 
 comment signs that are distinguished from regular comment. However, using comments for documentation 
 comes with a limit, namely, dynamic text - text that includes scalars and macros - cannot be displayed
 in the document. The __`txt`__ command provides a solution to this problem by displaying values of 
-scalar expressions or macros with text, allowing the users to write dynamic text. 
+scalar expressions or macros with text, allowing the users to write dynamic text. For example:
+
+    . sysuse auto
+    . summarize price
+    . txt "the mean of Price variable is " r(mean) 
+    > the mean of Price variable is 6165.26 
 
 You might wonder what is the benefit of writing dynamic text? The main benefit is reducing 
 human errors when returned values are meant to be used in the documentation. For example, 
@@ -27,8 +32,8 @@ foreach lname of varlist  var1 var2 ...    {
 The __`txt`__ command belongs to [Weaver package](https://github.com/haghish/Weaver), but it was 
 updated to support __MarkDoc__. The reason was to have a single command for writing dynamic text in
  both packages, instead of introducing another command. You can only use the __`txt`__ command in 
-__MarkDoc__, when Weaver is not in use, i.e. your "Weaver log" is off. You can always check the 
-status of the Weaver log by typing:
+__MarkDoc__, when Weaver is not in use, i.e. your "Weaver log" is off. To check the 
+status of the Weaver log type:
 
 <pre class="sh_stata">
 . weave query
@@ -72,7 +77,8 @@ where the `display_directive` can be:
         ,
         ,,
 
-The `code` argument changes the behavior of the __`txt`__ command to display the text as code, using a mono-space font. 
+The `code` argument changes the behavior of the __`txt`__ command to display the text as a code block, 
+using a mono-space font (see below).
 
 ##### Display directives
 
@@ -105,6 +111,33 @@ a "Heading 3" dynamic text as follows:
 or if you are writing your documentation in LaTeX:
 
     . txt "\subsubsection{some text ...} "
+
+
+#### Examples
+
+You can use the __`txt`__ command for interpreting your results. This works 
+very similar to using the `display` command. 
+
+    . sysuse auto
+    . summarize price
+    . txt "the mean of Price variable is " r(mean) " and SD is " %9.3f r(sd)
+    > the mean of Price variable is 6165.26 and SD is 2949.496
+
+Using the `display_directives` reveals the power of the __`txt`__ command for producing 
+dynamic text with a particular structure. For example, you can use the `_newline` or simply 
+`_n` to begin a new line. However, if you are writing in Markdown, HTML, and LaTeX, breaking the 
+line is not enough to make sure the output also will be in multiple lines, although the __`txt__` command 
+will break the lines in the smcl log anyway. In the example below, which assumes writing with markdown, 
+I use double space characters at the end of each line to break the lines in the output. 
+end of each line to ensure the output generated from 
+
+    txt "this is the first line  " _n ///
+        "and this is the second line  "
+
+I can also add indents to the text using the `_column()` directive:
+
+    txt _column(10) "Hello World"
+    >        Hello World
 
 #### Remarks
 
