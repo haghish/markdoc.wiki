@@ -1,9 +1,28 @@
 <script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
 
 #### Description
-The __`txt`__ command Prints string and values of scalar expressions or macros in dynamic document, 
-allowing the users to write dynamic text. By default, the command writes a text paragraph. However, 
-you can style your text using the same markup language that is used in the document. 
+
+__MarkDoc__ has a very convenient way for writing text in the dynamic document, using a special 
+comment signs that are distinguished from regular comment. However, using comments for documentation 
+comes with a limit, namely, dynamic text - text that includes scalars and macros - cannot be displayed
+in the document. The __`txt`__ command provides a solution to this problem by displaying values of 
+scalar expressions or macros with text, allowing the users to write dynamic text. 
+
+You might wonder what is the benefit of writing dynamic text? The main benefit is reducing 
+human errors when returned values are meant to be used in the documentation. For example, 
+you want to mention the mean of a variable in a text paragraph. The mean, however, can change 
+if you drop an observation. Writing dynamic text will ensure that anytime there is a change 
+in the data, the values in the text will be automatically updated. There is another advantage 
+for using the __`txt`__ command. Namely, you can produce dynamic text from a loop or a 
+program. For example, imagine you are looping over many `varlists` and you wish to include 
+the results in separate sections. You could: 
+
+<pre class="sh_stata">
+foreach lname of varlist  var1 var2 ...    {
+  txt "### Analyzing Variable `lname` 
+  ...
+}
+</pre>
 
 The __`txt`__ command belongs to [Weaver package](https://github.com/haghish/Weaver), but it was 
 updated to support __MarkDoc__. The reason was to have a single command for writing dynamic text in
@@ -74,6 +93,18 @@ The supported `display_directives` are used in do-files and programs to produce 
 | ,,                                | places no blanks between two directives                             |
 
 
+#### Styling dynamic text
+
+By default, the __`txt`__ command writes a text paragraph. However, 
+the text can be displayed differently in the dynamic document using the same markup language that is 
+used in the document. For example, if you are writing your document in Markdown, you can write 
+a "Heading 3" dynamic text as follows:
+
+    . txt "### some text ... "
+
+or if you are writing your documentation in LaTeX:
+
+    . txt "\subsubsection{some text ...} "
 
 #### Remarks
 
@@ -92,7 +123,7 @@ display the value of the scalar with only 1 decimal place I can change the defau
     . txt "The value of the scalar is " %5.1f num
     > The value of the scalar is 10.1
         
-The example above will print the scalar with only 1 decimal number.  This feature only supports scalar 
+The example above will print the scalar with only 1 decimal number. This feature only supports scalar 
 interpretation and does not affect the macro contents.
 
 
