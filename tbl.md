@@ -9,7 +9,13 @@ to the
 - It can also align the content of each column to the left, center, or right 
 - It creates a table somehow similar to the way a matrix is defined in Stata
 
+#### Syntax
+
+The __`tbl`__ command creates a dynamic table in the specified markup language. The default is Markdown:
+
+    tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) left center ] 
+
+
+
 #### Remarks
-The __`tbl`__ command __only creates Markdown table__. Therefore, if you wish to create a dynamic table in documents 
-written in HTML or LaTeX, you are left with the [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) 
-command. 
+
