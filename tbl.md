@@ -80,6 +80,7 @@ using Markdown, and you want to create a table similar to the previous 3 by 3 ta
 obtain the values from local macros. 
 
 __Example 4.__ Dynamic table problem
+
 ~~~
 //OFF
 local l1 Cat
