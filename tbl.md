@@ -16,7 +16,7 @@ markup language is Markdown. The syntax of the command is:
 
     tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) left center ] 
 
-where the * represents a display directive which is:
+where the __`*`__ represents a display directive which is:
 
         "double-quoted string"
         `"compound double-quoted string"'
