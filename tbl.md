@@ -11,10 +11,20 @@ to the
 
 #### Syntax
 
-The __`tbl`__ command creates a dynamic table in the specified markup language. The default is Markdown:
+The __`tbl`__ command creates a dynamic table in the specified markup language. The default 
+markup language is Markdown. The syntax of the command is:
 
     tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) left center ] 
 
+where the * represents a display directive which is:
+
+        "double-quoted string"
+        `"compound double-quoted string"'
+        [%fmt] [=]exp
+        , 
+        {l}
+        {c}
+        {r}
 
 
 #### Remarks
