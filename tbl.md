@@ -3,6 +3,7 @@ Any of the supported markup languages (Markdown, HTML, LaTeX) can be used to cre
 examples of Markdown, HTML, and LaTeX tables that generate a 3 by 3 table.
 
 __Table 1.__ _preview of the example table written in Markdown_
+
 | __Animals__ | __Sports__ | __Fruits__ |
 |-------------|------------|------------|
 | Cat         | Soccer     | Apple      |
