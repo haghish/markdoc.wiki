@@ -82,27 +82,19 @@ obtain the values from local macros.
 __Example 4.__ Dynamic table problem
 
 ~~~
-//OFF
 local l1 Cat
 local l2 Dog
 local l3 Soccer
 local l4 Basketball
 local l5 Apple 
 local l6 Orange
-//ON
 
-txt 						///
+txt                                             ///
 "| __Animals__ | __Sports__ | __Fruits__ |"  _n ///
 "|-------------|------------|------------|"  _n ///
 "| `l1'        | `l3'       | `l5'       |"  _n ///
 "| `l2'        | `l4'       | `l6'       |"  _n
-
-> | __Animals__ | __Sports__ | __Fruits__ |
-> |-------------|------------|------------|
-> | Cat        | Soccer       | Apple       |
-> | Dog        | Basketball       | Orange       |
-
-~~~ 
+~~~
 
 This example will be rendered similar to the __Table 1__. But creating such a table requires a lot of work. 
 __MarkDoc__ provides a simple method for creating a dynamic table, which is using the __`tbl`__ command. 
