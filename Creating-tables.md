@@ -99,6 +99,8 @@ txt                                             ///
 ~~~
 
 This example will be rendered similar to the __Table 1__. But creating such a table requires a lot of work. 
-__MarkDoc__ provides a simpler method for creating a dynamic table, which is using the __`tbl`__ command. 
+__MarkDoc__ provides a simpler method for creating a dynamic table, which is using the 
+[__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl) command. 
+[This command is documented in a separate section](https://github.com/haghish/MarkDoc/wiki/tbl). 
 
 
