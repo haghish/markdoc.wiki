@@ -10,7 +10,7 @@ can do with this command.
 
 The syntax of the command is as follows:
 
-    pandoc [anything] [, install pandoc(str) ]
+    pandoc command
 
 The `install` option automatically installs a portable version of Pandoc and the `pandoc(str)` option 
 specifies the path to Pandoc. 
