@@ -40,8 +40,8 @@ where the __`*`__ represents a display directive which is:
 
 #### Remarks
 
-For using LaTeX symbols in the __tbl__ command, place a "{bf:#}" before "__\__" 
-sign of LaTeX code to avoid confusion with backslash required for separating rows of the table. 
-For example, write __#\beta__ instead of __\beta__ to render the Beta in the 
-table. More over, for rendering LaTeX mathematical notations in the __tbl__ 
-command, use double dollar sign "{bf:$$}". 
+For using LaTeX symbols in the __`tbl`__ command, place a __`#`__ before __`\`__ sign 
+of LaTeX code to avoid confusion with backslash required for separating rows of the table. 
+For example, write __`#\beta`__ instead of __`\beta`__ to render the Beta in the 
+table. More over, for rendering LaTeX mathematical notations in the __`tbl`__ 
+command, use double dollar sign __`$$`__. 
