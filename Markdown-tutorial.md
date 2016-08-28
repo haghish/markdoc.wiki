@@ -23,6 +23,8 @@ represent header 6:
 #### H4
 ##### H5
 ###### H6
+
+This is a text paragraph, which requires no syntax. 
 ~~~
 
 Markdown also provides an alternative syntax for creating header 1 and 2, which further improves the readability 
