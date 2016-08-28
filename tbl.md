@@ -60,8 +60,13 @@ MacOSX|Macintosh (Intel 64-bit)|haghish
 
 #### Remarks
 
-For using LaTeX symbols in the __`tbl`__ command, place a __`#`__ before __`\`__ sign 
-of LaTeX code to avoid confusion with backslash required for separating rows of the table. 
-For example, write __`#\beta`__ instead of __`\beta`__ to render the Beta in the 
-table. More over, for rendering LaTeX mathematical notations in the __`tbl`__ 
-command, use double dollar sign __`$$`__. 
+Note that the __`tbl`__ command parses the rows using the backslash symbol. Therefore, 
+to include LaTeX notations in a dynamic table that begin with a backslash such as 
+__`\beta`__ or __`95\%`__, double backslash should be used to avoid conflict with 
+the parsing syntax (e.g. __`\\beta`__ and __`95\\%`__ ). Here are a couple of examples:
+
+    . tbl ("$\\beta$", "$95\\%$ Confidence Interval" \ "values...", "values...")
+
+![](https://github.com/haghish/MarkDoc/raw/master/Resources/images/math01.png) 
+
+
