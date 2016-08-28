@@ -38,6 +38,15 @@ where the __`*`__ represents a display directive which is:
 | {c}                               | creates a center-aligned column                                     |
 | {r}                               | creates a right-aligned column                                      |
 
+#### Examples
+
+creating a simple 2x3 table with string and numbers
+    . tbl ("Column 1", "Column 2", "Column 3" \ 10, 100, 1000 )
+
+creating a table that includes scalars and aligns the columns to left, center, and right respectively
+    . tbl ({l}"Left", {c}"Centered", {r}"Right" \ c(os),  c(machine_type), c(username))
+
+
 #### Remarks
 
 For using LaTeX symbols in the __`tbl`__ command, place a __`#`__ before __`\`__ sign 
