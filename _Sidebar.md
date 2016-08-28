@@ -13,8 +13,8 @@
     - [[pandoc]]
     - [[wkhtmltopdf]]
 - [[Tutorials]]
-    - [[Mathematical Notations]]
     - [Markdown tutorial](https://github.com/haghish/MarkDoc/wiki/Markdown-tutorial)
+    - [[Mathematical Notations]]
     - [Writing with LaTeX](http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php)
     - [Creating tables](https://github.com/haghish/MarkDoc/wiki/Creating-tables)
 - [[Help]]
