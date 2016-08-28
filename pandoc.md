@@ -18,9 +18,11 @@ specifies the path to Pandoc.
 #### Examples
 
 executing Pandoc command
+
     . pandoc filename -o filename
 
 adding more Pandoc arguments
+
     . pandoc -s -S filename -o filename
 
 
