@@ -26,6 +26,26 @@ where the __`*`__ represents a display directive which is:
         {c}
         {r}
 
+##### Options
+
+The __`tbl`__ command takes fairly simple options. When HTML or LaTeX markup languages are used 
+for writing the documentation, the `markup(str)` option must be specified. Otherwise, the command 
+will append Markdown syntax to the log. 
+
+As noted, Markdown is a very minimalistic markup language with limited styling 
+possibilities. Therefore, there should be no surprise that the `width(int)`, `height(int)`, and 
+`center` options are only available when writing in HTML or LaTeX.
+
+| __Optopns__ | __Discription__                                                  |
+|-------------|------------------------------------------------------------------|
+| markup(str) | specifies the markup language that is used for documentation     |
+| title(str)  | displays the table description                                   |
+| width(int)  | specifies the width of the table in HTML and LaTeX               |
+| height(int) | specifies the height of the table in HTML and LaTeX              |
+| center      | aligns the table to the center of the document in HTML and LaTeX |
+| left        | aligns the table to the left of the document                     |
+
+
 ##### Display directives
 
 | __Display Directive__             | __Discription__                                                     |
