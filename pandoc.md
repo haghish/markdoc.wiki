@@ -12,8 +12,6 @@ The syntax of the command is as follows:
 
     pandoc command
 
-The `install` option automatically installs a portable version of Pandoc and the `pandoc(str)` option 
-specifies the path to Pandoc. 
 
 #### Examples
 
@@ -28,4 +26,5 @@ adding more Pandoc arguments
 
 #### Remarks
 
-Users can permanently define the path to Pandoc software using the `weave setup` command. 
+Users can permanently define the path to Pandoc software using the __`weave setup`__ command if they have not installed 
+Pandoc automatically, using the __`install`__ option.  
