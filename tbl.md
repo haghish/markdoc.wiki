@@ -70,3 +70,5 @@ the parsing syntax (e.g. __`\\beta`__ and __`95\\%`__ ). Here are a couple of ex
 ![](https://github.com/haghish/MarkDoc/raw/master/Resources/images/math01.png) 
 
 
+![](https://github.com/haghish/MarkDoc/raw/master/Resources/images/math02.png) 
+
