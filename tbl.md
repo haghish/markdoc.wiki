@@ -66,9 +66,8 @@ __`\beta`__ or __`95\%`__, double backslash should be used to avoid conflict wit
 the parsing syntax (e.g. __`\\beta`__ and __`95\\%`__ ). Here are a couple of examples:
 
     . tbl ("$\\beta$", "$95\\%$ Confidence Interval" \ "values...", "values...")
-
 ![](https://github.com/haghish/MarkDoc/raw/master/Resources/images/math01.png) 
 
-
+    . tbl ("$\\beta$", "$\\epsilon$" \ "$\\sum$", "$\\prod$")
 ![](https://github.com/haghish/MarkDoc/raw/master/Resources/images/math02.png) 
 
