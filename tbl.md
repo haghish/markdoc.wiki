@@ -14,7 +14,7 @@ to the
 The __`tbl`__ command creates a dynamic table in the specified markup language. The default 
 markup language is Markdown. The syntax of the command is:
 
-    tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) left center ] 
+    tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) center left ] 
 
 where the __`*`__ represents a display directive which is:
 
@@ -26,6 +26,17 @@ where the __`*`__ represents a display directive which is:
         {c}
         {r}
 
+##### Display directives
+
+| __Display Directive__             | __Discription__                                                                                     |
+|-----------------------------------|-----------------------------------------------------------------------------------------------------|
+| "double-quoted string"            | displays the string without the quotes                                                              |
+| `"compound double-quoted string"' | display the string without the outer quotes; allows embedded quotes                                 |
+| [%fmt] [=] __exp__                | allows results to be formatted                                                                      |
+| ,                                 | separates the directives of each column of the table                                                |
+| {l}                               | if placed before any of the directives mentioned above, this,directive create a left-aligned column |
+| {c}                               | creates a center-aligned column                                                                     |
+| {r}                               | creates a right-aligned column                                                                      |
 
 #### Remarks
 
