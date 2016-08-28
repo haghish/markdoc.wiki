@@ -6,6 +6,10 @@ within Stata. The only advantage of this command is that it simplifies calling P
 need of memorizing Pandoc path. See [Pandoc Examples](http://pandoc.org/demos.html) to get an idea of what you 
 can do with this command.
 
+There are plenty of occasions that the __`pandoc`__ command can be very helpful. For example, imagine 
+you have used a user-written command to export a LaTeX or HTML table but you wish to include a Markdown 
+table in your document. You can use the __`pandoc`__ command to automatically convert the file 
+ 
 #### Syntax
 
 The syntax of the command is as follows:
