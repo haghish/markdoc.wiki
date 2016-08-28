@@ -56,7 +56,7 @@ In this case, __MarkDoc__ processes the smcl file, which has a **.smcl** suffix 
 <br>
 
 <center>
-<a href="../images/markdoc_do.png"><img src="../images/markdoc_do.png" width="200" hspace="10" vspace="6"></a>
+<a href="./images/markdoc_do.png"><img src="./images/markdoc_do.png" width="200" hspace="10" vspace="6"></a>
 </center>
 
 To ensure the analysis is **really reproducible**, converting a smcl file to a document is not enough. Instead a very restricted procedure is required to ensure the do-file loads the dataset that it uses for the analysis. In other words, the literate programming package should imagine there is no dataset loaded in Stata and then executes the do-file in a cleared workspace. When __MarkDoc__ is given a Stata _do-file_, it executes the the script file in a new workspace and produces the dynamic document or presentation slides in any of the supported formats. 
