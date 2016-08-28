@@ -28,15 +28,20 @@ where the __`*`__ represents a display directive which is:
 
 ##### Display directives
 
-| __Display Directive__             | __Discription__                                                                                     |
-|-----------------------------------|-----------------------------------------------------------------------------------------------------|
-| "double-quoted string"            | displays the string without the quotes                                                              |
-| `"compound double-quoted string"' | display the string without the outer quotes; allows embedded quotes                                 |
-| [%fmt] [=] __exp__                | allows results to be formatted                                                                      |
-| ,                                 | separates the directives of each column of the table                                                |
-| {l}                               | if placed before any of the directives mentioned above, this,directive create a left-aligned column |
-| {c}                               | creates a center-aligned column                                                                     |
-| {r}                               | creates a right-aligned column                                                                      |
+| __Display Directive__             | __Discription__                                                     |
+|-----------------------------------|---------------------------------------------------------------------|
+| "double-quoted string"            | displays the string without the quotes                              |
+| `"compound double-quoted string"' | display the string without the outer quotes; allows embedded quotes |
+| [%fmt] [=] __exp__                | allows results to be formatted                                      |
+| ,                                 | separates the directives of each column of the table                |
+| {l}                               | creates a left-aligned column                                       |
+| {c}                               | creates a center-aligned column                                     |
+| {r}                               | creates a right-aligned column                                      |
 
 #### Remarks
 
+For using LaTeX symbols in the __tbl__ command, place a "{bf:#}" before "__\__" 
+sign of LaTeX code to avoid confusion with backslash required for separating rows of the table. 
+For example, write __#\beta__ instead of __\beta__ to render the Beta in the 
+table. More over, for rendering LaTeX mathematical notations in the __tbl__ 
+command, use double dollar sign "{bf:$$}". 
