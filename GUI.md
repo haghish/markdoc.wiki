@@ -1,0 +1,6 @@
+MarkDoc includes a dialog box (GUI), which not only makes working with the package easier, but also shows all of the potential of the package for writing dynamic documents, dynamic presentation slides, and Stata help files and package vignette. To begin using the GUI, type:
+
+    . db markdoc
+
+The command will open the following window:
+
