@@ -4,3 +4,4 @@ MarkDoc includes a dialog box (GUI), which not only makes working with the packa
 
 The command will open the following window:
 
+![](https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png)
