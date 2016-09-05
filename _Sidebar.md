@@ -6,7 +6,7 @@
 - [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
 - [[Install]]
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
-- [GUI](https://github.com/haghish/MarkDoc/wiki/gui)
+- [GUI](https://github.com/haghish/MarkDoc/wiki/GUI)
 - [[Additional Commands]]
     - [[img]]
     - [[tbl]]
