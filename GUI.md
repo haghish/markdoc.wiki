@@ -30,7 +30,7 @@ The second tab is for creating PDF or HTML-based presentation slides.
 While generating HTML-based presentation slides can be attractive for some users, most users probably find the PDF presentation slides more useful and portable. The PDF presentation slides require LaTeX, however, they can be written in Markdown, which makes generating slides much easier. Moreover, MarkDoc includes several options for customizing the PDF slides. All of the Beamers' themes, colors, and fonts, as well as options for specifying the font size of Stata output and also the width and height of the slides can be customized.  
 
 
-### Package VIgnette
+### Package Vignette
 
 The package vignette tab uses ado-file or mata-file and extracts the documentation written in the file to generate a dynamic Stata help file (sthlp) or a package vignette, in any of the supported formats. The documentation can be written in smcl or a combination of smcl and Markdown. The package vignette tab is shown below:
 
@@ -38,5 +38,5 @@ The package vignette tab uses ado-file or mata-file and extracts the documentati
 <a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_vignette.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_vignette.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
-It is recommended to write the documentation in combination of Markdown and smcl, which significantly simplifies writing and editing package documentation. 
+It is recommended to write the documentation in combination of Markdown and smcl, which significantly simplifies writing and editing package documentation. This will ensure that your vignette documents will look as good as your Stata files.
 
