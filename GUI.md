@@ -11,5 +11,5 @@ The command will open the following window:
 You can select a smcl log-file or a do-file to produce your dynamic document. The default markup is __Markdown__ but you can change that to HTML or LaTeX. The GUI also includes tips. By holding your mouse pointer on a object in the GUI, the tip will appear:
 
 <center>
-<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png"  width="400" hspace="10" vspace="6"></a>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"  width="400" hspace="10" vspace="6"></a>
 </center>
