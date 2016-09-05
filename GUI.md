@@ -29,6 +29,12 @@ The second tab is for creating PDF or HTML-based presentation slides.
 
 While generating HTML-based presentation slides can be attractive for some users, most users probably find the PDF presentation slides more useful and portable. The PDF presentation slides require LaTeX, however, they can be written in Markdown, which makes generating slides much easier. Moreover, MarkDoc includes several options for customizing the PDF slides. All of the Beamers' themes, colors, and fonts, as well as options for specifying the font size of Stata output and also the width and height of the slides can be customized.  
 
+__NOTE__ that generating dynamic slides is not yet documented in this manual, nor it is mentioned in the journal article. However the [torture tests include a directory called Beamer](https://github.com/haghish/MarkDoc/tree/master/Torture_test/Beamer) that has several examples for generating dynamic slides with Markdown and LaTeX. Basically, creating slides is not really different for generating documents (despite the options and the engine), however, you should separate the slides from one another. When writing with Markdown, you can separate the slides by:
+
+1. Writing heading 1
+2. Using a line `---` which breaks the slide
+3. Creating a new documentation chunk using "__/***__" and "__***/__" signs
+
 
 ### Package Vignette
 
