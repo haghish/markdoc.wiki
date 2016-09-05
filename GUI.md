@@ -21,3 +21,15 @@ MarkDoc GUI is divided into three main tabs, which also demonstrates the three s
 </center>
 
 The presentation slide also has a [YAML generator](http://yaml.org/) GUI, which allows detailed styling of the PDF presentation slides. 
+
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_yaml.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_yaml.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+
+When you generate the YAML, you should save to a text file, which looks like the image below:
+
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/yaml.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/yaml.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+
+Next, you can use the text file as a layout template or simply, copy-paste the code within the special MarkDoc notation (i.e. "__/***__" and "___***/__") in the source code:
