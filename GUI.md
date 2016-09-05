@@ -2,34 +2,41 @@ MarkDoc includes a dialog box (GUI), which not only makes working with the packa
 
     . db markdoc
 
-The command will open the following window:
+The command will open the GUI, which is divided into three main tabs, demonstrating the three separate engines that are included in MarkDoc package. The tabs are __Dynamic Document__, __Presentation SLide__, and __Package Vignette__. 
+
+In contrast to most of the Stata GUIs - which include a main tab and several tabs for options - the tabs in MarkDoc GUI are independent (because the engines are also independent). Therefore, if you wish to create a dynamic presentation slide or Stata help files, you should select the source file and options in the specified tab. 
+
+### Dynamic Document Tab
+
+The first tab of the GUI is for creating dynamic documents from a source file, which can be a smcl log-file or a do-file. MarkDoc processes these two source files differently. A smcl log-file will simply be converted to a dynamic document, whereas a do-file will be executed in a new workspace (i.e. the currently loaded data will not be available. You should include all of the code in the do-file) and the results are used to generate a dynamic document. When typing `db markdoc`, the following window appears:
 
 <center>
 <a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
-You can select a smcl log-file or a do-file to produce your dynamic document. The default markup is __Markdown__ but you can change that to HTML or LaTeX. The GUI also includes tips. By holding your mouse pointer on an object in the GUI, the tip will appear. For example, if you hold your pointer on the "Markup language", the following box will appear: 
+The default markup is __Markdown__ but you can change that to HTML or LaTeX. The GUI also includes tips. By holding your mouse pointer on an object in the GUI, the tip will appear. For example, if you hold your pointer on the "Markup language", the following box will appear: 
 
 <center>
 <a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
-MarkDoc GUI is divided into three main tabs, which also demonstrates the three separate engines of the package. The second tab is for creating PDF or HTML-based presentation slides. 
+### Presentation Slide Tab
+The second tab is for creating PDF or HTML-based presentation slides. 
 
 <center>
 <a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_slide.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_slide.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
-The presentation slide also has a [YAML generator](http://yaml.org/) GUI, which allows detailed styling of the PDF presentation slides. 
+While generating HTML-based presentation slides can be attractive for some users, most users probably find the PDF presentation slides more useful and portable. The PDF presentation slides require LaTeX, however, they can be written in Markdown, which makes generating slides much easier. Moreover, MarkDoc includes several options for customizing the PDF slides. All of the Beamers' themes, colors, and fonts, as well as options for specifying the font size of Stata output and also the width and height of the slides can be customized.  
+
+
+### Package VIgnette
+
+The package vignette tab uses ado-file or mata-file and extracts the documentation written in the file to generate a dynamic Stata help file (sthlp) or a package vignette, in any of the supported formats. The documentation can be written in smcl or a combination of smcl and Markdown. The package vignette tab is shown below:
 
 <center>
-<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_yaml.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_yaml.png"  width="400" hspace="10" vspace="6"></a>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_vignette.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_vignette.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
-When you generate the YAML, you should save to a text file, which looks like the image below:
+It is recommended to write the documentation in combination of Markdown and smcl, which significantly simplifies writing and editing package documentation. 
 
-<center>
-<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/yaml.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/yaml.png"  width="400" hspace="10" vspace="6"></a>
-</center>
-
-Next, you can use the text file as a layout template or simply, copy-paste the code within the special MarkDoc notation (i.e. "__/***__" and "___***/__") in the source code:
