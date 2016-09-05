@@ -14,3 +14,10 @@ You can select a smcl log-file or a do-file to produce your dynamic document. Th
 <a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
+MarkDoc GUI is divided into three main tabs, which also demonstrates the three separate engines of the package. The second tab is for creating PDF or HTML-based presentation slides. 
+
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_slide.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_slide.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+
+The presentation slide also has a [YAML generator](http://yaml.org/) GUI, which allows detailed styling of the PDF presentation slides. 
