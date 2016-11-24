@@ -1,0 +1,37 @@
+Dynamic text
+============
+
+So far the only way for writing dynamic text - that is text that includes macros and scalars for interpreting the results has been using the [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) command. The [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) command is very enabling, it can be used inside loops, programs, etc, to display dynamic text in the dynamic document. 
+
+But I have been trying to make working with __MarkDoc__ as simple as possible. Recently I developed a new marker, named __`<!*!>`__ that can be used inside the documentation to view local and global macros, numeric and string scalars, as well as scalars from matrices and data sets. The syntax is fairly symple, instead of the __*__, put the object that you wish to evaluate. 
+
+### Examples
+
+1. Assume you have a local macro named `a` and you want to evaluate it inside your text. You'd write:
+
+~~~{js}
+local macro a = 1
+scalar b = 2
+
+/***
+This is heading <!`a'!>
+=======================
+
+This is heading <!b!>
+---------------------
+
+***/
+~~~
+
+if you save this script in a Stata do-file -- say `example.do` -- and execute it with `markdoc`:
+
+      markdoc example.do, export(html) replace
+
+you see that the local macro `a` is updated to 1 and scalar `b` is updated to 2. Note the difference between the way the `a` and `b` are called inside the __`<!*!>`__ markers. 
+
+
+This procedure is much easier than using the [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) command and more natural to the way Markdoc takes care of writing the documentation. However, it only works if you execute a do-file with  `markdoc`. 
+
+
+---
+
