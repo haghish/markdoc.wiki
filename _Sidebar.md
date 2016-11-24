@@ -7,6 +7,7 @@
 - [[Install]]
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 - [GUI](https://github.com/haghish/MarkDoc/wiki/GUI)
+- [[Dynamic text]]
 - [[Additional Commands]]
     - [[img]]
     - [[tbl]]
