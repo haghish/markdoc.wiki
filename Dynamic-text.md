@@ -22,13 +22,23 @@ __Object__      | __Description__
 ~~~{js}
 local macro a = 1
 scalar b = 2
+matrix define A = (20,30\40,50)
 
 /***
 This is heading <!`a'!>
 =======================
 
+The values of a matrix can be displayed within the text. For example, 
+you can write <!A[1,1]!> which shows the scalar of the first row and 
+first column of the matrix in your documentation. This feature makes 
+writing dynamic text much more convenient compared to the previous procedure.
+
 This is heading <!b!>
 ---------------------
+
+REMEMBER, that this procedure only works if you execute a do-file with
+markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
+
 
 ***/
 ~~~
