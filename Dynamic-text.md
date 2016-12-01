@@ -4,13 +4,13 @@ But I have been trying to make working with __MarkDoc__ as simple as possible. R
 
 __Object__        | __Description__
 ----------------- | ---------------
-`<!scalar!>`      | Numeric or String scalar
-`<!matrix[r,c]!>` | Numeric scalar from a matrix
-`<!variable[n]!>` | Nth observation of a variable
-`<!`local'!>`     | Numeric local macro
-`<!$global!>`     | Numeric global macro
-`<!"\`local'"!>`   | String local macro
-`<!"$global"!>`   | String global macro
+<!scalar!>      | Numeric or String scalar
+<!matrix[r,c]!> | Numeric scalar from a matrix
+<!variable[n]!> | Nth observation of a variable
+<!`local'!>     | Numeric local macro
+<!$global!>     | Numeric global macro
+<!"`local'"!>   | String local macro
+<!"$global"!>   | String global macro
 
 ### Examples
 
