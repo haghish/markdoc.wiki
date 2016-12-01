@@ -5,12 +5,12 @@ But I have been trying to make working with __MarkDoc__ as simple as possible. R
 __Object__        | __Description__
 ----------------- | ---------------
 <code><!scalar!></code>      | Numeric or String scalar
-<!matrix[r,c]!> | Numeric scalar from a matrix
-<!variable[n]!> | Nth observation of a variable
-<!`local'!>     | Numeric local macro
-<!$global!>     | Numeric global macro
-<!"`local'"!>   | String local macro
-<!"$global"!>   | String global macro
+<code><!matrix[r,c]!></code> | Numeric scalar from a matrix
+<code><!variable[n]!></code> | Nth observation of a variable
+<code><!`local'!></code>     | Numeric local macro
+<code><!$global!></code>     | Numeric global macro
+<code><!"`local'"!></code>   | String local macro
+<code><!"$global"!></code>   | String global macro
 
 ### Examples
 
