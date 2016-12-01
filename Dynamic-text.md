@@ -4,7 +4,7 @@ But I have been trying to make working with __MarkDoc__ as simple as possible. R
 
 __Object__        | __Description__
 ----------------- | ---------------
-<pre><!scalar!></pre>      | Numeric or String scalar
+<code><!scalar!></code>      | Numeric or String scalar
 <!matrix[r,c]!> | Numeric scalar from a matrix
 <!variable[n]!> | Nth observation of a variable
 <!`local'!>     | Numeric local macro
