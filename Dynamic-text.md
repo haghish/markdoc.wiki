@@ -1,6 +1,6 @@
 So far the only way for writing dynamic text - that is text that includes macros and scalars for interpreting the results has been using the [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) command. The [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) command is very enabling, it can be used inside loops, programs, etc, to display dynamic text in the dynamic document. 
 
-But I have been trying to make working with __MarkDoc__ as simple as possible. Recently I developed a new marker, named __`<!*!>`__ that can be used inside the documentation to view local and global macros, numeric and string scalars, as well as scalars from matrices and data sets. The syntax is fairly symple, instead of the __*__, put the object that you wish to evaluate. The object can be:
+But I have been trying to make working with __MarkDoc__ as simple as possible. Recently I developed a new marker, named __`<!*!>`__ that can be used inside the documentation to view local and global macros, numeric and string scalars, as well as scalars from matrices and data sets. The syntax is fairly simple, instead of the __*__, put the object that you wish to evaluate. The object can be:
 
 __Object__      | __Description__
 --------------- | ---------------
