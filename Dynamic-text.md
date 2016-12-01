@@ -9,7 +9,7 @@ __Object__        | __Description__
 `<!variable[n]!>` | Nth observation of a variable
 `<!`local'!>`     | Numeric local macro
 `<!$global!>`     | Numeric global macro
-`<!"`local'"!>`   | String local macro
+`<!"\`local'"!>`   | String local macro
 `<!"$global"!>`   | String global macro
 
 ### Examples
