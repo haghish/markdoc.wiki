@@ -1,5 +1,10 @@
 <script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
 
+---
+Note: `markdoc` has a new method for writing dynamic text which is much simpler than using the `txt` command. [You can read more about the new feature on this page](https://github.com/haghish/MarkDoc/wiki/Dynamic-text).
+
+---
+
 #### Description
 
 __MarkDoc__ has a very convenient way for writing text in the dynamic document, using a special 
