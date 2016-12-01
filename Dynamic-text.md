@@ -2,15 +2,15 @@ So far the only way for writing dynamic text - that is text that includes macros
 
 But I have been trying to make working with __MarkDoc__ as simple as possible. Recently I developed a new marker, named __`<!*!>`__ that can be used inside the documentation to view local and global macros, numeric and string scalars, as well as scalars from matrices and data sets. The syntax is fairly simple, instead of the __*__, put the object that you wish to evaluate. The object can be:
 
-__Object__      | __Description__
---------------- | ---------------
-<!scalar!>      | Numeric or String scalar
-<!matrix[r,c]!> | Numeric scalar from a matrix
-<!variable[n]!> | Nth observation of a variable
-<!`local'!>     | Numeric local macro
-<!$global!>     | Numeric global macro
-<!"`local'"!>   | String local macro
-<!"$global"!>   | String global macro
+__Object__        | __Description__
+----------------- | ---------------
+`<!scalar!>`      | Numeric or String scalar
+`<!matrix[r,c]!>` | Numeric scalar from a matrix
+`<!variable[n]!>` | Nth observation of a variable
+`<!`local'!>`     | Numeric local macro
+`<!$global!>`     | Numeric global macro
+`<!"`local'"!>`   | String local macro
+`<!"$global"!>`   | String global macro
 
 ### Examples
 
