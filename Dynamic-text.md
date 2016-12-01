@@ -6,7 +6,7 @@ __Object__      | __Description__
 --------------- | ---------------
 <!scalar!>      | Numeric or String scalar
 <!matrix[r,c]!> | Numeric scalar from a matrix
-<!variable[n]!> | N^th^ observation of a variable
+<!variable[n]!> | Nth observation of a variable
 <!`local'!>     | Numeric local macro
 <!$global!>     | Numeric global macro
 <!"`local'"!>   | String local macro
