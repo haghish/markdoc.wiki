@@ -17,7 +17,7 @@ __Object__        | __Description__
 1. Assume you have a local macro named `a` and you want to evaluate it inside your text. You'd write:
 
 ~~~{js}
-local macro a = 1
+local a = 1
 scalar b = 2
 matrix define A = (20,30\40,50)
 
