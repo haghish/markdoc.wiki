@@ -3,7 +3,7 @@
 ---
 
 - [[Home]]
-- [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
+- [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 - [[Install]]
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 - [GUI](https://github.com/haghish/MarkDoc/wiki/GUI)
