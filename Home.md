@@ -6,7 +6,7 @@ Not only students, but also lecturers can get benefit from __MarkDoc__ for creat
 Resources
 ---------
 
-* [Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf)
+* [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 * [Homepage](http://haghish.com/markdoc)
 * [Release Notes](https://github.com/haghish/MarkDoc/releases)
 * [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
