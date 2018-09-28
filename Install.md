@@ -2,11 +2,6 @@ __MarkDoc__ receives constant updates on GitHub and users are recommended to fol
 
     net install markdoc, replace from("https://raw.githubusercontent.com/haghish/markdoc/master/")
 
-
-Stata users are used to install packages from SSC server instead of GitHub. The "major releases" of __MarkDoc__ are also hosted on SSC server which can be installed as follows:
-
-    ssc install markdoc
-
 #### Required Stata packages
 __MarkDoc__ requires two other packages for highlighting the syntax of Stata commands in the documents and providing additional functionalities to the package for creating dynamic tables and writing dynamic text. These packages can be installed from GitHub:
 
