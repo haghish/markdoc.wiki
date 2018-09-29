@@ -1,23 +1,21 @@
-To install __MarkDoc__ from GitHub on Stata, type:
+MarkDoc package can <strong>ONLY</strong> be installed from Github and is not hosted on SSC any longer. The Stata <a href="https://github.com/haghish/github"><code>github</code></a> package can be used to install MarkDoc or any other Stata package hosted on Github. If you don't have the <a href="https://github.com/haghish/github"><code>github</code></a> command installed, type:
 
-    net install markdoc, replace from("https://raw.githubusercontent.com/haghish/markdoc/master/")
+```js
+net install github, from("https://haghish.github.io/github/")
+````
 
-#### Required Stata packages
-__MarkDoc__ requires two other packages for highlighting the syntax of Stata commands in the documents and providing additional functionalities to the package for creating dynamic tables and writing dynamic text. These packages can be installed from GitHub:
+Next, to install __MarkDoc__ along with its dependencies from GitHub, type:
 
+```js
+github install haghish/markdoc
+````
 
-    net install weaver, replace from("https://raw.githubusercontent.com/haghish/weaver/master/")
-    net install statax, replace from("https://raw.githubusercontent.com/haghish/statax/master/")
+The command above installs MarkDoc and its dependencies (other Stata packages), which are <a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/weaver.php"><b>Weaver</b></a>,  <a href="http://www.haghish.com/statax/statax_package.php"><b>Statax</b></a>, and <a href="https://github.com/haghish/md2smcl"><b>md2smcl</b></a> (see the <a href="https://github.com/haghish/markdoc/blob/master/dependency.do"><code>dependency.do</code></a> file in the Github repository which is executed after installing MarkDoc). 
 
-or alternatively, from SSC:
-
-
-    ssc install weaver
-    ssc install statax
 
 
 ### Required third-party software
 
-__MarkDoc__ requires 2 third-party software which are [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html). These software can be installed automatically by using the `install` option in both `markdoc` and `rundoc` commands. However, the users can also download and install these software manually and define the paths to executable software in __MarkDoc__. 
+MarkDoc requires 2 third-party software which are [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html). These software can be installed automatically by using the `install` option. However, the users can also download and install these software manually and define the paths to executable software in MarkDoc.  
 
-The users can also permanently define the paths to these software using the `weave setup` command which memorizes the paths to the executable [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html) permanently, even if __MarkDoc__ package gets updated. The path information is stored in an _ado_ file named _weaversetup.ado_, which can be found in `/PLUS/w/weaversetup.ado`. 
+The users can also permanently define the paths to these software using the `weave setup` command which memorizes the paths to the executable [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html) permanently, even if MarkDoc package gets updated. The path information is stored in an _ado_ file named _weaversetup.ado_, which can be found in `/PLUS/w/weaversetup.ado`. 
