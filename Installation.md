@@ -16,6 +16,6 @@ The command above installs MarkDoc and its dependencies (other Stata packages), 
 
 ### Required third-party software
 
-MarkDoc requires 2 third-party software which are [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html). These software can be installed automatically by using the `install` option. However, the users can also download and install these software manually and define the paths to executable software in MarkDoc.  
+MarkDoc requires 2 third-party software which are [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html). These software can be installed automatically by using the `install` option. However, the users can also download and install these software manually and define the paths to executable software in MarkDoc. For example, if you wish to create a dynamic document 
 
 The users can also permanently define the paths to these software using the `weave setup` command which memorizes the paths to the executable [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html) permanently, even if MarkDoc package gets updated. The path information is stored in an _ado_ file named _weaversetup.ado_, which can be found in `/PLUS/w/weaversetup.ado`. 
