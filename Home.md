@@ -5,6 +5,9 @@ Not only students, but also lecturers can get benefit from __MarkDoc__ for creat
 Resources
 ---------
 
+
+<a href="https://github.com/haghish/markdoc/wiki"><img src="../../Resources/images/manual.png" width="30px" height="30px"  align="left" hspace="10" vspace="6">Manual</a>
+
 * [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 * [Homepage](https://github.com/haghish/markdoc/)
 * [Release Notes](https://github.com/haghish/MarkDoc/releases)
