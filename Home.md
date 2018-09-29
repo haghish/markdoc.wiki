@@ -1,4 +1,3 @@
-<script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
 **MarkDoc** is a general-purpose literate programming package for Stata. **MarkDoc** is very simple and intuitive to use and it supports creating dynamic documents interactively. The software has a considerable focus on making literate programming easy and intuitive for newbies. Moreover, it greatly values the readability of the source code and thus provide several options to keep the source code as plain as possible. Therefore, __MarkDoc__ can be taught to undergraduate students in introductory statistics courses to boost active learning, document code, and practice statistical reporting. Based on my personal experiences in teaching statistics students enjoy taking notes in their script files and writing dynamic documents. 
 
 Not only students, but also lecturers can get benefit from __MarkDoc__ for creating dynamic presentation slides, directly from Stata, which makes their slides to be easily updatable, reusable, and easy to create. Finally, advanced Stata programmers, can get benefit from __MarkDoc__ for creating Stata help files in (_sthlp_) or pdf package vignette from their source code. 
@@ -7,7 +6,7 @@ Resources
 ---------
 
 * [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
-* [Homepage](http://haghish.com/markdoc)
+* [Homepage](https://github.com/haghish/markdoc/)
 * [Release Notes](https://github.com/haghish/MarkDoc/releases)
 * [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 * [[Package Structure]]
