@@ -6,13 +6,20 @@ Resources
 ---------
 
 
-<a href="https://github.com/haghish/markdoc/wiki"><img src="../../Resources/images/manual.png" width="30px" height="30px"  align="left" hspace="10" vspace="6">Manual</a>
+<a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="30px" height="30px"  align="left" >Journal Article</a> 
 
-* [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
-* [Homepage](https://github.com/haghish/markdoc/)
-* [Release Notes](https://github.com/haghish/MarkDoc/releases)
-* [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
-* [[Package Structure]]
+<a href="https://github.com/haghish/MarkDoc/tree/master/Examples"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/walk.png" width="30px" height="30px"  align="left">Examples</a>
+
+
+<a href="https://github.com/haghish/markdoc/tree/master/Torture_test"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/test.png" width="30px" height="30px"  align="left" >Torture tests</a>
+
+<a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/list.png" width="30px" height="30px"  align="left" >Release notes</a>
+
+<a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" >MarkDoc engine structure</a>
+
+<a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/idea.png" width="30px" height="30px"  align="left">Need help? Ask your questions on statalist.org</a>
+
+<a href="http://www.haghish.com/contact.php"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" ><b>Need more help</b>? Contact the author to plan a workshop in your department or company</a>
 
 Features
 --------
