@@ -1,4 +1,4 @@
-__MarkDoc__ receives constant updates on GitHub and users are recommended to follow the updates from GitHub. To install __MarkDoc__ from GitHub on Stata, type:
+To install __MarkDoc__ from GitHub on Stata, type:
 
     net install markdoc, replace from("https://raw.githubusercontent.com/haghish/markdoc/master/")
 
