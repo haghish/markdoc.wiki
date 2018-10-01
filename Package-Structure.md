@@ -3,7 +3,7 @@ For those who wish to contribute to __MarkDoc__, this document can behave as a q
 
 
 The main engine of MarkDoc is __markdoc.ado__. For producing Stata help files and SMCL files, you should read __sthlp.ado__, 
-__markup.ado__, and __markdown.ado__. Here is a description of other script files:
+__markup.ado__, and __md2smcl.ado__. Here is a description of other script files:
 
 - _markdocversion.ado_ checks the new updates available for MarkDoc, if there is any  
 - _markdoccheck.ado_ checks the required third-party software on the machine and if the __install__ option is specified, 
