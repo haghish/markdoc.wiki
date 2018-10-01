@@ -10,6 +10,6 @@ If you have a particular question, feel free to post it on <a href="http://www.s
 
 The good news is that there are also possibilities for attending workshops about MarkDoc and learning about its features and how to use it effectively to reproduce an analysis or write detailed analysis report.
 
-<a href="https://github.com/haghish/markdoc/wiki/Workshop"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" >Read more about MarkDoc Workshops</a>. 
+<a href="https://github.com/haghish/markdoc/wiki/Workshop"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" >Continue reading about MarkDoc Workshops</a>. 
 
 
