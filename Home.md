@@ -15,7 +15,7 @@ Resources
 
 <a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/list.png" width="30px" height="30px"  align="left" >Release notes</a>
 
-<a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" >MarkDoc engine structure</a>
+<a href="https://github.com/haghish/markdoc/wiki/Package-Structure"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" >MarkDoc engine structure</a>
 
 <a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/idea.png" width="30px" height="30px"  align="left">Need help? Ask your questions on statalist.org</a>
 
