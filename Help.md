@@ -1,2 +1,13 @@
-Please ask your questions on [statalist.org](http://www.statalist.org/forums/forum/general-stata-discussion/general). There are many users who can answer your questions. Moreover, many other users might have the same issues and thus it is much better to ask and respond to them publicly instead of private emails. You will also find the 
-[Journal Article](http://haghish.com/resources/pdf/Haghish_MarkDoc.pdf) ver useful. 
+MarkDoc is fairly simple and minimalistic, yet full of features intended for Stata users from complete beginners to advanced. The package is also well-documented, with several examples to begin with. Perhaps it would be best to begin with the journal article to really get the logic behind MarkDoc. 
+
+<a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="30px" height="30px"  align="left" >Journal Article</a> 
+
+<a href="https://github.com/haghish/MarkDoc/tree/master/Examples"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/walk.png" width="30px" height="30px"  align="left">Examples</a>
+
+<a href="https://github.com/haghish/markdoc/tree/master/Torture_test"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/test.png" width="30px" height="30px"  align="left" >Torture tests</a>
+
+If you have a particular question, feel free to post it on <a href="http://www.statalist.org">Statalist.org</a>! There are many users experienced with MarkDoc that actively respond to the questions about MarkDoc. Think of other users who might have the same questions! Posting your questions publicly will help other users too.  
+
+
+
+
