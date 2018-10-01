@@ -11,10 +11,10 @@
 - [[Dynamic text]]
 - [[Additional Commands]]
     - [`img`](https://github.com/haghish/markdoc/wiki/img)
-    - [[tbl]]
-    - [[txt]]
-    - [[pandoc]]
-    - [[wkhtmltopdf]]
+    - [`tbl`](https://github.com/haghish/markdoc/wiki/tbl)
+    - [`txt`](https://github.com/haghish/markdoc/wiki/txt)
+    - [`pandoc`](https://github.com/haghish/markdoc/wiki/pandoc)
+    - [`wkhtmltopdf`](https://github.com/haghish/markdoc/wiki/wkhtmltopdf)
 - [[Tutorials]]
     - [Markdown tutorial](https://github.com/haghish/MarkDoc/wiki/Markdown-tutorial)
     - [[Mathematical Notations]]
