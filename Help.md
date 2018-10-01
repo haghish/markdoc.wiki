@@ -8,6 +8,8 @@ MarkDoc is fairly simple and minimalistic, yet full of features intended for Sta
 
 If you have a particular question, feel free to post it on <a href="http://www.statalist.org">Statalist.org</a>! There are many users experienced with MarkDoc that actively respond to the questions about MarkDoc. Think of other users who might have the same questions! Posting your questions publicly will help other users too.  
 
+The good news is that there are also possibilities for attending workshops about MarkDoc and learning about its features and how to use it effectively to reproduce an analysis or write detailed analysis report.
 
+<a href="https://github.com/haghish/markdoc/wiki/Workshop"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" >Read more about MarkDoc Workshops</a>. 
 
 
