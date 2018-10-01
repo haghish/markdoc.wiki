@@ -51,7 +51,7 @@ However, in addition to Markdown, __MarkDoc__ recognizes 3 other markup language
 
 1. dynamic analysis document (*pdf*, *docx*, *tex*, *html*, *odt*, *epub*, *markdown*)
 2. Stata package vignette (*pdf*, *docx*, *tex*, *html*, *odt*, *epub*, *markdown*)
-3. dynamic presentation slides (*pdf*, *slidy*, *dzslide*)
+3. dynamic presentation slides (*pdf*, *slidy*)
 4. Stata help files(*sthlp*, *smcl*). 
 
 __MarkDoc__ produces these document formats in several ways. Classically, __MarkDoc__ takes a Stata _smcl_ log file and converts it to any of the supported formats which are shown below. 
