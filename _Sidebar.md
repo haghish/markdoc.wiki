@@ -20,7 +20,6 @@
     - [[Mathematical Notations]]
     - [Creating tables](https://github.com/haghish/MarkDoc/wiki/Creating-tables)
 - [[Help]]
-    - [statalist.org](http://www.statalist.org/forums/forum/general-stata-discussion/general)
-    - [Homepage](http://www.haghish.com/markdoc)
+    - [MarkDoc Workshop](https://github.com/haghish/markdoc/wiki/Workshop)
 - Advanced
     - [[Package-Structure]]
