@@ -5,12 +5,12 @@
 - [[Home]]
 - [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
 - [[Installation]]
-    - [[weave-setup]]
+    - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 - [GUI](https://github.com/haghish/MarkDoc/wiki/GUI)
 - [[Dynamic text]]
 - [[Additional Commands]]
-    - [[img]]
+    - [`img`](https://github.com/haghish/markdoc/wiki/img)
     - [[tbl]]
     - [[txt]]
     - [[pandoc]]
