@@ -49,3 +49,5 @@ The `markdoc` command includes the `install` option, which downloads the __Pando
 Users can also download and install these software manually and define the paths to executable software in MarkDoc. For example, if you wish to create a dynamic document 
 
 The users can also permanently define the paths to these software using the `weave setup` command which memorizes the paths to the executable [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html) permanently, even if MarkDoc package gets updated. The path information is stored in an _ado_ file named _weaversetup.ado_, which can be found in `/PLUS/w/weaversetup.ado`. 
+
+<a href="https://github.com/haghish/markdoc/wiki/weave-setup"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/link.png" width="30px" height="30px"  align="left" >Continue reading about <code>weave setup</code> in its separate page...</a>  
