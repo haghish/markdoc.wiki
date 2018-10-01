@@ -7,7 +7,7 @@
 - [[Installation]]
     - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
-- [GUI](https://github.com/haghish/MarkDoc/wiki/GUI)
+- [dialog box (`db markdoc`)](https://github.com/haghish/MarkDoc/wiki/GUI)
 - [[Dynamic text]]
 - [[Additional Commands]]
     - [`img`](https://github.com/haghish/markdoc/wiki/img)
