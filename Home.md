@@ -5,6 +5,8 @@ Not only students, but also lecturers can get benefit from __MarkDoc__ for creat
 Resources
 ---------
 
+<a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="30px" height="30px"  align="left" hspace="10" vspace="6">MarkDoc package vignette (PDF)</a>
+
 
 <a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="30px" height="30px"  align="left" >Journal Article</a> 
 
@@ -17,7 +19,7 @@ Resources
 
 <a href="https://github.com/haghish/markdoc/wiki/Package-Structure"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" >MarkDoc engine structure</a>
 
-<a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/idea.png" width="30px" height="30px"  align="left">Need help? Ask your questions on statalist.org</a>
+<a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help2.png" width="30px" height="30px"  align="left">Need help? Ask your questions on statalist.org</a>
 
 <a href="http://www.haghish.com/contact.php"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" ><b>Need more help</b>? Contact the author to plan a workshop in your department or company</a>
 
