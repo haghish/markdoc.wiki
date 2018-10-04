@@ -1,4 +1,9 @@
-In general, the tables that you include in the dynamic document can be divided in two groups, 1) static tables, where the content of the table does not include scalars or macros, and 2) dynamic tables, where the table includes scalar or macro values. Both types of tables are discussed in this section. 
+In general, the tables that you include in the dynamic document can be divided in two groups:
+
+1. static tables, where the content of the table does not include scalars or macros
+2. dynamic tables, where the table includes scalar or macro values. 
+
+Both types of tables are discussed in this section. 
 
 ### Static tables
 Any of the supported markup languages (Markdown, HTML, LaTeX) can be used to create a table. Here are simple 
