@@ -94,7 +94,7 @@ To use the dialog box, type:
 
     db markdoc
 
-YOu can read more about [the dialog box here](https://github.com/haghish/MarkDoc/wiki/GUI). 
+You can read more about [the dialog box here](https://github.com/haghish/MarkDoc/wiki/GUI). 
      
 <br>
 
