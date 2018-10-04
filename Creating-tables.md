@@ -3,9 +3,9 @@ In general, the tables that you include in the dynamic document can be divided i
 1. static tables, where the content of the table does not include scalars or macros
 2. dynamic tables, where the table includes scalar or macro values. 
 
-MarkDoc has a specific command for generating tables called [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl). However, there are other possibilities for generating a table in MarkDoc which are covered in this document. 
 
-> <img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="25px" height="25px"  align="left" > Most of the users will find the [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl) command much handier! 
+
+> <img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="25px" height="25px"  align="left" > MarkDoc has a specific command for generating tables called [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl). However, there are other possibilities for generating a table in MarkDoc which are covered in this document. Most of the users will find the [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl) command much handier! 
 
 
 ### Static tables
