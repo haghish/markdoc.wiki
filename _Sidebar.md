@@ -22,4 +22,5 @@
 - [[Help]]
     - [MarkDoc Workshop](https://github.com/haghish/markdoc/wiki/Workshop)
 - Advanced
+    - [[YMAL]]
     - [[Package-Structure]]
