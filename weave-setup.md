@@ -57,7 +57,7 @@ global markdocDefault  ""	//example: "markdown" or "html" or "latex"
 
 // Default paper size
 // -----------------------------------
-global doc_paper       ""   //example: "a4"  or "letter" 
+global doc_paper       ""       //example: "a4"  or "letter" 
 ```
 
 The second part of the file is used for defining the default markup language and the paper size (for `weaver` only). For example, if you intend to use LaTeX as your primary markup language, you can change the default settings of `markdoc`.  
