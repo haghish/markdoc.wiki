@@ -1,0 +1,417 @@
+<!doctype html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<script type="text/javascript" async 
+src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML">
+</script>
+<!-- SYNTAX HIGHLIGHTING CLASSES  -->
+<style type="text/css">
+body {
+    font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-align:justify;
+    margin: 0 8%;
+    font-size: 14px;
+        background-color:white; 
+}
+
+a {
+   color: #5A727C;
+       text-decoration: none;
+}
+a:hover {
+       text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.5;
+}
+
+h1, h1 > a, h1 > a:link {
+        margin:0.67em 0;
+        padding: 0;
+        font-family: ;
+        color:#343F44;
+        font-size: 22px;
+        }
+
+h1 > a:hover, h1 > a:hover{
+color:#345A8A;
+} 
+
+h2, h2 > a, h2 > a, h2 > a:link {
+        margin:14px 0px 2px 0px;
+        padding: 0;
+        color:#4A5A60;
+        font-size: 18px;
+        font-weight:bold;
+        }
+
+h3, h3 > a,h3 > a, h3 > a:link,h3 > a:link {
+        margin:14px 0px 0px 0px;
+        padding: 0;
+        color:#4A5A60;
+        font-size: 16px;
+        font-weight:bold;
+        }
+
+h4 {
+        margin:10px 0px 0px 0px;
+        padding: 0;
+        font-family: ;
+        font-size: 16px;
+        color:#4A5A60;
+        font-weight:bold;
+        font-style:italic;
+        }
+
+h5  {
+        font-size: 14px;
+        font-weight:normal;
+        color:#4F81BD;
+        }
+
+h6  {
+        font-size:14px;
+        font-weight:normal;
+        font-style:italic;
+        color:#4F81BD;
+        }
+
+p {
+        font-weight:normal;
+        font-size:14px;
+        line-height: 16px;
+        text-align:justify;
+        text-justify:inter-word;
+        margin:0 0 14px 0;
+        }
+
+.author {display:block;text-align:center;font-size:16px;margin-bottom:3px;}
+.date {display:block;text-align:center;font-size:12px;margin-bottom:3px;}
+.center, #center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    -webkit-box-shadow: 0px 0px 2px rgba( 0, 0, 0, 0.5 );
+    -moz-box-shadow: 0px 0px 2px rgba( 0, 0, 0, 0.5 );
+    box-shadow: 0px 0px 2px rgba( 0, 0, 0, 0.5 );
+
+    padding: 0px;
+    border-width: 0px;
+    border-style: solid;
+    cursor:-webkit-zoom-in;
+    cursor:-moz-zoom-in;
+    }
+
+td > p {padding:0; margin:0;}
+
+
+header {
+        font-size:28px;
+        padding-bottom:5px; 
+        margin:0;
+        padding-top:150px; 
+        font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        text-align:center;
+        display:block;
+        font-weight:bold;
+        }
+
+
+
+table {
+        border-collapse: collapse;
+        border-bottom:1px solid black;
+        padding:5px;
+        margin-top:5px;
+        margin-bottom: 16px;
+
+}
+.tble {
+        display:block;
+        margin-top: 10px;
+        margin-bottom: 0px;
+        margin-bottom: 0px;
+}
+
+.tblecenter {
+        display:block;
+        margin-top: 10px;
+        margin-bottom: 0px;
+        margin-bottom: 0px;
+        text-align:center;
+}
+
+span.tblecenter + table, span.tble + table, span.tble + img {
+        margin-top: 2px;
+}
+
+.figure, .caption {
+        text-align: center
+}
+
+th {
+        border-bottom:1px solid black;
+        border-top:1px solid black;
+        padding-right:20px;
+}
+
+td {
+        padding-right:20px;
+}
+
+pre code {
+       color: #6D6D6D;
+       font-size: 10px;
+       padding-top: 0;
+       padding-bottom: 0;
+       margin-top: 0;
+       margin-bottom: 0;
+      font-family: "menlo-regular","Consolas", "Liberation Mono", Menlo, Courier, monospace;
+   display: block;
+}
+
+.sh_stata {
+   font-size: 0.7rem;
+       padding-top: 0;
+       padding-bottom: 0;
+       margin-top: 0;
+       margin-bottom: 0;
+   display: block;
+   line-height: 1.5;
+}
+
+pre > code {
+   padding: 0;
+       margin: 0;
+       word-break: normal;
+   display: block;
+}
+
+.sh_stata + pre code {
+    margin:-10px 0 0 -10px;
+    line-height:8px;
+}
+
+blockquote {
+       padding: 0 1rem;
+       margin-left: 0;
+       color: #819198;
+       border-left: 0.3rem solid #E8F0F1;
+}
+
+img {
+        margin: 5px 0 5px 0;
+        padding: 0px;
+        cursor:-webkit-zoom-in;
+        cursor:-moz-zoom-in;
+        display:inline-block;
+        clear: both;
+        }
+
+hr {
+       height: 2px;
+       margin: 1rem 0;
+       background-color: #eff0f1;
+       border: 0; 
+}
+
+ul li {
+       font-size:14px;
+}
+
+</style>
+<script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
+</head>
+<header>
+MarkDoc Manual
+</header>
+<body>
+<p><span class="author">E. F. Haghish </span> <span class="author">Department of Mathematics and Computer Science</span> <span class="author">University of Southern Denmark</span></p>
+<hr />
+<blockquote>
+<p>This manual is created from GitHub Wiki documentations automatically. GitHub Wiki is a very convenient way to document a software. Using <a href="%22https://github.com/haghish/markdoc/%22"><code>markdoc</code></a>, you can convert the documentation to PDF, HTML, or even Stata help files (<code>sthlp</code>). Read more about <code>markdoc</code> on <a href="https://github.com/haghish/markdoc/" class="uri">https://github.com/haghish/markdoc/</a></p>
+</blockquote>
+<hr />
+<p><strong>MarkDoc</strong> is a general-purpose literate programming package for Stata. <strong>MarkDoc</strong> is very simple and intuitive to use and it supports creating dynamic documents interactively. The software has a considerable focus on making literate programming easy and intuitive for newbies. Moreover, it greatly values the readability of the source code and thus provide several options to keep the source code as plain as possible. Therefore, <strong>MarkDoc</strong> can be taught to undergraduate students in introductory statistics courses to boost active learning, document code, and practice statistical reporting. Based on my personal experiences in teaching statistics students enjoy taking notes in their script files and writing dynamic documents.</p>
+<p>Not only students, but also lecturers can get benefit from <strong>MarkDoc</strong> for creating dynamic presentation slides, directly from Stata, which makes their slides to be easily updatable, reusable, and easy to create. Finally, advanced Stata programmers, can get benefit from <strong>MarkDoc</strong> for creating Stata help files in (<em>sthlp</em>) or pdf package vignette from their source code.</p>
+<h2 id="resources">Resources</h2>
+<p><a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="30px" height="30px"  align="left">MarkDoc package vignette (PDF)</a></p>
+<p><a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="30px" height="30px"  align="left" >Journal Article</a></p>
+<p><a href="https://github.com/haghish/MarkDoc/tree/master/Examples"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/walk.png" width="30px" height="30px"  align="left">Examples</a></p>
+<p><a href="https://github.com/haghish/markdoc/tree/master/Torture_test"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/test.png" width="30px" height="30px"  align="left" >Torture tests</a></p>
+<p><a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/list.png" width="30px" height="30px"  align="left" >Release notes</a></p>
+<p><a href="https://github.com/haghish/markdoc/wiki/Package-Structure"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" >MarkDoc engine structure</a></p>
+<p><a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help2.png" width="30px" height="30px"  align="left">Need help? Ask your questions on statalist.org</a></p>
+<p><a href="http://www.haghish.com/contact.php"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" ><b>Need more help</b>? Contact the author to plan a workshop in your department or company</a></p>
+<h2 id="features">Features</h2>
+<p><strong>MarkDoc</strong> has several unique features which makes it an ideal package for practicing literate programming at any level, from a complete newbie to an advanced programmer. In brief, it can:</p>
+<ul>
+<li>highlight the syntax of Stata commands in HTML and PDF</li>
+<li>Produce dynamic documents in several formats by:
+<ul>
+<li>converting <em>smcl</em> log file to any format</li>
+<li>actively reproducing a dynamic document from a <em>do-file</em></li>
+</ul></li>
+<li>Produce presentation slides in PDF or HTML</li>
+<li>Produce Stata package help files (sthlp) or package vignette (pdf, html, latex, docx, ...) from the source code</li>
+<li>Render LaTeX mathematical notations in Microsoft Word docx, OpenOffice odt, html, and pdf</li>
+<li>Capture a graph automatically from Stata and include it in the dynamic document or slides</li>
+<li>Include a stored image in the dynamic document</li>
+<li>Create dynamic tables</li>
+<li>Write dynamic text for interpreting the results</li>
+<li>Specify what commands or results should be included in the dynamic document</li>
+<li>Include external text files (markdown, LateX, html, smcl, etc.) in the dynamic document</li>
+<li>Provide a &quot;standard&quot; template with descriptions for creating template help files</li>
+</ul>
+<h2 id="formats">Formats</h2>
+<p>The main idea of <strong>MarkDoc</strong> is that a single documentation format and a markup language should be able to produce a variety of document formats from the same source. For example, a graduate student should be able to produce an HTML output from a source code written with <a href="https://daringfireball.net/projects/markdown/syntax">Markdown</a> and also, use the same source to create a PDF analysis report, presentation slides, a LaTeX document, or a Microsoft Word document. This range of supported document formats makes &quot;reusing&quot; the documentation easy because a single format can be used for creating a variety of formats.</p>
+<p>However, in addition to Markdown, <strong>MarkDoc</strong> recognizes 3 other markup languages for documentation which are LaTeX, HTML, and SMCL. <strong>MarkDoc</strong> applies the same format for documentation and can produce:</p>
+<ol style="list-style-type: decimal">
+<li>dynamic analysis document (<em>pdf</em>, <em>docx</em>, <em>tex</em>, <em>html</em>, <em>odt</em>, <em>epub</em>, <em>markdown</em>)</li>
+<li>Stata package vignette (<em>pdf</em>, <em>docx</em>, <em>tex</em>, <em>html</em>, <em>odt</em>, <em>epub</em>, <em>markdown</em>)</li>
+<li>dynamic presentation slides (<em>pdf</em>, <em>slidy</em>)</li>
+<li>Stata help files(<em>sthlp</em>, <em>smcl</em>).</li>
+</ol>
+<p><strong>MarkDoc</strong> produces these document formats in several ways. Classically, <strong>MarkDoc</strong> takes a Stata <em>smcl</em> log file and converts it to any of the supported formats which are shown below.</p>
+<center>
+<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_smcl.png"><img src="https://raw.githubusercontent.com/haghish/MarkDoc/master/Resources/images/markdoc_smcl.png"  width="200" hspace="10" vspace="6"></a>
+</center>
+<p>In this case, <strong>MarkDoc</strong> processes the smcl file, which has a <strong>.smcl</strong> suffix and produces the document. The smcl file can be written in any of the supported markup languages which are Markdown ()default), html, latex. A smcl log file that is written with Markdown can be converted to <em>pdf</em>, <em>docx</em>, <em>tex</em>, <em>html</em>, <em>odt</em>, <em>epub</em>, and <em>markdown</em>. If the smcl log file is written in html or latex, only a pdf and html or latex document can be exported respectively. Therefore, to get the maximum format compatibility from <strong>MarkDoc</strong>, <a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php">Writing with Markdown</a> is recommended compared to <a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php">LaTeX</a> or html.</p>
+<p><br></p>
+<center>
+<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_do.png"><img src="https://raw.githubusercontent.com/haghish/MarkDoc/master/Resources/images/markdoc_do.png" width="200" hspace="10" vspace="6"></a>
+</center>
+<p>To ensure the analysis is <strong>really reproducible</strong>, converting a smcl file to a document is not enough. Instead a very restricted procedure is required to ensure the do-file loads the dataset that it uses for the analysis. In other words, the literate programming package should imagine there is no dataset loaded in Stata and then executes the do-file in a cleared workspace. When <strong>MarkDoc</strong> is given a Stata <em>do-file</em>, it executes the the script file in a new workspace and produces the dynamic document or presentation slides in any of the supported formats.</p>
+<p><br></p>
+<center>
+<a href="https://github.com/haghish/MarkDoc/blob/master/Resources/images/markdoc_source.png"><img src="https://raw.githubusercontent.com/haghish/MarkDoc/master/Resources/images/markdoc_source.png" width="200" hspace="10" vspace="6"></a>
+</center>
+<p>In addition, <strong>MarkDoc</strong> can also create a dynamic document, presentation slides, or package documentation from Stata script files which have the <strong>.do</strong>, <strong>.ado</strong>, and <strong>.mata</strong> suffix. Similarly, the documentations can be written in Markdown, html, or latex. However, for exporting Stata help files, only Markdown, smcl, or a combination of these two markup languages can be used to create <strong>.sthlp</strong> files. While html and latex can be used for creating package vignettes, it seems more plausible to write the documentation by combining smcl and Markdown, which on the one hand can greatly simplifies writing Stata help files and on the other, ensures that the help file can have the flexibility of the smcl language when it is needed.</p>
+<h2 id="dialog-box">Dialog box</h2>
+<center>
+<a href="https://github.com/haghish/MarkDoc/wiki/GUI"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png"  width="300" hspace="10" vspace="6"></a>
+</center>
+<p>To further facilitate using <strong>MarkDoc</strong> in classrooms, a dialog box was written for Stata, which also shows the options and features of Stata. The dialog box is currently only supporting the <em>dynamic document</em> engine of <strong>MarkDoc</strong>.</p>
+<p>To use the dialog box, type:</p>
+<pre><code>db markdoc</code></pre>
+<p>You can read more about <a href="https://github.com/haghish/MarkDoc/wiki/GUI">the dialog box here</a>.</p>
+<p><br></p>
+<h1 id="gui">GUI</h1>
+<hr />
+<p>MarkDoc includes a dialog box (GUI), which not only makes working with the package easier, but also shows all of the potential of the package for writing dynamic documents, dynamic presentation slides, and Stata help files and package vignette. To begin using the GUI, type:</p>
+<pre><code>. db markdoc</code></pre>
+<p>The command will open the GUI, which is divided into three main tabs, demonstrating the three separate engines that are included in MarkDoc package. The tabs are <strong>Dynamic Document</strong>, <strong>Presentation SLide</strong>, and <strong>Package Vignette</strong>.</p>
+<p>In contrast to most of the Stata GUIs - which include a main tab and several tabs for options - the tabs in MarkDoc GUI are independent (because the engines are also independent). Therefore, if you wish to create a dynamic presentation slide or Stata help files, you should select the source file and options in the specified tab.</p>
+<h3 id="dynamic-document-tab">Dynamic Document Tab</h3>
+<p>The first tab of the GUI is for creating dynamic documents from a source file, which can be a smcl log-file or a do-file. MarkDoc processes these two source files differently. A smcl log-file will simply be converted to a dynamic document, whereas a do-file will be executed in a new workspace (i.e. the currently loaded data will not be available. You should include all of the code in the do-file) and the results are used to generate a dynamic document. When typing <code>db markdoc</code>, the following window appears:</p>
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_markdoc.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+<p>The default markup is <strong>Markdown</strong> but you can change that to HTML or LaTeX. The GUI also includes tips. By holding your mouse pointer on an object in the GUI, the tip will appear. For example, if you hold your pointer on the &quot;Markup language&quot;, the following box will appear:</p>
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_help.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+<h3 id="presentation-slide-tab">Presentation Slide Tab</h3>
+<p>The second tab is for creating PDF or HTML-based presentation slides.</p>
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_slide.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_slide.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+<p>While generating HTML-based presentation slides can be attractive for some users, most users probably find the PDF presentation slides more useful and portable. The PDF presentation slides require LaTeX, however, they can be written in Markdown, which makes generating slides much easier. Moreover, MarkDoc includes several options for customizing the PDF slides. All of the Beamers' themes, colors, and fonts, as well as options for specifying the font size of Stata output and also the width and height of the slides can be customized.</p>
+<p><strong>NOTE</strong> that generating dynamic slides is not yet documented in this manual, nor it is mentioned in the journal article. However the <a href="https://github.com/haghish/MarkDoc/tree/master/Torture_test/Beamer">torture tests include a directory called Beamer</a> that has several examples for generating dynamic slides with Markdown and LaTeX. Basically, creating slides is not really different for generating documents (despite the options and the engine), however, you should separate the slides from one another. When writing with Markdown, you can separate the slides by:</p>
+<ol style="list-style-type: decimal">
+<li>Writing heading 1</li>
+<li>Using a line <code>---</code> which breaks the slide</li>
+<li>Creating a new documentation chunk using &quot;<strong>/<strong><em><strong>&quot; and &quot;</strong></em></strong>/</strong>&quot; signs</li>
+</ol>
+<h3 id="package-vignette">Package Vignette</h3>
+<p>The package vignette tab uses ado-file or mata-file and extracts the documentation written in the file to generate a dynamic Stata help file (sthlp) or a package vignette, in any of the supported formats. The documentation can be written in smcl or a combination of smcl and Markdown. The package vignette tab is shown below:</p>
+<center>
+<a href="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_vignette.png"><img src="https://raw.githubusercontent.com/wiki/haghish/MarkDoc/images/gui_vignette.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+<p>It is recommended to write the documentation in combination of Markdown and smcl, which significantly simplifies writing and editing package documentation. This will ensure that your vignette documents will look as good as your Stata files.</p>
+<h1 id="dynaic-text">Dynaic Text</h1>
+<hr />
+<p>So far the only way for writing dynamic text - that is text that includes macros and scalars for interpreting the results has been using the <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> command. The <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> command is very enabling, it can be used inside loops, programs, etc, to display dynamic text in the dynamic document.</p>
+<p>But I have been trying to make working with <strong>MarkDoc</strong> as simple as possible. Recently I developed a new marker, named <strong><code>&lt;!*!&gt;</code></strong> that can be used inside the documentation to view local and global macros, numeric and string scalars, as well as scalars from matrices and data sets. The syntax is fairly simple, instead of the <code>*</code>, put the object that you wish to evaluate. The object can be:</p>
+<table>
+<thead>
+<tr class="header">
+<th><strong>Object</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>&lt;!scalar!&gt;</code></td>
+<td>Numeric or String scalar</td>
+</tr>
+<tr class="even">
+<td><code>&lt;!matrix[r,c]!&gt;</code></td>
+<td>Numeric scalar from a matrix</td>
+</tr>
+<tr class="odd">
+<td><code>&lt;!variable[n]!&gt;</code></td>
+<td>Nth observation of a variable</td>
+</tr>
+<tr class="even">
+<td><code>&lt;!`local'!&gt;</code></td>
+<td>Numeric local macro</td>
+</tr>
+<tr class="odd">
+<td><code>&lt;!$global!&gt;</code></td>
+<td>Numeric global macro</td>
+</tr>
+<tr class="even">
+<td><code>&lt;!&quot;`local'&quot;!&gt;</code></td>
+<td>String local macro</td>
+</tr>
+<tr class="odd">
+<td><code>&lt;!&quot;$global&quot;!&gt;</code></td>
+<td>String global macro</td>
+</tr>
+</tbody>
+</table>
+<h3 id="examples">Examples</h3>
+<ol style="list-style-type: decimal">
+<li>Assume you have a local macro named <code>a</code> and you want to evaluate it inside your text. You'd write:</li>
+</ol>
+<pre class="{js}"><code>local a = 1
+scalar b = 2
+matrix define A = (20,30\40,50)
+
+/***
+This is heading &lt;!`a&#39;!&gt;
+=======================
+
+The values of a matrix can be displayed within the text. For example,
+you can write &lt;!A[1,1]!&gt; which shows the scalar of the first row and
+first column of the matrix in your documentation. This feature makes
+writing dynamic text much more convenient compared to the previous procedure.
+
+This is heading &lt;!b!&gt;
+---------------------
+
+REMEMBER, that this procedure only works if you execute a do-file with
+markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
+***/</code></pre>
+<p>if you save this script in a Stata do-file -- say <code>example.do</code> -- and execute it with <code>markdoc</code>:</p>
+<pre><code>  markdoc example.do, export(html) replace</code></pre>
+<p>you see that the local macro <code>a</code> is updated to 1 and scalar <code>b</code> is updated to 2. Note the difference between the way the <code>a</code> and <code>b</code> are called inside the <strong><code>&lt;!*!&gt;</code></strong> markers.</p>
+<p>This procedure is much easier than using the <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> command and more natural to the way Markdoc takes care of writing the documentation. However, it only works if you execute a do-file with <code>markdoc</code>.</p>
+<hr />
+<h1 id="additional-commands">Additional Commands</h1>
+<hr />
+<p>The main command of the package is <a href="https://github.com/haghish/MarkDoc/wiki"><code>markdoc</code></a> that produces the dynamic document from <em>smcl</em> log-file or <em>do</em> file or Stata package documentation from <em>ado</em> or <em>mata</em> files. However, the package includes other commands and it also borrows additional commands from <a href="https://github.com/haghish/Weaver">Weaver</a> package.</p>
+<p>In general, you can create a dynamic document by just using a markup language (Markdown, LaTeX, HTML, smcl) and the <a href="https://github.com/haghish/MarkDoc/wiki"><code>markdoc</code></a> command. However the additional commands can make working with <strong>MarkDoc</strong> package much more convenient.</p>
+<h2 id="list-of-additional-commands">List of additional commands</h2>
+<ul>
+<li>[[img]]</li>
+<li>[[tbl]]</li>
+<li>[[txt]]</li>
+<li>[[pandoc]]</li>
+<li>[[wkhtmltopdf]]</li>
+</ul>
+</body>
+</html>

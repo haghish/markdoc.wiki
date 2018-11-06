@@ -1,0 +1,54 @@
+{smcl}
+{com}{sf}{ul off}{txt}
+{com}. 
+. /***
+> ---
+> 
+> >  This manual is created from GitHub Wiki documentations
+> automatically. GitHub Wiki is a very convenient way to 
+> document a software. Using 
+> [`markdoc`]("https://github.com/haghish/markdoc/"), you 
+> can convert the documentation to PDF, HTML, or even Stata 
+> help files (`sthlp`). Read more about `markdoc` on 
+> <https://github.com/haghish/markdoc/>
+> 
+> ---
+> ***/
+. 
+. 
+. //IMPORT ./Home.md   
+. 
+. /***
+> # GUI
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./GUI.md  
+. 
+. /***
+> # Dynaic Text
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./Dynamic-text.md
+. 
+. 
+. /***
+> # Additional Commands
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./Additional-Commands.md
+. 
+. 
+. 
+. 
+. 
+. 
+. 
+. qui log c
+{smcl}
+{com}{sf}{ul off}
