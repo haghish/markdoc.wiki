@@ -27,6 +27,14 @@
 . //IMPORT ./installation.md  
 . 
 . /***
+> ### `weave setup` command
+> 
+> ---
+> ***/ 
+. 
+. //IMPORT ./weave-setup.md  
+. 
+. /***
 > # GUI
 > 
 > ---
@@ -75,6 +83,55 @@
 > ***/
 . 
 . //IMPORT ./txt.md
+. 
+. /***
+> ### `pandoc` Commands
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./pandoc.md
+. 
+. /***
+> ### `wkhtmltopdf` Commands
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./wkhtmltopdf.md
+. 
+. 
+. /***
+> # Tutorials
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./Tutorials.md
+. 
+. /***
+> ### Markdown tutorial
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./Markdown-tutorial.md
+. 
+. /***
+> ### Creating tables
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./Creating-tables.md
+. 
+. /***
+> # Package structure
+> 
+> ---
+> ***/
+. 
+. //IMPORT ./Package-Structure.md
 . 
 . 
 . qui log c

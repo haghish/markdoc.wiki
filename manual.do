@@ -34,6 +34,14 @@ help files (`sthlp`). Read more about `markdoc` on
 //IMPORT ./installation.md  
 
 /***
+### `weave setup` command
+
+---
+***/ 
+
+//IMPORT ./weave-setup.md  
+
+/***
 # GUI
 
 ---
@@ -83,11 +91,60 @@ help files (`sthlp`). Read more about `markdoc` on
 
 //IMPORT ./txt.md
 
+/***
+### `pandoc` Commands
+
+---
+***/
+
+//IMPORT ./pandoc.md
+
+/***
+### `wkhtmltopdf` Commands
+
+---
+***/
+
+//IMPORT ./wkhtmltopdf.md
+
+
+/***
+# Tutorials
+
+---
+***/
+
+//IMPORT ./Tutorials.md
+
+/***
+### Markdown tutorial
+
+---
+***/
+
+//IMPORT ./Markdown-tutorial.md
+
+/***
+### Creating tables
+
+---
+***/
+
+//IMPORT ./Creating-tables.md
+
+/***
+# Package structure
+
+---
+***/
+
+//IMPORT ./Package-Structure.md
+
 
 qui log c
 
-markdoc "MarkDoc Manual" , markup(markdown) export(html) replace statax ///
-style("stata") title("MarkDoc Manual ") author("E. F. Haghish ") 				///
+markdoc "MarkDoc Manual" , markup(markdown) export(html) replace statax         ///
+style("stata") title("MarkDoc Wiki Manual (v. 4.0.0) ") author("E. F. Haghish ") 			///
 affiliation("Department of Mathematics and Computer Science") 					///
 address("University of Southern Denmark") toc
 

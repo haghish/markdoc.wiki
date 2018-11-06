@@ -225,7 +225,7 @@ ul li {
 <script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
 </head>
 <header>
-MarkDoc Manual
+MarkDoc Wiki Manual (v. 4.0.0)
 </header>
 <body>
 <p><span class="author">E. F. Haghish </span> <span class="author">Department of Mathematics and Computer Science</span> <span class="author">University of Southern Denmark</span></p>
@@ -237,7 +237,7 @@ MarkDoc Manual
 <p><strong>MarkDoc</strong> is a general-purpose literate programming package for Stata. <strong>MarkDoc</strong> is very simple and intuitive to use and it supports creating dynamic documents interactively. The software has a considerable focus on making literate programming easy and intuitive for newbies. Moreover, it greatly values the readability of the source code and thus provide several options to keep the source code as plain as possible. Therefore, <strong>MarkDoc</strong> can be taught to undergraduate students in introductory statistics courses to boost active learning, document code, and practice statistical reporting. Based on my personal experiences in teaching statistics students enjoy taking notes in their script files and writing dynamic documents.</p>
 <p>Not only students, but also lecturers can get benefit from <strong>MarkDoc</strong> for creating dynamic presentation slides, directly from Stata, which makes their slides to be easily updatable, reusable, and easy to create. Finally, advanced Stata programmers, can get benefit from <strong>MarkDoc</strong> for creating Stata help files in (<em>sthlp</em>) or pdf package vignette from their source code.</p>
 <h2 id="resources">Resources</h2>
-<p><a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"  height="14px"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="14px" height="14px"  align="left">MarkDoc package vignette (PDF)</a></p>
+<p><a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="14px" height="14px"  align="left">MarkDoc package vignette (PDF)</a></p>
 <p><a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="14px" height="14px"  align="left" >Journal Article</a></p>
 <p><a href="https://github.com/haghish/MarkDoc/tree/master/Examples"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/walk.png" width="14px" height="14px"  align="left">Examples</a></p>
 <p><a href="https://github.com/haghish/markdoc/tree/master/Torture_test"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/test.png" width="14px" height="14px"  align="left" >Torture tests</a></p>
@@ -331,6 +331,51 @@ Linux: /home/username/ado/plus/Weaver</code></pre>
 <p>Users can also download and install these software manually and define the paths to executable software in MarkDoc. For example, if you wish to create a dynamic document</p>
 <p>The users can also permanently define the paths to these software using the <code>weave setup</code> command which memorizes the paths to the executable <a href="http://pandoc.org/installing.html">Pandoc</a> and <a href="http://wkhtmltopdf.org/downloads.html">wkhtmltopdf</a> permanently, even if MarkDoc package gets updated. The path information is stored in an <em>ado</em> file named <em>weaversetup.ado</em>, which can be found in <code>/PLUS/w/weaversetup.ado</code>.</p>
 <p><a href="https://github.com/haghish/markdoc/wiki/weave-setup"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/link.png" width="30px" height="30px"  align="left" >Continue reading about <code>weave setup</code> in its separate page...</a></p>
+<h3 id="weave-setup-command"><code>weave setup</code> command</h3>
+<hr />
+<p>The <code>weave setup</code> command is borrowed from <a href="https://github.com/haghish/weaver"><code>weaver</code></a> package and is used for defining the path to third-party software (e.g. Pandoc, wkhtmltopdf, pdfLaTeX) permanently. If you prefer to install the third-party software manually, this command comes very handy to avoid specifying the paths to these software anytime you call <code>markdoc</code>. To define permanent paths to these software, type:</p>
+<pre><code>weave setup</code></pre>
+<p>This command opens a file in your Stata where you can define file paths in it. The file has complete instructions written in it that you can follow. Inside the file, there are a few global macros that you can define the permanent file paths or change the behavior of <code>markdoc</code> package. To edit this file, insert the path to the executable file inside the quotations to define the global macro. Here is an example for defining the file path to pdfLaTeX on Windows (Note that the file path might be different on your machine):</p>
+<div class="sourceCode"><pre class="sourceCode js"><code class="sourceCode javascript">global pathPdflatex  <span class="st">&quot;C:\Program Files\MiKTeX 2.9\miktex</span><span class="sc">\b</span><span class="st">in</span><span class="sc">\x64</span><span class="st">\pdflatex.exe&quot;</span></code></pre></div>
+<p><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="30px" height="30px"  align="left" >If you wish to remove a path, make sure not to leave an empty space between the quotation marks. for example you can remove the example above by making the global macro NULL (i.e. no string character is defined):</p>
+<div class="sourceCode"><pre class="sourceCode js"><code class="sourceCode javascript">global pathPdflatex    <span class="st">&quot;&quot;</span></code></pre></div>
+<p><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="30px" height="30px"  align="left" >The changes made in this file are permanent and do not get replaced with the next package update. But you can always access them using the <code>weave setup</code> command.</p>
+<p>Here are the list of globals you can define in <code>weave setup</code>:</p>
+<div class="sourceCode"><pre class="sourceCode js"><code class="sourceCode javascript"><span class="co">// -----------------------------------------------------------------------------</span>
+<span class="co">// Path to executable third-party software, required by Weaver and MarkDoc                   </span>
+<span class="co">// =============================================================================</span>
+
+<span class="co">// wkhtmltopdf                   </span>
+<span class="co">// -----------------------------------</span>
+global pathWkhtmltopdf <span class="st">&quot;&quot;</span>   <span class="co">//example: &quot;C:\wkhtmltopdf\bin\wkhtmltopdf.exe&quot;</span>
+
+<span class="co">// pdfLaTeX</span>
+<span class="co">// -----------------------------------</span>
+global pathPdflatex    <span class="st">&quot;&quot;</span>   <span class="co">//example: &quot;C:\Program Files\MiKTeX 2.9\miktex\bin\x64\pdflatex.exe&quot;</span>
+
+<span class="co">// MathJax</span>
+<span class="co">// -----------------------------------</span>
+global pathMathJax     <span class="st">&quot;&quot;</span>   <span class="co">//example: &quot;C:\Users\haghish\Downloads\MathJax-master&quot;</span>
+
+<span class="co">// Pandoc (for MarkDoc)                    </span>
+<span class="co">// -----------------------------------</span>
+global pathPandoc      <span class="st">&quot;&quot;</span>   <span class="co">//example Win: &quot;C:\Pandoc\pandoc.exe&quot;  //example Mac: &quot;/usr/local/bin/pandoc&quot;</span>
+
+
+
+
+<span class="co">// -----------------------------------------------------------------------------</span>
+<span class="co">// Settings for Weaver and MarkDoc                   </span>
+<span class="co">// =============================================================================</span>
+
+<span class="co">// markup language for MarkDoc</span>
+<span class="co">// -----------------------------------</span>
+global markdocDefault  <span class="st">&quot;&quot;</span>   <span class="co">//example: &quot;markdown&quot; or &quot;html&quot; or &quot;latex&quot;</span>
+
+<span class="co">// Default paper size</span>
+<span class="co">// -----------------------------------</span>
+global doc_paper       <span class="st">&quot;&quot;</span>       <span class="co">//example: &quot;a4&quot;  or &quot;letter&quot;</span></code></pre></div>
+<p>The second part of the file is used for defining the default markup language and the paper size (for <code>weaver</code> only). For example, if you intend to use LaTeX as your primary markup language, you can change the default settings of <code>markdoc</code>.</p>
 <h1 id="gui">GUI</h1>
 <hr />
 <p>MarkDoc includes a dialog box (GUI), which not only makes working with the package easier, but also shows all of the potential of the package for writing dynamic documents, dynamic presentation slides, and Stata help files and package vignette. To begin using the GUI, type:</p>
@@ -818,5 +863,173 @@ foreach lname of varlist  var1 var2 ...    {
 <pre><code>. txt &quot;The value of the scalar is &quot; %5.1f num
 &gt; The value of the scalar is 10.1</code></pre>
 <p>The example above will print the scalar with only 1 decimal number. This feature only supports scalar interpretation and does not affect the macro contents.</p>
+<h3 id="pandoc-commands"><code>pandoc</code> Commands</h3>
+<hr />
+<p><strong>MarkDoc</strong> relies on <a href="http://pandoc.org/installing.html">Pandoc</a> software for converting the Markdown document to several formats. However, many of the functionalities of this software are not included in <strong>MarkDoc</strong>, simply because there is no obvious use for them for the majority of the users. However, since the software is needed, the <strong><code>pandoc</code></strong> command was added to allow the users use Pandoc interactively within Stata. The only advantage of this command is that it simplifies calling Pandoc and eliminates the need of memorizing Pandoc path. See <a href="http://pandoc.org/demos.html">Pandoc Examples</a> to get an idea of what you can do with this command.</p>
+<p>There are plenty of occasions that the <strong><code>pandoc</code></strong> command can be very helpful. For example, imagine you have used a user-written command to export a LaTeX or HTML table but you wish to include a Markdown table in your document. You can use the <strong><code>pandoc</code></strong> command to automatically convert the file</p>
+<h4 id="syntax-3">Syntax</h4>
+<p>The syntax of the command is as follows:</p>
+<pre><code>pandoc command</code></pre>
+<h4 id="examples-4">Examples</h4>
+<p>executing Pandoc command</p>
+<pre><code>. pandoc filename -o filename</code></pre>
+<p>adding more Pandoc arguments</p>
+<pre><code>. pandoc -s -S filename -o filename</code></pre>
+<h4 id="remarks-3">Remarks</h4>
+<p>Users can permanently define the path to Pandoc software using the <strong><code>weave setup</code></strong> command if they have not installed Pandoc automatically, using the <strong><code>install</code></strong> option.</p>
+<h3 id="wkhtmltopdf-commands"><code>wkhtmltopdf</code> Commands</h3>
+<hr />
+<h4 id="description-3">Description</h4>
+<p><a href="http://pandoc.org/">Pandoc software</a> which is the main file convertor engine of <strong>MarkDoc</strong> package requires a LaTeX distribution in order to create a PDF document. In other words, if users wish to write their documentation in Markdown and produce a PDF file using Pandoc, they must also have LaTeX on their machine. However, <strong>MarkDoc</strong> allows producing PDF documents from Markdown and HTML documents, using another third-party software called <a href="http://wkhtmltopdf.org/">wkhtmltopdf</a>, which can be automatically installed within Stata using the <strong><code>install</code></strong> option.</p>
+<p>There are several user-written packages that produce HTML files from Stata. These packages can get benefit from <a href="http://wkhtmltopdf.org/">wkhtmltopdf</a> to convert their HTML files to PDF. Therefore, this command was written to simply allow the users to convert their HTML files to PDF.</p>
+<h4 id="syntax-4">Syntax</h4>
+<p>wkhtmltopdf converts HTML files to PDF and the general syntax of the command is as follows:</p>
+<pre><code>wkhtmltopdf [arguments] filename.html filename.pdf</code></pre>
+<p>The command can take many arguments <a href="http://wkhtmltopdf.org/usage/wkhtmltopdf.txt">which are documented here</a>. Using the correct arguments is crucial, especially if your HTML document includes several JavaScript programs.</p>
+<h4 id="examples-5">Examples</h4>
+<p>convert html file to pdf</p>
+<pre><code>. wkhtmltopdf myfile.html myfile.pdf</code></pre>
+<h4 id="remarks-4">Remarks</h4>
+<p>Unless you have installed the required third-party software using the <strong><code>install</code></strong> option, you should use the <strong><code>weave setup</code></strong> command to define the permanent path to the wkhtmltopdf software.</p>
+<h1 id="tutorials">Tutorials</h1>
+<hr />
+<p>See:</p>
+<ul>
+<li><a href="https://github.com/haghish/MarkDoc/tree/master/Examples">Examples</a></li>
+<li><a href="https://github.com/haghish/markdoc/wiki/Mathematical-Notations">Mathematical notations</a></li>
+<li><a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/markdown.php">Writing with Markdown</a></li>
+<li><a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/dynamic_documents/latex.php">Writing with LaTeX</a></li>
+</ul>
+<h3 id="markdown-tutorial">Markdown tutorial</h3>
+<hr />
+<p>Although in addition to Markdown, <strong>MarkDoc</strong> supports HTML and LaTeX markup languages, using Markdown is in general recommended since it notably keeps the do-file easy to read. HTML and LaTeX syntax can reduce the readability of the script file, once it is added to a do-file that already include programming code. However, HTML and LaTeX provide much more control over the document whereas Markdown is a minimalistic language. Yet, the most notable benefit of writing the documentation with Markdown is that <strong>MarkDoc</strong> can typeset a document that is written with Markdown to several formats such as <strong>pdf</strong>, <strong>html</strong>, <strong>latex</strong>, <strong>slide</strong>, <strong>docx</strong>, <strong>odt</strong>, and <strong>epub</strong>.</p>
+<p>In this section, I review the syntax of Markdown and provide several examples, demonstrating how Markdown can be used within Stata DO-file editor to generate a document.</p>
+<h1 id="headers">Headers</h1>
+<p>Without any syntax, the text written with Markdown appears as text paragraphs. However, writing a header is as simple as adding hash &quot;#&quot; sign before a text line, where a single hash represents header 1 and 6 hashes represent header 6:</p>
+<pre><code># H1
+## H2
+### H3
+#### H4
+##### H5
+###### H6
+
+This is a text paragraph, which requires no syntax. </code></pre>
+<p>Markdown also provides an alternative syntax for creating header 1 and 2, which further improves the readability of the script file. The alternative syntax makes scanning through the documentation greatly simpler, since the headers will become more distinctive in the script file.</p>
+<pre><code>Header 1
+========
+
+Header 2
+--------</code></pre>
+<h3 id="creating-tables">Creating tables</h3>
+<hr />
+<p>In general, the tables that you include in the dynamic document can be divided in two groups:</p>
+<ol style="list-style-type: decimal">
+<li>static tables, where the content of the table does not include scalars or macros</li>
+<li>dynamic tables, where the table includes scalar or macro values.</li>
+</ol>
+<blockquote>
+<p><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="25px" height="25px"  align="left" > MarkDoc has a specific command for generating tables called <a href="https://github.com/haghish/MarkDoc/wiki/tbl"><strong><code>tbl</code></strong></a>. However, there are other possibilities for generating a table in MarkDoc which are covered in this document. Most of the users will find the <a href="https://github.com/haghish/MarkDoc/wiki/tbl"><strong><code>tbl</code></strong></a> command much handier!</p>
+</blockquote>
+<h3 id="static-tables">Static tables</h3>
+<p>Any of the supported markup languages (Markdown, HTML, LaTeX) can be used to create a table. Here are simple examples of Markdown, HTML, and LaTeX tables that generate a 3 by 3 table.</p>
+<p><strong>Table 1.</strong> <em>preview of the example table written in Markdown</em></p>
+<table>
+<thead>
+<tr class="header">
+<th><strong>Animals</strong></th>
+<th><strong>Sports</strong></th>
+<th><strong>Fruits</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cat</td>
+<td>Soccer</td>
+<td>Apple</td>
+</tr>
+<tr class="even">
+<td>Dog</td>
+<td>Basketball</td>
+<td>Orange</td>
+</tr>
+</tbody>
+</table>
+<p>All of these examples will render a table in the dynamic document which looks like the table above. However, it would be a good idea to compare these markup languages to one another.</p>
+<p><strong>Example 1.</strong> <em>Markdown table</em></p>
+<pre><code>/***
+| __Animals__ | __Sports__ | __Fruits__ |
+|-------------|------------|------------|
+| Cat         | Soccer     | Apple      |
+| Dog         | Basketball | Orange     |
+***/</code></pre>
+<p><strong>Example 2.</strong> <em>LaTeX table</em></p>
+<pre><code>/***
+\begin{table}[]
+\centering
+\caption{My caption}
+\label{my-label}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Animals} &amp; \textbf{Sports}  &amp; \textbf{Fruits} \\ \hline
+Cat     &amp; Soccer     &amp; Apple  \\ \hline
+Dog     &amp; Basketball &amp; Orange \\ \hline
+\end{tabular}
+\end{table}
+***/</code></pre>
+<p><strong>Example 3.</strong> <em>HTML table</em></p>
+<pre><code>/***
+&lt;table class=&quot;tg&quot;&gt;
+  &lt;tr&gt;
+    &lt;th class=&quot;tg-yw4l&quot;&gt;&lt;b&gt;Animals&lt;/b&gt;&lt;/th&gt;
+    &lt;th class=&quot;tg-yw4l&quot;&gt;&lt;b&gt;Sports&lt;/b&gt;&lt;/th&gt;
+    &lt;th class=&quot;tg-yw4l&quot;&gt;&lt;b&gt;Fruits&lt;/b&gt;&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td class=&quot;tg-yw4l&quot;&gt;Cat&lt;/td&gt;
+    &lt;td class=&quot;tg-yw4l&quot;&gt;Soccer&lt;/td&gt;
+    &lt;td class=&quot;tg-yw4l&quot;&gt;Apple&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td class=&quot;tg-yw4l&quot;&gt;Dog&lt;/td&gt;
+    &lt;td class=&quot;tg-yw4l&quot;&gt;Basketball&lt;/td&gt;
+    &lt;td class=&quot;tg-yw4l&quot;&gt;Orange&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+***/</code></pre>
+<p>As evident from the examples, the Markdown code is much more human readable compared to HTML and LaTeX. Using an easy-to-read markup language such as Markdown for writing documentation improves the readability of your script files.</p>
+<h3 id="dynamic-tables">Dynamic tables</h3>
+<p>The problem with the examples above is that the content of the tables is static, i.e. it does not change. Often, when you are presenting the results of your data analysis and interpreting them, you need to create a table using the results returned from the analysis.</p>
+<p>One solution to this problem is to use the <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> command for adding the code to the smcl log file. For example, let's assume that you are writing your documentation using Markdown, and you want to create a table similar to the previous 3 by 3 table, however, you want to obtain the values from local macros.</p>
+<p><strong>Example 4.</strong> Dynamic table problem</p>
+<pre><code>local l1 Cat
+local l2 Dog
+local l3 Soccer
+local l4 Basketball
+local l5 Apple 
+local l6 Orange
+
+txt                                             ///
+&quot;| __Animals__ | __Sports__ | __Fruits__ |&quot;  _n ///
+&quot;|-------------|------------|------------|&quot;  _n ///
+&quot;| `l1&#39;        | `l3&#39;       | `l5&#39;       |&quot;  _n ///
+&quot;| `l2&#39;        | `l4&#39;       | `l6&#39;       |&quot;  _n</code></pre>
+<p>This example will be rendered similar to the <strong>Table 1</strong>. But creating such a table requires a lot of work. <strong>MarkDoc</strong> provides a simpler method for creating a dynamic table, which is using the <a href="https://github.com/haghish/MarkDoc/wiki/tbl"><strong><code>tbl</code></strong></a> command. <a href="https://github.com/haghish/MarkDoc/wiki/tbl">This command is documented in a separate section</a>.</p>
+<h1 id="package-structure">Package structure</h1>
+<hr />
+<p>For those who wish to contribute to <strong>MarkDoc</strong>, this document can behave as a quick reference to different source files included in the package.</p>
+<p>The main engine of MarkDoc is <strong>markdoc.ado</strong>. This program calls many other programs as well to keep the syntax coherent. Here, these commands are explained.</p>
+<h3 id="dynamic-document-and-dynamic-slides">Dynamic document and dynamic slides</h3>
+<p>The programs involved with making dynamic documents and slides are the same. <strong>markdoc.ado</strong> takes care of translating SMCL log files and generating these documents. However, if a do-file is specified as a source, <code>markdoc</code> will call <code>rundoc</code> program, defined in <strong>rundoc.ado</strong>. <code>rundoc</code> is called for executing Stata commands in a particular way to allow <em>passive dynamic text</em>.</p>
+<h3 id="dynamic-stata-help-files-sthlp">Dynamic Stata help files (sthlp)</h3>
+<p>For producing Stata help files and SMCL files, you should read <strong>sthlp.ado</strong>, <strong>markup.ado</strong>, and <strong>md2smcl.ado</strong>. Here is a description of other script files:</p>
+<h2 id="other-files">Other files</h2>
+<ul>
+<li><em>markdocversion.ado</em> checks the new updates available for MarkDoc, if there is any<br />
+</li>
+<li><em>markdoccheck.ado</em> checks the required third-party software on the machine and if the <strong>install</strong> option is specified, it install the required software<br />
+</li>
+<li><em>markdocpandoc.ado</em> installs <a href="http://pandoc.org/">Pandoc</a> automatically, if the <strong>install</strong> option is specified and the software is not found</li>
+<li><em>markdocwkhtmltopdf.ado</em> installs <a href="http://wkhtmltopdf.org/">wkhtmltopdf</a> automatically, if the <strong>install</strong> option is specified and the software is not found</li>
+</ul>
 </body>
 </html>
