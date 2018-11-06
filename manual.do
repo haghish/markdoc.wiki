@@ -52,14 +52,28 @@ help files (`sthlp`). Read more about `markdoc` on
 
 
 /***
-## `img` Commands
+### `img` Commands
 
 ---
 ***/
 
 //IMPORT ./img.md
 
+/***
+### `tbl` Commands
 
+---
+***/
+
+//IMPORT ./tbl.md
+
+/***
+### `txt` Commands
+
+---
+***/
+
+//IMPORT ./txt.md
 
 
 qui log c

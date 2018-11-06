@@ -400,7 +400,6 @@ markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
 <pre><code>  markdoc example.do, export(html) replace</code></pre>
 <p>you see that the local macro <code>a</code> is updated to 1 and scalar <code>b</code> is updated to 2. Note the difference between the way the <code>a</code> and <code>b</code> are called inside the <strong><code>&lt;!*!&gt;</code></strong> markers.</p>
 <p>This procedure is much easier than using the <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> command and more natural to the way Markdoc takes care of writing the documentation. However, it only works if you execute a do-file with <code>markdoc</code>.</p>
-<hr />
 <h1 id="additional-commands">Additional Commands</h1>
 <hr />
 <p>The main command of the package is <a href="https://github.com/haghish/MarkDoc/wiki"><code>markdoc</code></a> that produces the dynamic document from <em>smcl</em> log-file or <em>do</em> file or Stata package documentation from <em>ado</em> or <em>mata</em> files. However, the package includes other commands and it also borrows additional commands from <a href="https://github.com/haghish/Weaver">Weaver</a> package.</p>
@@ -413,7 +412,7 @@ markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
 <li><a href="https://github.com/haghish/markdoc/wiki/pandoc"><code>pandoc</code></a></li>
 <li><a href="https://github.com/haghish/markdoc/wiki/wkhtmltopdf"><code>wkhtmltopdf</code></a></li>
 </ul>
-<h2 id="img-commands"><code>img</code> Commands</h2>
+<h3 id="img-commands"><code>img</code> Commands</h3>
 <hr />
 <h4 id="description">Description</h4>
 <p>All markup languages supported by <strong>MarkDoc</strong> can include images from the disk or internet in the dynamic document. For example, if you are writing with Markdown:</p>
@@ -503,5 +502,288 @@ markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
 <p>Finally, if you want to add a <em>description</em> to the graph or <code>center</code> the graph in the document, you can use the <code>title()</code> and <code>center</code> options respectively. These options will add the required markup to style your figure respectively. See the <a href="https://github.com/haghish/MarkDoc/tree/master/Examples">Examples</a> for further demonstrations.</p>
 <h4 id="remarks">Remarks</h4>
 <p>The <strong><code>img</code></strong> command adds the required markup syntax for importing a graph to the log. The default markup language is <a href="http://daringfireball.net/">Markdown</a>. Therefore, if you are using a different markup language such as HTML or LaTeX, you should specify that using the <code>markup()</code> option.</p>
+<h3 id="tbl-commands"><code>tbl</code> Commands</h3>
+<hr />
+<h4 id="description-1">Description</h4>
+<p>Similar to the <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> and <a href="https://github.com/haghish/MarkDoc/wiki/img"><strong><code>img</code></strong></a> commands, the <strong><code>tbl</code></strong> command is also borrowed from the Weaver package and was updated to support <strong>MarkDoc</strong> package. Therefore, you have to make sure the Weaver log is closed. To do so, type <code>weave query</code> to check the status of the Weaver log. The <strong><code>tbl</code></strong> command works similar to the</p>
+<h4 id="features-2">Features</h4>
+<ul>
+<li><strong><code>tbl</code></strong> simplifies writing and styling dynamic tables</li>
+<li>It can also align the content of each column to the left, center, or right</li>
+<li>It creates a table somehow similar to the way a matrix is defined in Stata</li>
+</ul>
+<h4 id="syntax-1">Syntax</h4>
+<p>The <strong><code>tbl</code></strong> command creates a dynamic table in the specified markup language. The default markup language is Markdown. The syntax of the command is:</p>
+<pre><code>tbl (*[,*...] [\ *[,*...] [\ [...]]]) [, markup(str) title(str) width(int) height(int) center left ] </code></pre>
+<p>where the <strong><code>*</code></strong> represents a display directive which is:</p>
+<pre><code>    &quot;double-quoted string&quot;
+    `&quot;compound double-quoted string&quot;&#39;
+    [%fmt] [=]exp
+    , 
+    {l}
+    {c}
+    {r}</code></pre>
+<h5 id="options-1">Options</h5>
+<p>The <strong><code>tbl</code></strong> command takes fairly simple options. When HTML or LaTeX markup languages are used for writing the documentation, the <code>markup(str)</code> option must be specified. Otherwise, the command will append Markdown syntax to the log.</p>
+<p>As noted, Markdown is a very minimalistic markup language with limited styling possibilities. Therefore, there should be no surprise that the <code>width(int)</code>, <code>height(int)</code>, and <code>center</code> options are only available when writing in HTML or LaTeX.</p>
+<table>
+<thead>
+<tr class="header">
+<th><strong>Optopns</strong></th>
+<th><strong>Discription</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>markup(str)</td>
+<td>specifies the markup language that is used for documentation</td>
+</tr>
+<tr class="even">
+<td>title(str)</td>
+<td>displays the table description</td>
+</tr>
+<tr class="odd">
+<td>width(int)</td>
+<td>specifies the width of the table in HTML and LaTeX</td>
+</tr>
+<tr class="even">
+<td>height(int)</td>
+<td>specifies the height of the table in HTML and LaTeX</td>
+</tr>
+<tr class="odd">
+<td>center</td>
+<td>aligns the table to the center of the document in HTML and LaTeX</td>
+</tr>
+<tr class="even">
+<td>left</td>
+<td>aligns the table to the left of the document</td>
+</tr>
+</tbody>
+</table>
+<h5 id="display-directives">Display directives</h5>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="66%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Display Directive</strong></th>
+<th><strong>Discription</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>&quot;double-quoted string&quot;</td>
+<td>displays the string without the quotes</td>
+</tr>
+<tr class="even">
+<td>`&quot;compound double-quoted string&quot;'</td>
+<td>display the string without the outer quotes; allows embedded quotes</td>
+</tr>
+<tr class="odd">
+<td>[%fmt] [=] <strong>exp</strong></td>
+<td>allows results to be formatted</td>
+</tr>
+<tr class="even">
+<td>,</td>
+<td>separates the directives of each column of the table</td>
+</tr>
+<tr class="odd">
+<td>{l}</td>
+<td>creates a left-aligned column</td>
+</tr>
+<tr class="even">
+<td>{c}</td>
+<td>creates a center-aligned column</td>
+</tr>
+<tr class="odd">
+<td>{r}</td>
+<td>creates a right-aligned column</td>
+</tr>
+</tbody>
+</table>
+<h4 id="examples-2">Examples</h4>
+<p>creating a simple 2x3 table with string and numbers</p>
+<pre><code>. tbl (&quot;Column 1&quot;, &quot;Column 2&quot;, &quot;Column 3&quot; \ 10, 100, 1000 )</code></pre>
+<table>
+<thead>
+<tr class="header">
+<th align="left">Column 1</th>
+<th align="center">Column 2</th>
+<th align="center">Column 3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">10</td>
+<td align="center">100</td>
+<td align="center">1000</td>
+</tr>
+</tbody>
+</table>
+<p>creating a table that includes scalars and aligns the columns to left, center, and right respectively</p>
+<pre><code>. tbl ({l}&quot;Left&quot;, {c}&quot;Centered&quot;, {r}&quot;Right&quot; \ c(os),  c(machine_type), c(username))</code></pre>
+<table>
+<thead>
+<tr class="header">
+<th align="left">Left</th>
+<th align="center">Centered</th>
+<th align="right">Right</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">MacOSX</td>
+<td align="center">Macintosh (Intel 64-bit)</td>
+<td align="right">haghish</td>
+</tr>
+</tbody>
+</table>
+<h4 id="remarks-1">Remarks</h4>
+<p>Note that the <strong><code>tbl</code></strong> command parses the rows using the backslash symbol. Therefore, to include LaTeX notations in a dynamic table that begin with a backslash such as <strong><code>\beta</code></strong> or <strong><code>95\%</code></strong>, double backslash should be used to avoid conflict with the parsing syntax (e.g. <strong><code>\\beta</code></strong> and <strong><code>95\\%</code></strong> ). Here are a couple of examples:</p>
+<pre><code>. tbl (&quot;$\\beta$&quot;, &quot;$95\\%$ Confidence Interval&quot; \ &quot;values...&quot;, &quot;values...&quot;)</code></pre>
+<div class="figure">
+<img src="https://github.com/haghish/MarkDoc/raw/master/Resources/images/math01.png" />
+
+</div>
+<pre><code>. tbl (&quot;$\\beta$&quot;, &quot;$\\epsilon$&quot; \ &quot;$\\sum$&quot;, &quot;$\\prod$&quot;)</code></pre>
+<div class="figure">
+<img src="https://github.com/haghish/MarkDoc/raw/master/Resources/images/math02.png" />
+
+</div>
+<h3 id="txt-commands"><code>txt</code> Commands</h3>
+<hr />
+<script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
+<h4 id="description-2">Description</h4>
+<p><strong>MarkDoc</strong> has a very convenient way for writing text in the dynamic document, using a special comment signs that are distinguished from regular comment. However, using comments for documentation comes with a limit, namely, dynamic text - text that includes scalars and macros - cannot be displayed in the document. The <strong><code>txt</code></strong> command provides a solution to this problem by displaying values of scalar expressions or macros with text, allowing the users to write dynamic text. For example:</p>
+<pre><code>. sysuse auto
+. summarize price
+. txt &quot;the mean of Price variable is &quot; r(mean) 
+&gt; the mean of Price variable is 6165.26 </code></pre>
+<p>You might wonder what is the benefit of writing dynamic text? The main benefit is reducing human errors when returned values are meant to be used in the documentation. For example, you want to mention the mean of a variable in a text paragraph. The mean, however, can change if you drop an observation. Writing dynamic text will ensure that anytime there is a change in the data, the values in the text will be automatically updated. There is another advantage for using the <strong><code>txt</code></strong> command. Namely, you can produce dynamic text from a loop or a program. For example, imagine you are looping over many <code>varlists</code> and you wish to include the results in separate sections. You could:</p>
+<pre class="sh_stata">
+foreach lname of varlist  var1 var2 ...    {
+  txt "### Analyzing Variable `lname` 
+  ...
+}
+</pre>
+<p>The <strong><code>txt</code></strong> command belongs to <a href="https://github.com/haghish/Weaver">Weaver package</a>, but it was updated to support <strong>MarkDoc</strong>. The reason was to have a single command for writing dynamic text in both packages, instead of introducing another command. You can only use the <strong><code>txt</code></strong> command in <strong>MarkDoc</strong>, when Weaver is not in use, i.e. your &quot;Weaver log&quot; is off. To check the status of the Weaver log type:</p>
+<pre class="sh_stata">
+. weave query
+</pre>
+<p>The <strong><code>txt</code></strong> command is to some extent similar to <a href="http://www.stata.com/manuals14/pdisplay.pdf"><code>display</code></a> command in Stata. For example, it can be used to carry out a mathematical calculation by typing:</p>
+<pre><code>. txt 1+1
+&gt; 2</code></pre>
+<h4 id="features-3">Features</h4>
+<p>The <strong><code>txt</code></strong> command can:</p>
+<ul>
+<li>Write dynamic text, i.e. text that can interpret <code>scalar</code> and <code>macros</code></li>
+<li>It can be used to use the values returned from Stata commands in the interpretation to minimize human errors and make them traceable</li>
+<li>It can also be used to write <code>mono-space font</code> in the document</li>
+<li>It can style text using the same markup language that the document is written with (Markdown, LaTeX, HTML)</li>
+<li>It supports several display directives, similar to the <a href="http://www.stata.com/manuals14/pdisplay.pdf"><code>display</code></a> command in Stata</li>
+<li>It can be included inside loops or programs to produce dynamic text</li>
+</ul>
+<h4 id="syntax-2">Syntax</h4>
+<p>The <strong><code>txt</code></strong> command prints dynamic text on the smcl log</p>
+<pre><code>txt [code] [display_directive [display_directive [...]]]</code></pre>
+<p>where the <code>display_directive</code> can be:</p>
+<pre><code>    &quot;double-quoted string&quot;
+    `&quot;compound double-quoted string&quot;&#39;
+    [%fmt] [=]exp
+    _skip(#)
+    _column(#)
+    _newline[(#)]
+    _dup(#)
+    ,
+    ,,</code></pre>
+<p>The <code>code</code> argument changes the behavior of the <strong><code>txt</code></strong> command to display the text as a code block, using a mono-space font (see below).</p>
+<h5 id="display-directives-1">Display directives</h5>
+<p>The supported <code>display_directives</code> are used in do-files and programs to produce formatted output. The directives are:</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="66%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Display directive</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>&quot;double-quoted string&quot;</td>
+<td>displays the string without the quotes</td>
+</tr>
+<tr class="even">
+<td>`&quot;compound double-quoted string&quot;'</td>
+<td>display the string without the outer quotes; allows embedded quotes</td>
+</tr>
+<tr class="odd">
+<td>[<em>%fmt</em>] [=] <em>exp</em></td>
+<td>allows results to be formatted</td>
+</tr>
+<tr class="even">
+<td>_skip(#)</td>
+<td>skips # columns</td>
+</tr>
+<tr class="odd">
+<td>_column(#)</td>
+<td>skips to the #th column</td>
+</tr>
+<tr class="even">
+<td>_newline</td>
+<td>goes to a new line</td>
+</tr>
+<tr class="odd">
+<td>_newline(#)</td>
+<td>skips # lines</td>
+</tr>
+<tr class="even">
+<td>_dup(#)</td>
+<td>repeats the next directive # times</td>
+</tr>
+<tr class="odd">
+<td>,</td>
+<td>displays one blank between two directives</td>
+</tr>
+<tr class="even">
+<td>,,</td>
+<td>places no blanks between two directives</td>
+</tr>
+</tbody>
+</table>
+<h4 id="styling-dynamic-text">Styling dynamic text</h4>
+<p>By default, the <strong><code>txt</code></strong> command writes a text paragraph. However, the text can be displayed differently in the dynamic document using the same markup language that is used in the document. For example, if you are writing your document in Markdown, you can write a &quot;Heading 3&quot; dynamic text as follows:</p>
+<pre><code>. txt &quot;### some text ... &quot;</code></pre>
+<p>or if you are writing your documentation in LaTeX:</p>
+<pre><code>. txt &quot;\subsubsection{some text ...} &quot;</code></pre>
+<h4 id="examples-3">Examples</h4>
+<p>You can use the <strong><code>txt</code></strong> command for interpreting your results. This works very similar to using the <code>display</code> command.</p>
+<pre><code>. sysuse auto
+. summarize price
+. txt &quot;the mean of Price variable is &quot; r(mean) &quot; and SD is &quot; %9.3f r(sd)
+&gt; the mean of Price variable is 6165.26 and SD is 2949.496</code></pre>
+<p>Using the <code>display_directives</code> reveals the power of the <strong><code>txt</code></strong> command for producing dynamic text with a particular structure. For example, you can use the <code>_newline</code> or simply <code>_n</code> to begin a new line. However, if you are writing in Markdown, HTML, and LaTeX, breaking the line is not enough to make sure the output also will be in multiple lines, although the __<code>txt__</code> command will break the lines in the smcl log anyway. In the example below, which assumes writing with markdown, I use double space characters at the end of each line to break the lines in the output. end of each line to ensure the output generated from</p>
+<pre><code>txt &quot;this is the first line  &quot; _n ///
+    &quot;and this is the second line  &quot;</code></pre>
+<p>I can also add indents to the text using the <code>_column()</code> directive:</p>
+<pre><code>txt _column(10) &quot;Hello World&quot;
+&gt;        Hello World</code></pre>
+<p>Or skip a number of characters:</p>
+<pre><code>. txt _skip(10) &quot;Hello World&quot;
+&gt;           Hello World</code></pre>
+<h4 id="remarks-2">Remarks</h4>
+<p>In contrast to the <a href="http://www.stata.com/manuals14/pdisplay.pdf"><code>display</code></a> command that prints the scalar unformatted, the txt command uses the default <code>%10.2f</code> format for displaying the scalar. This feature helps the users avoid specifying the format for every scalar, due to popularity of this format.</p>
+<pre><code>. scalar num = 10.123
+. txt &quot;The value of the scalar is &quot; num
+&gt; The value of the scalar is 10.12</code></pre>
+<p>However, specifying the format expression can overrule the default format. For example, to display the value of the scalar with only 1 decimal place I can change the default format of the <strong><code>txt</code></strong> command:</p>
+<pre><code>. txt &quot;The value of the scalar is &quot; %5.1f num
+&gt; The value of the scalar is 10.1
+    </code></pre>
+<p>The example above will print the scalar with only 1 decimal number. This feature only supports scalar interpretation and does not affect the macro contents.</p>
 </body>
 </html>
