@@ -44,7 +44,13 @@
 . //IMPORT ./Additional-Commands.md
 . 
 . 
+. /***
+> ## `img` Commands
+> 
+> ---
+> ***/
 . 
+. //IMPORT ./img.md
 . 
 . 
 . 

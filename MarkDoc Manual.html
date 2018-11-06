@@ -407,11 +407,101 @@ markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
 <p>In general, you can create a dynamic document by just using a markup language (Markdown, LaTeX, HTML, smcl) and the <a href="https://github.com/haghish/MarkDoc/wiki"><code>markdoc</code></a> command. However the additional commands can make working with <strong>MarkDoc</strong> package much more convenient.</p>
 <h2 id="list-of-additional-commands">List of additional commands</h2>
 <ul>
-<li>[[img]]</li>
-<li>[[tbl]]</li>
-<li>[[txt]]</li>
-<li>[[pandoc]]</li>
-<li>[[wkhtmltopdf]]</li>
+<li><a href="https://github.com/haghish/markdoc/wiki/img"><code>img</code></a></li>
+<li><a href="https://github.com/haghish/markdoc/wiki/tbl"><code>tbl</code></a></li>
+<li><a href="https://github.com/haghish/markdoc/wiki/txt"><code>txt</code></a></li>
+<li><a href="https://github.com/haghish/markdoc/wiki/pandoc"><code>pandoc</code></a></li>
+<li><a href="https://github.com/haghish/markdoc/wiki/wkhtmltopdf"><code>wkhtmltopdf</code></a></li>
 </ul>
+<h2 id="img-commands"><code>img</code> Commands</h2>
+<hr />
+<h4 id="description">Description</h4>
+<p>All markup languages supported by <strong>MarkDoc</strong> can include images from the disk or internet in the dynamic document. For example, if you are writing with Markdown:</p>
+<pre><code>![image description](path/to/the/image)</code></pre>
+<p>if you are writing with LaTeX:</p>
+<pre><code>\includegraphics{path/to/the/image}</code></pre>
+<p>and if you are writing with HTML:</p>
+<pre><code>&lt;img src=&quot;oath/to/the/image&quot; &gt;</code></pre>
+<p>And to add an image dynamically, you can use the <a href="https://github.com/haghish/MarkDoc/wiki/txt"><strong><code>txt</code></strong></a> command to write the markup syntax:</p>
+<pre><code>txt ![image description](path/to/the/image)</code></pre>
+<p>Using a markup language for importing the an image requires two steps:</p>
+<ol style="list-style-type: decimal">
+<li>saving a graph from Stata to the disk</li>
+<li>including the graph to the dynamic document</li>
+</ol>
+<p>This procedure can be further simplified, using the <strong><code>img</code></strong> command which can automatically capture the current graph from Stata and include it in the dynamic document. This command is borrowed from the <a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/weaver.php">Weaver package</a>.</p>
+<h4 id="features-1">Features</h4>
+<p>To make <strong>MarkDoc</strong> a suitable literate programming package for teaching statistics, even in introductory courses, the <strong><code>img</code></strong> command was written to eliminate the need of learning a markup language for importing and styling images in the dynamic document. The command can:</p>
+<ol style="list-style-type: decimal">
+<li>Automatically capture the current graph from Stata and include it in the dynamic document</li>
+<li>Include a figure from the disk/internet in the dynamic document</li>
+<li>Resize the width and the height of the image in the dynamic document</li>
+<li>Align the image to the left (default) or center of the document</li>
+<li>Add a graph description</li>
+</ol>
+<h4 id="syntax">Syntax</h4>
+<p>Import graphical files in the dynamic document</p>
+<pre><code>img [using filename] [, markup(str) title(str) width(int) height(int) left center ]</code></pre>
+<p>Automatically include the current graph from Stata in the dynamic document</p>
+<pre><code>img [, markup(str) title(str) width(int) height(int) left center ]</code></pre>
+<h5 id="options">Options</h5>
+<table>
+<colgroup>
+<col width="16%" />
+<col width="83%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th><strong>Options</strong></th>
+<th><strong>Description</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>markup(str)</td>
+<td>specify the markup language that should be added to the smcl log</td>
+</tr>
+<tr class="even">
+<td>tittle(str)</td>
+<td>specify a header string (title) for the figure</td>
+</tr>
+<tr class="odd">
+<td>width(int)</td>
+<td>define the width of the figure</td>
+</tr>
+<tr class="even">
+<td>hight(int)</td>
+<td>define the hight of the figure</td>
+</tr>
+<tr class="odd">
+<td>left</td>
+<td>aligns the figure to the left-side of the dynamic document (default)</td>
+</tr>
+<tr class="even">
+<td>center</td>
+<td>aligns the figure to the center of the dynamic document</td>
+</tr>
+</tbody>
+</table>
+<h4 id="examples-1">Examples</h4>
+<p>The <strong><code>img</code></strong> command prints the required markup language in the smcl log to import a figure in the dynamic document. If the <code>filename</code> is not specified, <strong><code>img</code></strong> automatically captures the current graph from Stata and includes it in the dynamic document. For example:</p>
+<pre><code>. sysuse auto
+. histogram price
+. img
+&gt;![](Weaver-figure/figure_2.png)</code></pre>
+<p>In this example, <strong><code>img</code></strong> has stored the current graph in a directory called <strong>Weaver-figure</strong> and then prints a markup syntax for importing the image in the dynamic document. If you are writing the documentation using LaTeX, you have to change the markup language using the <code>markup()</code> option:</p>
+<pre><code>. img, markup(latex)
+&gt;\begin{figure}[h]
+&gt;\centering
+&gt;\includegraphics[width=350px, height=250px]{Weaver-figure/f
+&gt; igure_3.png}
+&gt;\end{figure}</code></pre>
+<p>So instead of writing this LaTeX code for including the image, you just have used a simple command. As you see by default, the image is imported with <code>width=350</code> and <code>height=250</code> pixels. You can also resize the figure using the <code>width</code> and <code>height</code> options. This time, I use the HTML markup as example:</p>
+<pre><code>. img, markup(html) width(400) height(300)
+&gt;&lt;img src=&quot;Weaver-figure/figure_4.png&quot; class=&quot;center&quot; width=&quot;400&quot; height=&quot;300&quot; &gt;</code></pre>
+<p>Unfortunately, markdown is a vey simplified markup language and it does not allow you to resize the image. Therefore, if you want an image with a particular size you should use the second approach, namely, saving exporting your figure with a particular size and then importing it in the dynamic document. However, <strong>this is only necessary in the html</strong> format. So if you are intending to produce <strong>pdf</strong>. <strong>slide</strong>, <strong>tex</strong>, <strong>docx</strong>, or <strong>odt</strong> from a markdown file, you don't have to worry about an oversized file. <strong>MarkDoc</strong> takes care of that.</p>
+<p>Finally, if you want to add a <em>description</em> to the graph or <code>center</code> the graph in the document, you can use the <code>title()</code> and <code>center</code> options respectively. These options will add the required markup to style your figure respectively. See the <a href="https://github.com/haghish/MarkDoc/tree/master/Examples">Examples</a> for further demonstrations.</p>
+<h4 id="remarks">Remarks</h4>
+<p>The <strong><code>img</code></strong> command adds the required markup syntax for importing a graph to the log. The default markup language is <a href="http://daringfireball.net/">Markdown</a>. Therefore, if you are using a different markup language such as HTML or LaTeX, you should specify that using the <code>markup()</code> option.</p>
 </body>
 </html>

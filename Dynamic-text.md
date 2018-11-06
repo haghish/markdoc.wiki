@@ -46,6 +46,3 @@ you see that the local macro `a` is updated to 1 and scalar `b` is updated to 2.
 
 
 This procedure is much easier than using the [__`txt`__](https://github.com/haghish/MarkDoc/wiki/txt) command and more natural to the way Markdoc takes care of writing the documentation. However, it only works if you execute a do-file with  `markdoc`.
-
-
----
