@@ -5,8 +5,8 @@ In general, you can create a dynamic document by just using a markup language (M
 List of additional commands
 ---------------------------
 
-- [[img]]
-- [[tbl]]
-- [[txt]]
-- [[pandoc]]
-- [[wkhtmltopdf]]
+- [`img`](https://github.com/haghish/markdoc/wiki/img)
+- [`tbl`](https://github.com/haghish/markdoc/wiki/tbl)
+- [`txt`](https://github.com/haghish/markdoc/wiki/txt)
+- [`pandoc`](https://github.com/haghish/markdoc/wiki/pandoc)
+- [`wkhtmltopdf`](https://github.com/haghish/markdoc/wiki/wkhtmltopdf)
