@@ -654,17 +654,18 @@ markdoc, that is, using the `markdoc filename.do, export(format)` syntax.
 </div>
 <h3 id="txt-commands"><code>txt</code> Commands</h3>
 <hr />
-<script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
+<p><strong>Note</strong>: <code>markdoc</code> has a new method for writing dynamic text which is much simpler than using the <code>txt</code> command. <a href="https://github.com/haghish/MarkDoc/wiki/Dynamic-text">You can read more about the new feature on this page</a>.</p>
+<hr />
 <h4 id="description-2">Description</h4>
 <p><strong>MarkDoc</strong> has a very convenient way for writing text in the dynamic document, using a special comment signs that are distinguished from regular comment. However, using comments for documentation comes with a limit, namely, dynamic text - text that includes scalars and macros - cannot be displayed in the document. The <strong><code>txt</code></strong> command provides a solution to this problem by displaying values of scalar expressions or macros with text, allowing the users to write dynamic text. For example:</p>
 <pre><code>. sysuse auto
 . summarize price
-. txt &quot;the mean of Price variable is &quot; r(mean) 
-&gt; the mean of Price variable is 6165.26 </code></pre>
+. txt &quot;the mean of Price variable is &quot; r(mean)
+&gt; the mean of Price variable is 6165.26</code></pre>
 <p>You might wonder what is the benefit of writing dynamic text? The main benefit is reducing human errors when returned values are meant to be used in the documentation. For example, you want to mention the mean of a variable in a text paragraph. The mean, however, can change if you drop an observation. Writing dynamic text will ensure that anytime there is a change in the data, the values in the text will be automatically updated. There is another advantage for using the <strong><code>txt</code></strong> command. Namely, you can produce dynamic text from a loop or a program. For example, imagine you are looping over many <code>varlists</code> and you wish to include the results in separate sections. You could:</p>
 <pre class="sh_stata">
 foreach lname of varlist  var1 var2 ...    {
-  txt "### Analyzing Variable `lname` 
+  txt "### Analyzing the `lname` Variable
   ...
 }
 </pre>
@@ -678,7 +679,7 @@ foreach lname of varlist  var1 var2 ...    {
 <h4 id="features-3">Features</h4>
 <p>The <strong><code>txt</code></strong> command can:</p>
 <ul>
-<li>Write dynamic text, i.e. text that can interpret <code>scalar</code> and <code>macros</code></li>
+<li>Write dynamic text, i.e. text that can interpret <code>scalar</code> and <code>macros</code>.</li>
 <li>It can be used to use the values returned from Stata commands in the interpretation to minimize human errors and make them traceable</li>
 <li>It can also be used to write <code>mono-space font</code> in the document</li>
 <li>It can style text using the same markup language that the document is written with (Markdown, LaTeX, HTML)</li>
@@ -766,7 +767,7 @@ foreach lname of varlist  var1 var2 ...    {
 . summarize price
 . txt &quot;the mean of Price variable is &quot; r(mean) &quot; and SD is &quot; %9.3f r(sd)
 &gt; the mean of Price variable is 6165.26 and SD is 2949.496</code></pre>
-<p>Using the <code>display_directives</code> reveals the power of the <strong><code>txt</code></strong> command for producing dynamic text with a particular structure. For example, you can use the <code>_newline</code> or simply <code>_n</code> to begin a new line. However, if you are writing in Markdown, HTML, and LaTeX, breaking the line is not enough to make sure the output also will be in multiple lines, although the __<code>txt__</code> command will break the lines in the smcl log anyway. In the example below, which assumes writing with markdown, I use double space characters at the end of each line to break the lines in the output. end of each line to ensure the output generated from</p>
+<p>Using the <code>display_directives</code> reveals the power of the <strong><code>txt</code></strong> command for producing dynamic text with a particular structure. For example, you can use the <code>_newline</code> or simply <code>_n</code> to begin a new line. However, if you are writing in Markdown, HTML, and LaTeX, breaking the line is not enough to make sure the output also will be in multiple lines, although the <strong><code>txt</code></strong> command will break the lines in the smcl log anyway. In the example below, which assumes writing with markdown, I use double space characters at the end of each line to break the lines in the output. end of each line to ensure the output generated from</p>
 <pre><code>txt &quot;this is the first line  &quot; _n ///
     &quot;and this is the second line  &quot;</code></pre>
 <p>I can also add indents to the text using the <code>_column()</code> directive:</p>
@@ -782,8 +783,7 @@ foreach lname of varlist  var1 var2 ...    {
 &gt; The value of the scalar is 10.12</code></pre>
 <p>However, specifying the format expression can overrule the default format. For example, to display the value of the scalar with only 1 decimal place I can change the default format of the <strong><code>txt</code></strong> command:</p>
 <pre><code>. txt &quot;The value of the scalar is &quot; %5.1f num
-&gt; The value of the scalar is 10.1
-    </code></pre>
+&gt; The value of the scalar is 10.1</code></pre>
 <p>The example above will print the scalar with only 1 decimal number. This feature only supports scalar interpretation and does not affect the macro contents.</p>
 </body>
 </html>

@@ -1,7 +1,6 @@
-<script type="text/javascript" src='http://haghish.com/statax/Statax.js'></script>
 
----
-__Note__: `markdoc` has a new method for writing dynamic text which is much simpler than using the `txt` command. [You can read more about the new feature on this page](https://github.com/haghish/MarkDoc/wiki/Dynamic-text).
+__Note__: `markdoc` has a new method for writing dynamic text which is much simpler than using the `txt` command.
+[You can read more about the new feature on this page](https://github.com/haghish/MarkDoc/wiki/Dynamic-text).
 
 ---
 
@@ -29,7 +28,7 @@ the results in separate sections. You could:
 
 <pre class="sh_stata">
 foreach lname of varlist  var1 var2 ...    {
-  txt "### Analyzing Variable `lname`
+  txt "### Analyzing the `lname` Variable
   ...
 }
 </pre>
@@ -55,7 +54,7 @@ in Stata. For example, it can be used to carry out a mathematical calculation by
 #### Features
 The __`txt`__ command can:
 
-- Write dynamic text, i.e. text that can interpret `scalar` and `macros`
+- Write dynamic text, i.e. text that can interpret `scalar` and `macros`.
 - It can be used to use the values returned from Stata commands in the interpretation to
 minimize human errors and make them traceable
 - It can also be used to write `mono-space font` in the document
@@ -131,7 +130,7 @@ very similar to using the `display` command.
 Using the `display_directives` reveals the power of the __`txt`__ command for producing
 dynamic text with a particular structure. For example, you can use the `_newline` or simply
 `_n` to begin a new line. However, if you are writing in Markdown, HTML, and LaTeX, breaking the
-line is not enough to make sure the output also will be in multiple lines, although the __`txt`__ command 
+line is not enough to make sure the output also will be in multiple lines, although the __`txt`__ command
 will break the lines in the smcl log anyway. In the example below, which assumes writing with markdown,
 I use double space characters at the end of each line to break the lines in the output.
 end of each line to ensure the output generated from
