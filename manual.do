@@ -26,6 +26,14 @@ help files (`sthlp`). Read more about `markdoc` on
 //IMPORT ./Home.md   
 
 /***
+# Installation
+
+---
+***/ 
+
+//IMPORT ./installation.md  
+
+/***
 # GUI
 
 ---

@@ -237,14 +237,15 @@ MarkDoc Manual
 <p><strong>MarkDoc</strong> is a general-purpose literate programming package for Stata. <strong>MarkDoc</strong> is very simple and intuitive to use and it supports creating dynamic documents interactively. The software has a considerable focus on making literate programming easy and intuitive for newbies. Moreover, it greatly values the readability of the source code and thus provide several options to keep the source code as plain as possible. Therefore, <strong>MarkDoc</strong> can be taught to undergraduate students in introductory statistics courses to boost active learning, document code, and practice statistical reporting. Based on my personal experiences in teaching statistics students enjoy taking notes in their script files and writing dynamic documents.</p>
 <p>Not only students, but also lecturers can get benefit from <strong>MarkDoc</strong> for creating dynamic presentation slides, directly from Stata, which makes their slides to be easily updatable, reusable, and easy to create. Finally, advanced Stata programmers, can get benefit from <strong>MarkDoc</strong> for creating Stata help files in (<em>sthlp</em>) or pdf package vignette from their source code.</p>
 <h2 id="resources">Resources</h2>
-<p><a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="30px" height="30px"  align="left">MarkDoc package vignette (PDF)</a></p>
-<p><a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="30px" height="30px"  align="left" >Journal Article</a></p>
-<p><a href="https://github.com/haghish/MarkDoc/tree/master/Examples"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/walk.png" width="30px" height="30px"  align="left">Examples</a></p>
-<p><a href="https://github.com/haghish/markdoc/tree/master/Torture_test"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/test.png" width="30px" height="30px"  align="left" >Torture tests</a></p>
-<p><a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/list.png" width="30px" height="30px"  align="left" >Release notes</a></p>
-<p><a href="https://github.com/haghish/markdoc/wiki/Package-Structure"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" >MarkDoc engine structure</a></p>
-<p><a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help2.png" width="30px" height="30px"  align="left">Need help? Ask your questions on statalist.org</a></p>
-<p><a href="http://www.haghish.com/contact.php"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="30px" height="30px"  align="left" ><b>Need more help</b>? Contact the author to plan a workshop in your department or company</a></p>
+<p><a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"  height="14px"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="14px" height="14px"  align="left">MarkDoc package vignette (PDF)</a></p>
+<p><a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="14px" height="14px"  align="left" >Journal Article</a></p>
+<p><a href="https://github.com/haghish/MarkDoc/tree/master/Examples"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/walk.png" width="14px" height="14px"  align="left">Examples</a></p>
+<p><a href="https://github.com/haghish/markdoc/tree/master/Torture_test"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/test.png" width="14px" height="14px"  align="left" >Torture tests</a></p>
+<p><a href="https://github.com/haghish/MarkDoc/releases"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/list.png" width="14px" height="14px"  align="left" >Release notes</a></p>
+<p><a href="https://github.com/haghish/markdoc/wiki/Package-Structure"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="14px" height="14px"  align="left" >MarkDoc engine structure</a></p>
+<p><a href="http://www.statalist.org"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help2.png" width="14px" height="14px"  align="left">Need help? Ask your questions on statalist.org</a></p>
+<p><a href="http://www.haghish.com/contact.php"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/professor.png" width="14px" height="14px"  align="left" ><b>Need more help</b>? Contact the author to plan a workshop in your department or company</a></p>
+<p><br></p>
 <h2 id="features">Features</h2>
 <p><strong>MarkDoc</strong> has several unique features which makes it an ideal package for practicing literate programming at any level, from a complete newbie to an advanced programmer. In brief, it can:</p>
 <ul>
@@ -298,6 +299,38 @@ MarkDoc Manual
 <pre><code>db markdoc</code></pre>
 <p>You can read more about <a href="https://github.com/haghish/MarkDoc/wiki/GUI">the dialog box here</a>.</p>
 <p><br></p>
+<h1 id="installation">Installation</h1>
+<hr />
+<p>MarkDoc package can <strong>ONLY</strong> be installed from Github and is not hosted on SSC any longer. The Stata <a href="https://github.com/haghish/github"><code>github</code></a> package can be used to install MarkDoc or any other Stata package hosted on Github. If you don't have the <a href="https://github.com/haghish/github"><code>github</code></a> command installed, type:</p>
+<div class="sourceCode"><pre class="sourceCode js"><code class="sourceCode javascript">net install github<span class="op">,</span> <span class="im">from</span>(<span class="st">&quot;https://haghish.github.io/github/&quot;</span>)</code></pre></div>
+<p>Next, to install <strong>MarkDoc</strong> along with its dependencies from GitHub, type:</p>
+<div class="sourceCode"><pre class="sourceCode js"><code class="sourceCode javascript">github install haghish/markdoc</code></pre></div>
+<h3 id="dependencies">Dependencies</h3>
+<p>The command above installs MarkDoc and its dependencies (other Stata packages), which are:</p>
+<ul>
+<li><a href="http://www.haghish.com/statistics/stata-blog/reproducible-research/weaver.php"><b>Weaver</b></a></li>
+<li><a href="http://www.haghish.com/statax/statax_package.php"><b>Statax</b></a></li>
+<li><a href="https://github.com/haghish/md2smcl"><b>md2smcl</b></a></li>
+</ul>
+<p><a href="https://github.com/haghish/github"><code>github</code></a> installs the dependencies by executing <a href="https://github.com/haghish/markdoc/blob/master/dependency.do"><code>dependency.do</code></a> file in the Github repository after installing MarkDoc. This file includes the commands needed for installing the package dependencies.</p>
+<h3 id="required-third-party-software">Required third-party software</h3>
+<p>MarkDoc also requires 3 third-party software, which are:</p>
+<ul>
+<li><a href="http://pandoc.org/installing.html"><strong>Pandoc</strong></a></li>
+<li><a href="https://www.latex-project.org/get/"><strong>pdfLaTeX</strong></a></li>
+<li><a href="http://wkhtmltopdf.org/downloads.html"><strong>wkhtmltopdf</strong></a></li>
+</ul>
+<p>Having <strong>Pandoc</strong> installed on your system is rather necessary because many features of MarkDoc rely on <strong>Pandoc</strong>. The <strong>pdfLaTeX</strong> is optional, but required for generating PDF slides and typesetting documents written in LaTeX. If you write your document using Markdown and do not intend to generate dynamic PDF slides within Stata, you don't need to install <strong>pdfLaTeX</strong>. The <strong>wkhtmltopdf</strong> is only required for generating PDF documents from Markdown. Luckily, <strong>Pandoc</strong> and <strong>wkhtmltopdf</strong> can be installed automatically (see below).</p>
+<h3 id="automatic-installation-of-third-party-software">Automatic installation of third-party software</h3>
+<p>The <code>markdoc</code> command includes the <code>install</code> option, which downloads the <strong>Pandoc</strong> and <strong>wkhtmltopdf</strong> software automatically if they are not already installed or cannot be accessed by <code>markdoc</code>. The automatic installation was successfully tested on Mac OS X (10.9 and 10.10); 32-bit and 64-bit versions of Microsoft Windows (XP, 7, 8); Microsoft Windows 10 (64-bit); and Linux Ubuntu 14.04 (64-bit), Mint 17 (32-bit and 64-bit), and CentOS 7 (64-bit). However, manual installation is generally recommended because it ensures the installation of the latest version of the software.</p>
+<p><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/work.png" width="30px" height="30px"  align="left" > <code>markdoc</code> installs the required software in a directory named <em>Weaver</em> inside the <em>plus directory</em>, where Stata expects to find user-written ado-files. The path to the <code>\ado\plus\</code> directory can be found using the <code>sysdir</code> command, which lists Stata’s system directories. For Stata 13 and 14, the default Weaver directory paths are shown below based on the operating system.</p>
+<pre><code>Windows: C:\ado\plus\Weaver
+Mac OS X: ~/Library/Application Support/Stata/ado/plus/Weaver
+Linux: /home/username/ado/plus/Weaver</code></pre>
+<h3 id="manual-installation">Manual installation</h3>
+<p>Users can also download and install these software manually and define the paths to executable software in MarkDoc. For example, if you wish to create a dynamic document</p>
+<p>The users can also permanently define the paths to these software using the <code>weave setup</code> command which memorizes the paths to the executable <a href="http://pandoc.org/installing.html">Pandoc</a> and <a href="http://wkhtmltopdf.org/downloads.html">wkhtmltopdf</a> permanently, even if MarkDoc package gets updated. The path information is stored in an <em>ado</em> file named <em>weaversetup.ado</em>, which can be found in <code>/PLUS/w/weaversetup.ado</code>.</p>
+<p><a href="https://github.com/haghish/markdoc/wiki/weave-setup"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/link.png" width="30px" height="30px"  align="left" >Continue reading about <code>weave setup</code> in its separate page...</a></p>
 <h1 id="gui">GUI</h1>
 <hr />
 <p>MarkDoc includes a dialog box (GUI), which not only makes working with the package easier, but also shows all of the potential of the package for writing dynamic documents, dynamic presentation slides, and Stata help files and package vignette. To begin using the GUI, type:</p>

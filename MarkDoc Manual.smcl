@@ -19,6 +19,14 @@
 . //IMPORT ./Home.md   
 . 
 . /***
+> # Installation
+> 
+> ---
+> ***/ 
+. 
+. //IMPORT ./installation.md  
+. 
+. /***
 > # GUI
 > 
 > ---
