@@ -4,6 +4,7 @@
 
 - [[Home]]
 - [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
+- [[mini]]
 - [[Installation]]
     - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
