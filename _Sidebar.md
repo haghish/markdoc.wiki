@@ -4,7 +4,7 @@
 
 - [[Home]]
 - [Journal Article](http://www.stata-journal.com/article.html?article=pr0064)
-- [MarkDoc Mini Mode (NEW!)](https://github.com/haghish/markdoc/wiki/mini)
+- [MarkDoc `mini` Mode (NEW!)](https://github.com/haghish/markdoc/wiki/mini)
 - [[Installation]]
     - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
