@@ -1,0 +1,1 @@
+The `mini` argument is meant to make **MarkDoc** package easier to use on computers that have restrictions with running binaries downloaded from the web. 
