@@ -29,6 +29,8 @@ However the Stata 15 features yet do not allow taking full benefit of Markdown s
 Supported Markdown Syntax
 -------------------------
 
+There are so many flavors of Markdown available. In the MarkDoc Mini mode, I stick with the original syntax of Markdown that is interpenetrate in all flavors. You can read about Markdown project on [its developer's website...](https://daringfireball.net/projects/markdown/dingus). Almost all of the original syntax is covered. Those which are not covered are mentioned below:
+
 - Markdown Headers
 - paragraph indention and nested intentions
 - Markdown basic text styles (bold, italic, bold & italic, monospace font, hyperlink, line break)
