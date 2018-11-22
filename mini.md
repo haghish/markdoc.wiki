@@ -9,3 +9,8 @@ To make working in Mini mode easier, I created a GUI that can be executed by typ
 
     db mini
 
+<center>
+<a href="https://github.com/haghish/markdoc/raw/master/Resources/images/mini.png"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/mini.png"  width="400" hspace="10" vspace="6"></a>
+</center>
+
+
