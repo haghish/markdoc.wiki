@@ -1,3 +1,7 @@
+Click here for [**MarkDoc Mini GUI**](https://github.com/haghish/markdoc/wiki/mini) 
+
+-------
+
 MarkDoc includes a dialog box (GUI), which not only makes working with the package easier, but also shows all of the potential of the package for writing dynamic documents, dynamic presentation slides, and Stata help files and package vignette. To begin using the GUI, type:
 
     . db markdoc
