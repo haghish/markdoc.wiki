@@ -33,7 +33,7 @@ There are so many flavors of Markdown available. In the MarkDoc Mini mode, I sti
 
 - Markdown Headers
 - paragraph indention and nested intentions
-- Markdown basic text styles (bold, italic, bold & italic, monospace font, hyperlink, line break). (Using grave accents for making the font monospace is not recommended)
+- Markdown basic text styles such as bold, italic, bold & italic, monospace font, hyperlink, line break. However, using grave accents for making the font monospace is not recommended.
 - ordered and un-ordered lists are supported
 - code lines with 4 spaces are supported
 - code blocks using `~~~` syntax are supported
