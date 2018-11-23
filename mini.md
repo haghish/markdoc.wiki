@@ -79,3 +79,8 @@ There are so many flavors of Markdown available. In the MarkDoc Mini mode, I sti
 2. nested lists (2 level or more) are not yet supported because `putdocx` and `putpdf` in Stata 15 are not supporting nested lists. 
 3. `putdocx` and `putpdf` do not support horizontal line syntax
 4. `putdocx` and `putpdf` do not support Mathematical notations
+
+Example
+-------
+
+The supported syntax as well as all the fun things you can do in the `mini` mode is shown [**in this example**](https://github.com/haghish/markdoc/wiki/mini-example). The easiest way to run the example is using the `mini` GUI, just type `db mini` and begin using MarkDoc!
