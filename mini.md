@@ -15,7 +15,10 @@ To make working in Mini mode easier, I created a GUI that can be executed by typ
 
 <br><br>
 
-That simple! Just upon installing the Stata package, and without any further installation of any software, you can generate documents in various formats. Here are a few remarks about the `mini` mode:
+That simple! Just upon installing the Stata package, and without any further installation of any software, you can generate documents in various formats. 
+
+Remarks
+-------
 
 1- The `mini` mode assumes that you have written your documentation with Markdown. If you wish to write your documentation with HTML or LaTeX (which most of you don't), read the [[Installation]] page and install the full MarkDoc. The `mini` mode only supports [Markdown documentation syntax](https://daringfireball.net/projects/markdown/dingus). 
 
