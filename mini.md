@@ -25,7 +25,7 @@ Remarks
 
 2- The `mini` mode is just an option that you should add to **`markdoc`** command. For example, if you would like to execute a *do-file*, test its reproducibility, and generate a dynamic document accordingly within the `mini` mode, just add the `mini` as an option. For example, if you are generating a Microsoft Word *docx* file, type: 
 
-    . **`markdoc`** *filename*, `mini` export(docx) 
+    markdoc filename, mini export(docx) 
 
 If so, it allows you to create a document in the following formats:
 
