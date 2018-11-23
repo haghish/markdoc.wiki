@@ -1,6 +1,6 @@
 The **`mini`** option is meant to make MarkDoc package easier to use on computers that have restrictions with running binaries downloaded from the web. Many laptops provided by universities have this restrictions and I have had a lot of trouble whenever I was teaching MarkDoc in a course in the universities... But this problem is solved now! The **`mini`** option makes MarkDoc independent of any third-party software, such as *Pandoc*, *wkhtmltopdf*, or *LaTeX*. It is called **`mini`**, because, it is rather a minimal version of MarkDoc. Yet, It can do amazing things which are not available in any Stata package elsewhere. 
 
-> MarkDoc runs on Stata 12 forth. However, the `mini` mode requires Stata 15 or higher. Other users who wish to generate dynamic documents with **MarkDoc** on lower versions of Stata can still use the package with the installed binaries (read the [[Installation]] page in the manual or the [manuscript published at Stata Journal](http://www.stata-journal.com/article.html?article=pr0064) for more information)
+> MarkDoc runs on Stata 12 forth. However, the `mini` mode requires Stata 15 or higher. Other users who wish to generate dynamic documents with MarkDoc on lower versions of Stata can still use the package with the installed binaries (read the [[Installation]] page in the manual or the [manuscript published at Stata Journal](http://www.stata-journal.com/article.html?article=pr0064) for more information)
 
 MarkDoc Mini GUI
 ----------------
