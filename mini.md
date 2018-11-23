@@ -77,8 +77,7 @@ There are so many flavors of Markdown available. In the MarkDoc Mini mode, I sti
 
 1. **Stata 15** does not support hyperlink in `putdocx` and `putpdf` commands... However hyperlinks are supported in **sthlp** format
 2. nested lists (2 level or more) are not yet supported because `putdocx` and `putpdf` in Stata 15 are not supporting nested lists. 
-3. `putdocx` and `putpdf` do not support horizontal line syntax
-4. `putdocx` and `putpdf` do not support Mathematical notations
+3. `putdocx` and `putpdf` do not support Mathematical notations
 
 Example
 -------
