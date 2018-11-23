@@ -16,7 +16,7 @@ once the GUI is loaded, *browse* the do-file, select whatever document format yo
 
 <br><br>
 
-And here is the content of the do-file:
+### example.do 
 
 ---
 
