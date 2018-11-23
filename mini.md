@@ -13,10 +13,17 @@ To make working in Mini mode easier, I created a GUI that can be executed by typ
 <a href="https://github.com/haghish/markdoc/raw/master/Resources/images/mini.png"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/mini.png"  width="400" hspace="10" vspace="6"></a>
 </center>
 
-What can you do in Mini mode?
------------------------------
+<br><br>
 
-Pretty much all you could do with the help of [Pandoc](http://pandoc.org/installing.html) and [wkhtmltopdf](http://wkhtmltopdf.org/downloads.html). The `mini` mode assumes that you have written your documentation with Markdown. If so, it allows you to create a document in the following formats:
+That simple! Just upon installing the Stata package, and without any further installation of any software, you can generate documents in various formats. Here are a few remarks about the `mini` mode:
+
+1- The `mini` mode assumes that you have written your documentation with Markdown. If you wish to write your documentation with HTML or LaTeX (which most of you don't), read the [[Installation]] page and install the full MarkDoc. The `mini` mode only supports [Markdown documentation syntax](https://daringfireball.net/projects/markdown/dingus). 
+
+2. The `mini` mode is just an option that you should add to **`markdoc`** command. For example, if you would like to execute a *do-file*, test its reproducibility, and generate a dynamic document accordingly within the `mini` mode, just add the `mini` as an option. For example, if you are generating a Microsoft Word *docx* file, type: 
+
+    . **`markdoc`** *filename*, `mini` export(docx) 
+
+If so, it allows you to create a document in the following formats:
 
 - **md** (plain text Markdown)
 - **html** document along with all features that were supported before (Complete Syntax highlighter, document layout, etc)
@@ -31,6 +38,8 @@ Supported Markdown Syntax
 
 There are so many flavors of Markdown available. In the MarkDoc Mini mode, I stick with the original syntax of Markdown that is interpenetrate in all flavors. You can read about Markdown project on [its developer's website...](https://daringfireball.net/projects/markdown/dingus). Almost all of the original syntax is covered. Those which are not covered are mentioned below:
 
+### Supported Syntax
+
 - Markdown Headers
 - paragraph indention and nested intentions
 - Markdown basic text styles such as bold, italic, bold & italic, monospace font, hyperlink, line break. However, using grave accents for making the font monospace is not recommended.
@@ -41,7 +50,7 @@ There are so many flavors of Markdown available. In the MarkDoc Mini mode, I sti
 - adding an image with Markdown syntax is supported. The [**`img`**](https://github.com/haghish/markdoc/wiki/img) command is fully supported
 - adding a dynamic table with the [**`tbl`**](https://github.com/haghish/markdoc/wiki/tbl) command is fully supported
 
-#### The followings are **NOT YET SUPPORTED**
+### Unsupported Syntax
 
 1. **Stata 15** does not support hyperlink in `putdocx` and `putpdf` commands... However hyperlinks are supported in **sthlp** format
 2. nested lists (2 level or more) are not yet supported because `putdocx` and `putpdf` in Stata 15 are not supporting nested lists. 
