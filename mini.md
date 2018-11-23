@@ -22,7 +22,8 @@ Remarks
 
 1- The `mini` mode assumes that you have written your documentation with Markdown. If you wish to write your documentation with HTML or LaTeX (which most of you don't), read the [[Installation]] page and install the full MarkDoc. The `mini` mode only supports [Markdown documentation syntax](https://daringfireball.net/projects/markdown/dingus). 
 
-2. The `mini` mode is just an option that you should add to **`markdoc`** command. For example, if you would like to execute a *do-file*, test its reproducibility, and generate a dynamic document accordingly within the `mini` mode, just add the `mini` as an option. For example, if you are generating a Microsoft Word *docx* file, type: 
+
+2- The `mini` mode is just an option that you should add to **`markdoc`** command. For example, if you would like to execute a *do-file*, test its reproducibility, and generate a dynamic document accordingly within the `mini` mode, just add the `mini` as an option. For example, if you are generating a Microsoft Word *docx* file, type: 
 
     . **`markdoc`** *filename*, `mini` export(docx) 
 
