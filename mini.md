@@ -25,6 +25,14 @@ The `mini` mode is just an option that you should add to **`markdoc`** command. 
     markdoc filename, mini export(docx) 
 
 
+The supported document formats in `mini` mode are:
+
+- **md** (plain text Markdown)
+- **html** document along with all features that were supported before (Complete Syntax highlighter, document layout, etc)
+- **docx** document along with basic syntax highlighter, separating Stata commands from output results
+- **pdf** document along with basic syntax highlighter, separating Stata commands from output results
+- **sthlp** which is the Stata Help file format. Programmers can make use of MarkDoc to write their program documentation with Markdown and export sthlp help files within MarkDoc package
+
 Remarks
 -------
 
@@ -33,11 +41,7 @@ Remarks
 
 If so, it allows you to create a document in the following formats:
 
-- **md** (plain text Markdown)
-- **html** document along with all features that were supported before (Complete Syntax highlighter, document layout, etc)
-- **docx** document along with basic syntax highlighter, separating Stata commands from output results
-- **pdf** document along with basic syntax highlighter, separating Stata commands from output results
-- **sthlp** which is the Stata Help file format. Programmers can make use of MarkDoc to write their program documentation with Markdown and export **sthlp** help files within **MarkDoc** package
+
 
 However the Stata 15 features yet do not allow taking full benefit of Markdown syntax. Therefore, some of the features are not yet supported. See the table below to see which Markdown syntax is supported in the `mini`mode. 
 
