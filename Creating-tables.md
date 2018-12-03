@@ -5,7 +5,7 @@ In general, the tables that you include in the dynamic document can be divided i
 
 
 
-> <img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="25px" height="25px"  align="left" > MarkDoc has a specific command for generating tables called [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl). However, there are other possibilities for generating a table in MarkDoc which are covered in this document. Most of the users will find the [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl) command much handier! 
+> <img src="https://github.com/haghish/markdoc/raw/master/Resources/images/attention.png" width="25px" height="25px"  align="left" > MarkDoc has a specific command for generating tables called [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl). However, there are other possibilities for generating a table in MarkDoc which are covered in this document. Most of the users will find the [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl) command much handier! Note that the [**`tbl` command is supported in MarkDoc `mini` mode**](https://github.com/haghish/markdoc/wiki/mini), and thus is the **recommended method** for creating dynamic tables. 
 
 
 ### Static tables
@@ -110,5 +110,4 @@ This example will be rendered similar to the __Table 1__. But creating such a ta
 __MarkDoc__ provides a simpler method for creating a dynamic table, which is using the 
 [__`tbl`__](https://github.com/haghish/MarkDoc/wiki/tbl) command. 
 [This command is documented in a separate section](https://github.com/haghish/MarkDoc/wiki/tbl). 
-
 
