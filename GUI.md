@@ -1,4 +1,4 @@
-Click here for [**MarkDoc Mini GUI**](https://github.com/haghish/markdoc/wiki/mini) 
+This page is for the MarkDoc's original GUI that requires a full installation of the third-party software (Pandoc, wkhtmltopdf). MarkDoc also includes a GUI for running it independent of Pandoc, called [**`mini`**](https://github.com/haghish/markdoc/wiki/mini). Click here to read more about [**MarkDoc `mini` GUI**](https://github.com/haghish/markdoc/wiki/mini) 
 
 -------
 
@@ -49,4 +49,3 @@ The package vignette tab uses ado-file or mata-file and extracts the documentati
 </center>
 
 It is recommended to write the documentation in combination of Markdown and smcl, which significantly simplifies writing and editing package documentation. This will ensure that your vignette documents will look as good as your Stata files.
-
