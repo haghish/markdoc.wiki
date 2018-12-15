@@ -12,7 +12,7 @@
 - [Dialog box (`db markdoc`)](https://github.com/haghish/MarkDoc/wiki/GUI)
 - [[Dynamic text]]
 - [[Generating sthlp Help Files]]
-    - [Markdown Help Template for Stata](https://github.com/haghish/markdoc/wiki/Stata-Help-Template)
+    - [Stata Help Template](https://github.com/haghish/markdoc/wiki/Stata-Help-Template)
 - [[Additional Commands]]
     - [`img`](https://github.com/haghish/markdoc/wiki/img)
     - [`tbl`](https://github.com/haghish/markdoc/wiki/tbl)
