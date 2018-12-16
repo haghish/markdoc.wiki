@@ -10,9 +10,6 @@
     - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
 - [Dialog box (`db markdoc`)](https://github.com/haghish/MarkDoc/wiki/GUI)
-- [[Dynamic text]]
-- [[Generating sthlp Help Files]]
-    - [Stata Help Template](https://github.com/haghish/markdoc/wiki/Stata-Help-Template)
 - [[Additional Commands]]
     - [`img`](https://github.com/haghish/markdoc/wiki/img)
     - [`tbl`](https://github.com/haghish/markdoc/wiki/tbl)
@@ -20,9 +17,12 @@
     - [`pandoc`](https://github.com/haghish/markdoc/wiki/pandoc)
     - [`wkhtmltopdf`](https://github.com/haghish/markdoc/wiki/wkhtmltopdf)
 - [[Tutorials]]
+    - [[Dynamic text]]
     - [Markdown tutorial](https://github.com/haghish/MarkDoc/wiki/Markdown-tutorial)
     - [[Mathematical Notations]]
     - [Creating tables](https://github.com/haghish/MarkDoc/wiki/Creating-tables)
+- [[Generating **sthlp** Help Files]]
+    - [Stata Help Template](https://github.com/haghish/markdoc/wiki/Stata-Help-Template)
 - [[Help]]
     - [MarkDoc Workshop](https://github.com/haghish/markdoc/wiki/Workshop)
 - Advanced
