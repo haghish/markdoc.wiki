@@ -21,7 +21,7 @@
     - [Markdown tutorial](https://github.com/haghish/MarkDoc/wiki/Markdown-tutorial)
     - [[Mathematical Notations]]
     - [Creating tables](https://github.com/haghish/MarkDoc/wiki/Creating-tables)
-- [[Generating **sthlp** Help Files]]
+- [[Generating sthlp Help Files]]
     - [Stata Help Template](https://github.com/haghish/markdoc/wiki/Stata-Help-Template)
 - [[Help]]
     - [MarkDoc Workshop](https://github.com/haghish/markdoc/wiki/Workshop)
