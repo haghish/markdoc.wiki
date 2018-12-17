@@ -14,7 +14,11 @@ How to add `statax` to your Document
 - LaTeX
 - PDF 
 
-To add the syntax highlighter just add the `statax` option. Alternatively, if you are using the dialog boxes, make sure that the **`statax syntax highlighting`** option is checked. The option is also available in the [MarkDoc mini mode](https://github.com/haghish/markdoc/wiki/mini-example), which is independent of third-party software. to launch the dialog boxes type:
+To add the syntax highlighter just add the `statax` option. For example:
+
+    markdoc dofile.do, mini export(html) statax 
+
+Alternatively, if you are using the dialog boxes, make sure that the **`statax syntax highlighting`** option is checked. The option is also available in the [MarkDoc mini mode](https://github.com/haghish/markdoc/wiki/mini-example), which is independent of third-party software. to launch the dialog boxes type:
 
     db markdoc
     db mini
