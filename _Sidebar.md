@@ -17,10 +17,10 @@
     - [`pandoc`](https://github.com/haghish/markdoc/wiki/pandoc)
     - [`wkhtmltopdf`](https://github.com/haghish/markdoc/wiki/wkhtmltopdf)
 - [[Tutorials]]
+    - [Creating tables](https://github.com/haghish/MarkDoc/wiki/Creating-tables)
     - [[Dynamic text]]
     - [Markdown tutorial](https://github.com/haghish/MarkDoc/wiki/Markdown-tutorial)
     - [[Mathematical Notations]]
-    - [Creating tables](https://github.com/haghish/MarkDoc/wiki/Creating-tables)
 - [[Generating sthlp Help Files]]
     - [Stata Help Template](https://github.com/haghish/markdoc/wiki/Stata-Help-Template)
 - [[Help]]
