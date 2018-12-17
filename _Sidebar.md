@@ -9,7 +9,9 @@
 - [[Installation]]
     - [`weave setup`](https://github.com/haghish/markdoc/wiki/weave-setup)
 - [Examples](https://github.com/haghish/MarkDoc/tree/master/Examples)
-- [Dialog box (`db markdoc`)](https://github.com/haghish/MarkDoc/wiki/GUI)
+- Features
+    - [Dialog box (`db markdoc`)](https://github.com/haghish/MarkDoc/wiki/GUI)
+    - [Syntax highlighter](https://github.com/haghish/markdoc/wiki/built-in-syntax-highlighter)
 - [[Additional Commands]]
     - [`img`](https://github.com/haghish/markdoc/wiki/img)
     - [`tbl`](https://github.com/haghish/markdoc/wiki/tbl)
