@@ -96,6 +96,14 @@ To use the dialog box, type:
 
     db markdoc
 
+Recently, a new engine was developed for MarkDoc that runs independent of any third-party software. To lunch the GUI for the new engine, which is called `mini`, type:
+
+    db mini
+
+<center>
+<a href="https://github.com/haghish/MarkDoc/wiki/GUI"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/mini.png"  width="300" hspace="10" vspace="6"></a>
+</center>
+
 You can read more about [the dialog box here](https://github.com/haghish/MarkDoc/wiki/GUI).
 
 <br>
