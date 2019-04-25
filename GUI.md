@@ -1,4 +1,12 @@
-This page is for the MarkDoc's original GUI that requires a full installation of the third-party software (Pandoc, wkhtmltopdf). MarkDoc also includes a GUI for running it independent of Pandoc, called [**`mini`**](https://github.com/haghish/markdoc/wiki/mini). Click here to read more about [**MarkDoc `mini` GUI**](https://github.com/haghish/markdoc/wiki/mini) 
+This page is for the MarkDoc's original GUI that requires a full installation of the third-party software (Pandoc, wkhtmltopdf). MarkDoc also includes a GUI for running it independent of Pandoc, called [**`mini`**](https://github.com/haghish/markdoc/wiki/mini). To lunch the `mini` dialog box, type:
+
+    db mini
+
+<center>
+<a href="https://github.com/haghish/MarkDoc/wiki/GUI"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/mini.png"  width="300" hspace="10" vspace="6"></a>
+</center>
+
+Click here to read more about [**MarkDoc `mini` GUI**](https://github.com/haghish/markdoc/wiki/mini) 
 
 -------
 
