@@ -32,4 +32,12 @@ Example of writing a documentation block
        as shown in this example.
        ***/
 
+Using the __//OFF__ and __//ON__, you can exclude anything in between. In the example below, none of the commands and outputs will appear in the document, although it will be executed by Stata.
 
+~~~
+. //OFF
+. clear
+. sysuse auto
+. summarize price
+. //ON
+~~~
