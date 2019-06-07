@@ -13,3 +13,23 @@ annotating markers. in general, comments - unless they appear after a command - 
 | __//OFF__               | Exclude everything that follows from the document                            |
 | __//ON__                | Include everything that follows in the document                              |
 | __//IMPORT__ _filename_ | Appending external text file (Markdown, HTML, LaTeX) to the dynamic document |
+
+
+Examples
+========
+
+Example of writing a documentation block
+
+       /***
+       Text heading
+       ============
+     
+       subheading
+       ---------- 
+     
+       When you write a dynamic document in markdoc, place text between
+       the "/***" and "***/" signs. But they should be placed on separate lines,
+       as shown in this example.
+       ***/
+
+
