@@ -12,6 +12,7 @@
 - Features
     - [Dialog box (`db markdoc`)](https://github.com/haghish/MarkDoc/wiki/GUI)
     - [Syntax highlighter](https://github.com/haghish/markdoc/wiki/built-in-syntax-highlighter)
+- [[Markers]]
 - [[Additional Commands]]
     - [`img`](https://github.com/haghish/markdoc/wiki/img)
     - [`tbl`](https://github.com/haghish/markdoc/wiki/tbl)
