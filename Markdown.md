@@ -39,7 +39,7 @@ Numbered list:
 
 An [example](http://example.com)
 
-![Image](markdoc.png)
+![Image](FILENAME.png)
 
 > Markdown uses email-style > characters for blockquoting.
 
