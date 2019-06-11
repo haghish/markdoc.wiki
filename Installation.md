@@ -7,7 +7,7 @@ net install github, from("https://haghish.github.io/github/")
 Next, to install __MarkDoc__ along with its dependencies from GitHub, type:
 
 ```js
-github install haghish/markdoc
+github install haghish/markdoc, stable 
 ````   
 
 ### Dependencies
