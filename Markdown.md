@@ -1,4 +1,7 @@
-Here is a quick guide to Markdown syntax supported by `markdoc` package:
+Here is a quick guide to Markdown syntax supported by `markdoc` package. You may copy the code below in a file named _markdown.md_ (or any name you like) to execute the example of the manuscript. 
+
+> NOTE that the code below imports an image in the document, named _FILENAME.png_. You should rename the image file 
+to an image file that exists in your directory. 
 
 ~~~
 Heading 1
