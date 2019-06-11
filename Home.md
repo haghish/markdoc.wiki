@@ -5,7 +5,7 @@ Not only students, but also lecturers can get benefit from __MarkDoc__ for creat
 Resources
 ---------
 
-<a href="https://github.com/haghish/markdoc/raw/master/Help/Help.pdf"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="14px" height="14px"  align="left">MarkDoc package vignette (PDF)</a>
+<a href="https://github.com/haghish/markdoc/raw/master/vignette.pdf"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/help4.png" width="14px" height="14px"  align="left">MarkDoc package vignette (PDF)</a>
 
 
 <a href="http://www.stata-journal.com/article.html?article=pr0064"><img src="https://github.com/haghish/markdoc/raw/master/Resources/images/pdf.png" width="14px" height="14px"  align="left" >Journal Article</a>
